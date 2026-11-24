@@ -465,7 +465,10 @@ docker compose up -d qwen-tei qdrant
 # Confirm the embedder is serving before the (slow) mem0 rebuild (qwen path only).
 if [ "$EMBEDDER_PROVIDER" = "tei_local" ]; then
   echo -n "Waiting for qwen-tei embedder"
-  for _ in $(seq 1 60); do
+  # Cold start is slow: the Qwen3 backend compiles + warms up on the GPU before /health
+  # comes up (~2m46s observed, FlashQwen3 load + warmup dominates). 120s was too short and
+  # the run bailed with "not healthy". Allow 7min (210 * 2s).
+  for _ in $(seq 1 210); do
     curl -sf "$EMBED_HEALTH_URL" >/dev/null 2>&1 && break
     echo -n "."; sleep 2
   done
