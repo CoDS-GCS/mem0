@@ -1,13 +1,13 @@
-# Comparison: 2026-11-10_1447-locomo-conv0-default (A) vs 2026-11-14_0302-locomo-conv0-session-date (B)
+# Comparison: 2026-11-10_1447-locomo-conv0-default (A) vs 2026-11-14_0302-locomo-conv0-session-date (C)
 
 - A: `experiments/runs/2026-11-10_1447-locomo-conv0-default`
-- B: `experiments/runs/2026-11-14_0302-locomo-conv0-session-date`
+- C: `experiments/runs/2026-11-14_0302-locomo-conv0-session-date`
 
 ## 1. J
 
 J = % of questions the judge model labelled CORRECT.
 
-| cutoff | J_A (%) | J_B (%) | diff (pts, B-A) | correct_A/total | correct_B/total | diff (questions, B-A) |
+| cutoff | J_A (%) | J_C (%) | diff (pts, C-A) | correct_A/total | correct_C/total | diff (questions, C-A) |
 |---|---|---|---|---|---|---|
 | top_10 | 67.1 | 80.3 | +13.2 | 102/152 | 122/152 | +20 |
 | top_20 | 69.1 | 80.3 | +11.2 | 105/152 | 122/152 | +17 |
@@ -16,7 +16,7 @@ J = % of questions the judge model labelled CORRECT.
 
 Per-category at top_200:
 
-| category | correct_A/total | correct_B/total | diff (questions, B-A) |
+| category | correct_A/total | correct_C/total | diff (questions, C-A) |
 |---|---|---|---|
 | multi-hop | 27/32 | 27/32 | +0 |
 | open-domain | 13/13 | 13/13 | +0 |
@@ -25,15 +25,15 @@ Per-category at top_200:
 
 ## 2. Flips at top_200 (match by question_id)
 
-- Correct in A, wrong in B: 11
+- Correct in A, wrong in C: 11
   - multi-hop: 1
   - single-hop: 9
   - temporal: 1
-- Wrong in A, correct in B: 32
+- Wrong in A, correct in C: 32
   - multi-hop: 1
   - temporal: 31
 
-| question_id | category | question | gold answer | A's answer (top_200) | B's answer (top_200) | trace (A) | trace (B) |
+| question_id | category | question | gold answer | A's answer (top_200) | C's answer (top_200) | trace (A) | trace (C) |
 |---|---|---|---|---|---|---|---|
 | conv0_q0 | temporal | When did Caroline go to the LGBTQ support group? | 7 May 2023 | November 9, 2026. | May 7, 2023. | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q0.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q0.md) | [2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q0.md](../2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q0.md) |
 | conv0_q5 | temporal | When did Melanie run a charity race? | The sunday before 25 May 2023 | November 5, 2026. | May 20, 2023. | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q5.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q5.md) | [2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q5.md](../2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q5.md) |
@@ -83,7 +83,7 @@ Per-category at top_200:
 
 Estimate of retrieved-memory context only (tiktoken o200k_base, memory texts of the first N search_results per cutoff); excludes prompts, answers and judge calls.
 
-| cutoff | mean_A | median_A | mean_B | median_B |
+| cutoff | mean_A | median_A | mean_C | median_C |
 |---|---|---|---|---|
 | top_10 | 280.8 | 281.0 | 261.4 | 278.0 |
 | top_20 | 558.1 | 554.0 | 517.7 | 561.0 |
@@ -92,7 +92,7 @@ Estimate of retrieved-memory context only (tiktoken o200k_base, memory texts of 
 
 API calls by design:
 
-| call type | A | B | formula |
+| call type | A | C | formula |
 |---|---|---|---|
 | answer calls | 608 | 608 | questions x 4 cutoffs |
 | judge calls | 608 | 608 | questions x 4 cutoffs |
@@ -115,20 +115,20 @@ Search latency per question (`retrieval.search_latency_ms`), milliseconds:
 Whole-run wall time (results file timestamp minus manifest `started_utc`):
 
 - A: `2026-11-10T14:47:50Z` to `2026-11-13T17:23:20Z` = 74h35m30s (268530s)
-- B: `2026-11-14T03:02:35Z` to `2026-11-14T06:04:33Z` = 3h01m58s (10918s)
+- C: `2026-11-14T03:02:35Z` to `2026-11-14T06:04:33Z` = 3h01m58s (10918s)
 
 Phase times, final progress line from console.log for each phase:
 
 - A, ingestion: `Ingest conv 0: 100%|██████████| 419/419 [20:33<00:00,  2.94s/it]`
 - A, evaluation: `Questions conv 0: 100%|██████████| 152/152 [4:21:27<00:00, 103.21s/it]`
-- B, ingestion: `Ingest conv 0: 100%|██████████| 419/419 [24:03<00:00,  3.45s/it]`
-- B, evaluation: `Questions conv 0: 100%|██████████| 152/152 [2:37:52<00:00, 62.32s/it] `
+- C, ingestion: `Ingest conv 0: 100%|██████████| 419/419 [24:03<00:00,  3.45s/it]`
+- C, evaluation: `Questions conv 0: 100%|██████████| 152/152 [2:37:52<00:00, 62.32s/it] `
 
 Only search latency is measured per query. Add, answer and judge calls are not timed individually.
 
 ## 5. Storage
 
-| | A | B |
+| | A | C |
 |---|---|---|
 | Memories | 736 | 771 |
 | Entities | 371 | 386 |
