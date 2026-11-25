@@ -213,7 +213,7 @@ class Trace:
 
     def scoring(self, evs):
         e = _first(evs, "scoring", "score_and_rank")
-        return (e.get("inputs") or {}), (e.get("outputs") or {}) if e else ({}, {})
+        return ((e.get("inputs") or {}), (e.get("outputs") or {})) if e else ({}, {})
 
     # -- eval-side accessors -------------------------------------------------
     def eval_answers(self, qid):
