@@ -1,0 +1,1700 @@
+{
+  "question": {
+    "question_id": "7405e8b1",
+    "question_type": "multi-session",
+    "question": "Did I receive a higher percentage discount on my first order from HelloFresh, compared to my first UberEats order?",
+    "question_date": "2023/05/30 (Tue) 21:33",
+    "gold_answer": "Yes.",
+    "group": "all_wrong"
+  },
+  "verdicts": {
+    "four_runs_top_200": {
+      "luna": "FAIL",
+      "gpt_oss_120b": "FAIL",
+      "mem0_pub_120b": "FAIL",
+      "mem0_pub_gpt5": "FAIL"
+    },
+    "this_run_by_cutoff": {
+      "top_200": "FAIL",
+      "top_50": "FAIL",
+      "top_20": "FAIL",
+      "top_10": "FAIL"
+    }
+  },
+  "evidence": {
+    "evidence_sessions": [
+      {
+        "session_id": "answer_80323f3f_1",
+        "session_date": "2023/05/23 (Tue) 07:40"
+      },
+      {
+        "session_id": "answer_80323f3f_2",
+        "session_date": "2023/05/28 (Sun) 06:20"
+      }
+    ],
+    "has_answer_turns": [
+      {
+        "session_id": "answer_80323f3f_1",
+        "session_date": "2023/05/23 (Tue) 07:40",
+        "role": "user",
+        "content": "I'm thinking of trying out meal kit delivery services and was wondering if you have any recommendations or promotions available for popular brands like Blue Apron or Plated. By the way, I recently tried HelloFresh and got a 40% discount on my first order, which was a great deal!"
+      },
+      {
+        "session_id": "answer_80323f3f_2",
+        "session_date": "2023/05/28 (Sun) 06:20",
+        "role": "user",
+        "content": "I'm planning to order food from UberEats again this week and I was wondering if you could help me find some good deals or promo codes? By the way, last week I got 20% off my UberEats order, which was awesome!"
+      }
+    ]
+  },
+  "ingestion": {
+    "n_memories_from_evidence_sessions": 29,
+    "n_lost_silently": 0,
+    "memories": [
+      {
+        "text": "User recently tried HelloFresh and received a 40% discount on the first order, which User considered a great deal.",
+        "created_at": "2026-11-25T11:00:03.944580+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User was given meal-kit promotion details: Blue Apron offered new customers $60 off the first three orders using code DELIVERY60; Plated offered 50% off the first order (up to $40) with code PLATED50 and sometimes free first-order shipping; HelloFresh was said to offer $20 off a future order for referring friends or family.",
+        "created_at": "2026-11-25T11:00:03.949169+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User was also recommended Sun Basket ($40 off the first order with code SUN40), Home Chef ($30 off the first order with code HOME30), and Green Chef (50% off the first order, up to $50, with code GREEN50). Sun Basket was noted to offer vegan, gluten-free, and low-carb options, while Green Chef focuses on organic and non-GMO ingredients.",
+        "created_at": "2026-11-25T11:00:03.954304+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User was advised to compare meal-kit reviews, recipe variety and quality, dietary accommodations, pricing and subscription flexibility, and cancellation and refund policies before choosing a service.",
+        "created_at": "2026-11-25T11:00:03.956983+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User is considering taking a closer look at Sun Basket and Home Chef and wants to compare their customer service and how easily orders can be skipped or canceled.",
+        "created_at": "2026-11-25T11:00:34.761943+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was told Sun Basket offers phone, email, and chat support and allows skipping or canceling orders up to 5 days before delivery through an online account or customer service. Home Chef offers phone, email, and chat support and allows skipping or canceling by 12 p.m. CST on the Friday before delivery; its subscription can also be paused or canceled, and its Customize It feature allows ingredient or recipe swaps.",
+        "created_at": "2026-11-25T11:00:34.767200+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was advised to review meal-kit terms and conditions for cancellation policies and potential fees, regularly check account settings and upcoming orders to avoid unwanted deliveries, and contact customer service when subscription or order changes are needed.",
+        "created_at": "2026-11-25T11:00:34.770304+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is trying to cut down on eating out and has been using coupons for online food delivery services such as Grubhub and UberEats.",
+        "created_at": "2026-11-25T11:01:29.514586+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was told Grubhub first-time users could get 15% off their first order with code GRUB15, earn $10 in credits per successful referral, and find daily deals and loyalty benefits through Grubhub Perks.",
+        "created_at": "2026-11-25T11:01:29.517768+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was told UberEats first-time users could get $5 off their first order with code EATS5, earn $5 in credits per successful referral, and find limited-time promo codes; the assistant also mentioned Uber Rewards points could be redeemed for UberEats credits.",
+        "created_at": "2026-11-25T11:01:29.521239+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant also provided delivery-service offers: DoorDash new users could get $5 off with DOORDASH5, Postmates first-time users $10 off with POSTMATES10, and Caviar new users 20% off with CAVIAR20. The assistant suggested stacking discounts, checking local restaurant offers, and following services on social media for promotions.",
+        "created_at": "2026-11-25T11:01:29.525571+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User has been using online food delivery services frequently lately, especially UberEats.",
+        "created_at": "2026-11-25T11:02:07.978890+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was advised to prioritize a meal-kit service that accommodates any non-negotiable dietary requirements; if there are no strict requirements, balance dietary fit with recipe variety. Sun Basket and Home Chef were cited as offering a range of recipes and catering to various dietary needs, while Purple Carrot focuses on vegan meals and Green Chef on organic and non-GMO options.",
+        "created_at": "2026-11-25T11:02:07.983370+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User plans to prioritize meal-kit services that cater to specific dietary needs and is trying to reduce carbohydrate and sugar intake; this is a priority in evaluating Sun Basket and Home Chef.",
+        "created_at": "2026-11-25T11:03:01.807272+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was advised that Sun Basket offers a Low-Carb plan with fewer than 35 g net carbs per serving, carb counts, a Sugar-Conscious filter, and a Diabetic-Friendly plan. Home Chef was described as offering a Low-Carb plan with fewer than 30 g net carbs per serving, carb counts, dietary-preference customization, and some sugar-free or low-sugar recipes; Sun Basket was suggested as the stronger fit for low-carb and sugar-conscious variety.",
+        "created_at": "2026-11-25T11:03:01.812597+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User plans to examine Sun Basket’s Low-Carb meal plan to see whether it fits their dietary needs and asked about its pricing and delivery options.",
+        "created_at": "2026-11-25T11:03:49.449479+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was told Sun Basket’s Low-Carb plan starts at $11.49 per serving, with a minimum of 3 meals for 2 people weekly, totaling $68.94 (about $34.47 per meal for the two-person plan). Other plans were quoted at $9.99–$12.99 per serving.",
+        "created_at": "2026-11-25T11:03:49.453755+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was told Sun Basket delivers to the 48 contiguous U.S. states, with Tuesday, Wednesday, or Thursday delivery depending on location and morning (8 a.m.–1 p.m.) or afternoon (1 p.m.–8 p.m.) windows. The assistant also said Sun Basket allows skipping weeks, pausing, or canceling at any time, and offers free shipping on orders over $60.",
+        "created_at": "2026-11-25T11:03:49.458256+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was told Sun Basket offers 18 new recipes each week, ingredient swaps and different protein choices, and sources organic produce and responsibly sourced meats. The assistant also mentioned new-customer discounts of $20–$40 off a first order and $25 in credits for each successful referral.",
+        "created_at": "2026-11-25T11:03:49.462242+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User plans to order food through UberEats again during the week of November 23, 2026, and received 20% off an UberEats order during the week of November 16, 2026, which User found awesome.",
+        "created_at": "2026-11-25T11:54:42.151118+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "For finding UberEats deals, User was advised to check the app or website’s Deals/Promotions section, sign up for email offers, follow UberEats on social media, ask friends or family for referral codes, search RetailMeNot, Coupons.com, or Groupon, check cashback apps such as Rakuten, TopCashback, or Ibotta, and look for personalized offers by email. The assistant advised checking each offer’s terms, location eligibility, and order requirements.",
+        "created_at": "2026-11-25T11:54:42.155808+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User was advised that newly added restaurants, chain restaurants such as McDonald's, Subway, and Pizza Hut, fast-food and quick-service places, Asian cuisine restaurants, restaurants with vegetarian or vegan options, breakfast or brunch spots, and local independent eateries may be more likely to offer delivery promotions, though availability varies by location, audience, and season. The assistant also suggested filtering UberEats by “Deals” or “Promotions,” checking restaurant websites and social media, joining loyalty programs or email lists, and reviewing offer terms.",
+        "created_at": "2026-11-25T11:55:24.795060+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is considering ordering again from a new Italian restaurant downtown around November 25, 2026, and wants to know whether it offers promotions or discounts.",
+        "created_at": "2026-11-25T11:56:06.169069+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "For the new downtown Italian restaurant, User was advised to check its UberEats listing and social media, sign up for its email newsletter, look for first-order discounts or bundle deals such as pasta with salad and bread, and contact the restaurant directly about special offers.",
+        "created_at": "2026-11-25T11:56:06.172457+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User plans to check the new downtown Italian restaurant's social media pages and website for promotions and is considering trying its veggie lasagna.",
+        "created_at": "2026-11-25T11:56:23.893023+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "To assess the new downtown Italian restaurant's veggie lasagna, User was advised to check customer reviews on UberEats, Yelp, or Google Reviews, read the menu description, contact the restaurant, and look for dish photos or descriptions on social media.",
+        "created_at": "2026-11-25T11:56:23.896435+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User plans to check reviews and the menu description for the veggie lasagna at the new Italian restaurant downtown before deciding whether to order it.",
+        "created_at": "2026-11-25T11:57:00.313843+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was advised that UberEats discounts typically apply to the entire order, though a restaurant may separately discount a specific dish or offer deals such as buy-one-get-one-free. For a veggie-lasagna-specific promotion, the assistant recommended checking the restaurant’s UberEats page, social media, or website, contacting the restaurant, and reviewing the offer terms.",
+        "created_at": "2026-11-25T11:57:00.318308+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was advised that delivery-fee discounts are less common than food-item discounts on delivery platforms like UberEats, but may be available through first-time-user offers, promo codes, free-delivery thresholds, subscriptions such as UberEats Pass for eligible orders, or limited-time promotions. The assistant also suggested checking promotions, newsletters or loyalty programs, cashback tools, and asking restaurants or platforms directly.",
+        "created_at": "2026-11-25T11:57:27.043867+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      }
+    ]
+  },
+  "search": {
+    "n_results": 200,
+    "n_evidence_memories_in_top_200": 6,
+    "first_evidence_rank": 1,
+    "results": [
+      {
+        "rank": 1,
+        "score": 0.9189375882511903,
+        "text": "User recently tried HelloFresh and received a 40% discount on the first order, which User considered a great deal.",
+        "created_at": "2026-11-25T11:00:03.944580+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 2,
+        "score": 0.8932243697913103,
+        "text": "User plans to order food through UberEats again during the week of November 23, 2026, and received 20% off an UberEats order during the week of November 16, 2026, which User found awesome.",
+        "created_at": "2026-11-25T11:54:42.151118+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 3,
+        "score": 0.8842676394304266,
+        "text": "User was given meal-kit promotion details: Blue Apron offered new customers $60 off the first three orders using code DELIVERY60; Plated offered 50% off the first order (up to $40) with code PLATED50 and sometimes free first-order shipping; HelloFresh was said to offer $20 off a future order for referring friends or family.",
+        "created_at": "2026-11-25T11:00:03.949169+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 4,
+        "score": 0.8499829535053312,
+        "text": "User was told UberEats first-time users could get $5 off their first order with code EATS5, earn $5 in credits per successful referral, and find limited-time promo codes; the assistant also mentioned Uber Rewards points could be redeemed for UberEats credits.",
+        "created_at": "2026-11-25T11:01:29.521239+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 5,
+        "score": 0.8340232225447444,
+        "text": "User was advised that delivery-fee discounts are less common than food-item discounts on delivery platforms like UberEats, but may be available through first-time-user offers, promo codes, free-delivery thresholds, subscriptions such as UberEats Pass for eligible orders, or limited-time promotions. The assistant also suggested checking promotions, newsletters or loyalty programs, cashback tools, and asking restaurants or platforms directly.",
+        "created_at": "2026-11-25T11:57:27.043867+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 6,
+        "score": 0.8202448953718229,
+        "text": "User has been using online food delivery services frequently lately, especially UberEats.",
+        "created_at": "2026-11-25T11:02:07.978890+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 7,
+        "score": 0.81850232602427,
+        "text": "For finding UberEats deals, User was advised to check the app or website’s Deals/Promotions section, sign up for email offers, follow UberEats on social media, ask friends or family for referral codes, search RetailMeNot, Coupons.com, or Groupon, check cashback apps such as Rakuten, TopCashback, or Ibotta, and look for personalized offers by email. The assistant advised checking each offer’s terms, location eligibility, and order requirements.",
+        "created_at": "2026-11-25T11:54:42.155808+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 8,
+        "score": 0.8138180866801298,
+        "text": "User was advised that UberEats discounts typically apply to the entire order, though a restaurant may separately discount a specific dish or offer deals such as buy-one-get-one-free. For a veggie-lasagna-specific promotion, the assistant recommended checking the restaurant’s UberEats page, social media, or website, contacting the restaurant, and reviewing the offer terms.",
+        "created_at": "2026-11-25T11:57:00.318308+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 9,
+        "score": 0.811052443494237,
+        "text": "For the new downtown Italian restaurant, User was advised to check its UberEats listing and social media, sign up for its email newsletter, look for first-order discounts or bundle deals such as pasta with salad and bread, and contact the restaurant directly about special offers.",
+        "created_at": "2026-11-25T11:56:06.172457+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 10,
+        "score": 0.8087443006641468,
+        "text": "User is trying to cut down on eating out and has been using coupons for online food delivery services such as Grubhub and UberEats.",
+        "created_at": "2026-11-25T11:01:29.514586+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 11,
+        "score": 0.8019263303399251,
+        "text": "User was advised that newly added restaurants, chain restaurants such as McDonald's, Subway, and Pizza Hut, fast-food and quick-service places, Asian cuisine restaurants, restaurants with vegetarian or vegan options, breakfast or brunch spots, and local independent eateries may be more likely to offer delivery promotions, though availability varies by location, audience, and season. The assistant also suggested filtering UberEats by “Deals” or “Promotions,” checking restaurant websites and social media, joining loyalty programs or email lists, and reviewing offer terms.",
+        "created_at": "2026-11-25T11:55:24.795060+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 12,
+        "score": 0.7985746930304318,
+        "text": "User was told Grubhub first-time users could get 15% off their first order with code GRUB15, earn $10 in credits per successful referral, and find daily deals and loyalty benefits through Grubhub Perks.",
+        "created_at": "2026-11-25T11:01:29.517768+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 13,
+        "score": 0.7753695128129624,
+        "text": "User was told Sun Basket offers 18 new recipes each week, ingredient swaps and different protein choices, and sources organic produce and responsibly sourced meats. The assistant also mentioned new-customer discounts of $20–$40 off a first order and $25 in credits for each successful referral.",
+        "created_at": "2026-11-25T11:03:49.462242+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 14,
+        "score": 0.7632234042767208,
+        "text": "User was also recommended Sun Basket ($40 off the first order with code SUN40), Home Chef ($30 off the first order with code HOME30), and Green Chef (50% off the first order, up to $50, with code GREEN50). Sun Basket was noted to offer vegan, gluten-free, and low-carb options, while Green Chef focuses on organic and non-GMO ingredients.",
+        "created_at": "2026-11-25T11:00:03.954304+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 15,
+        "score": 0.7568589067844836,
+        "text": "User is considering taking a closer look at Sun Basket and Home Chef and wants to compare their customer service and how easily orders can be skipped or canceled.",
+        "created_at": "2026-11-25T11:00:34.761943+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 16,
+        "score": 0.7566925798345802,
+        "text": "To assess the new downtown Italian restaurant's veggie lasagna, User was advised to check customer reviews on UberEats, Yelp, or Google Reviews, read the menu description, contact the restaurant, and look for dish photos or descriptions on social media.",
+        "created_at": "2026-11-25T11:56:23.896435+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 17,
+        "score": 0.746662688704159,
+        "text": "The assistant also provided delivery-service offers: DoorDash new users could get $5 off with DOORDASH5, Postmates first-time users $10 off with POSTMATES10, and Caviar new users 20% off with CAVIAR20. The assistant suggested stacking discounts, checking local restaurant offers, and following services on social media for promotions.",
+        "created_at": "2026-11-25T11:01:29.525571+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 18,
+        "score": 0.7352255700796517,
+        "text": "User is considering ordering again from a new Italian restaurant downtown around November 25, 2026, and wants to know whether it offers promotions or discounts.",
+        "created_at": "2026-11-25T11:56:06.169069+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 19,
+        "score": 0.7106106126196869,
+        "text": "User was advised to review meal-kit terms and conditions for cancellation policies and potential fees, regularly check account settings and upcoming orders to avoid unwanted deliveries, and contact customer service when subscription or order changes are needed.",
+        "created_at": "2026-11-25T11:00:34.770304+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 20,
+        "score": 0.7079312338188266,
+        "text": "User was told Sun Basket offers phone, email, and chat support and allows skipping or canceling orders up to 5 days before delivery through an online account or customer service. Home Chef offers phone, email, and chat support and allows skipping or canceling by 12 p.m. CST on the Friday before delivery; its subscription can also be paused or canceled, and its Customize It feature allows ingredient or recipe swaps.",
+        "created_at": "2026-11-25T11:00:34.767200+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 21,
+        "score": 0.7064931055334791,
+        "text": "Other FEE components described were a Market Network hub for developing and managing projects, sharing knowledge and data, building user profiles, and receiving rewards; Buying Groups that aggregate orders so suppliers can bid on them and improve efficiency and cost-effectiveness; and a Data Comms Platform that analyzes Fresh Earth Index data on impact, growth, milestones, and ecosystem participation.",
+        "created_at": "2026-11-25T11:16:06.253861+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 22,
+        "score": 0.7057671927936962,
+        "text": "User plans to check reviews and the menu description for the veggie lasagna at the new Italian restaurant downtown before deciding whether to order it.",
+        "created_at": "2026-11-25T11:57:00.313843+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 23,
+        "score": 0.67090102148675,
+        "text": "The assistant suggested using the Walgreens app to earn points or save money through prescription refills and transfers, photo orders, and sharing rewards with family and friends; it also recommended checking the app daily for exclusive deals and bonus-point offers and monitoring points and expiration dates.",
+        "created_at": "2026-11-25T12:18:50.045918+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 24,
+        "score": 0.6667656603927368,
+        "text": "User was told Sun Basket delivers to the 48 contiguous U.S. states, with Tuesday, Wednesday, or Thursday delivery depending on location and morning (8 a.m.–1 p.m.) or afternoon (1 p.m.–8 p.m.) windows. The assistant also said Sun Basket allows skipping weeks, pausing, or canceling at any time, and offers free shipping on orders over $60.",
+        "created_at": "2026-11-25T11:03:49.458256+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 25,
+        "score": 0.6549544996053486,
+        "text": "User was advised that Walgreens Balance Rewards points can be redeemed on sale items, including BOGO offers, and combined with digital coupons; the coupon discount is applied first, then points reduce the remaining eligible purchase amount. Points cannot cover sales tax or fees, and some coupons may have restrictions.",
+        "created_at": "2026-11-25T12:17:38.089678+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 26,
+        "score": 0.652629365907984,
+        "text": "User wants the Fresh Earth components listed again in a logical order with clear references so future communication uses consistent terminology. User wants to finalize the detailed component list before restarting the deck, then have the components linked together and an explanation of how they synchronize a global movement and provide its tools.",
+        "created_at": "2026-11-25T11:16:06.265971+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 27,
+        "score": 0.6283093478089805,
+        "text": "User is increasingly impatient about not receiving cremation-popularity statistics for their area, says they do not have time for further delays, and insists the assistant find the information; the geographic area is still unspecified.",
+        "created_at": "2026-11-25T11:54:10.498110+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 28,
+        "score": 0.6202883390332695,
+        "text": "While comparing microwave capacities, User questioned whether the 1.7-cubic-foot microwave is 1.47 inches less deep than the 1.9-cubic-foot model, assuming both retain dimensions of 20.5 inches wide and 10.25 inches high. The assistant confirmed that difference in its opening, but its calculation instead yielded an approximately 0.45-inch depth difference.",
+        "created_at": "2026-11-25T10:45:09.249686+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 29,
+        "score": 0.6110385569896374,
+        "text": "User was advised to compare meal-kit reviews, recipe variety and quality, dietary accommodations, pricing and subscription flexibility, and cancellation and refund policies before choosing a service.",
+        "created_at": "2026-11-25T11:00:03.956983+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 30,
+        "score": 0.5960970627819865,
+        "text": "To reduce the user's commute expenses, the assistant suggested carpooling or ride-sharing, using public transportation or discounted passes, walking or biking, asking about one or two work-from-home days or full-time telecommuting, using park-and-ride, choosing fuel-efficient routes, and tracking spending with budgeting apps such as Mint or Personal Capital.",
+        "created_at": "2026-11-25T10:40:57.602485+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 31,
+        "score": 0.592521688756334,
+        "text": "The assistant stated that the Toyota Corolla Hybrid received a 5-star overall NHTSA safety rating and was named an IIHS Top Safety Pick+, and noted available Qi-compatible wireless charging, moonroof, heated seats, and LED headlights. The assistant listed LE, XLE, and Limited trims, with LE as the most affordable.",
+        "created_at": "2026-11-25T11:11:34.645412+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 32,
+        "score": 0.5863656376063652,
+        "text": "For the grandmother's memorial garden stone or plaque, the assistant suggested inscription wording that identifies her as the user's maternal grandmother, includes her birth and death dates, and may mention that her love of gardening lives on. The assistant also advised choosing weather-durable material, an appropriately sized plaque, a design and color suited to the garden, and carefully proofreading the inscription before ordering.",
+        "created_at": "2026-11-25T12:29:07.763939+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 33,
+        "score": 0.5839777086404675,
+        "text": "For the user's campaign, the assistant explained ROI as (gain from investment − cost of investment) ÷ cost of investment; for example, $1,000 in ad spend producing $1,500 in revenue yields 50% ROI. ROI helps assess whether spend is justified, compare channels for budget allocation, and guide decisions. The assistant explained CAC as total marketing and sales expenses ÷ new customers acquired; $10,000 spent to acquire 100 customers yields $100 CAC. CAC can reveal inefficiencies, inform break-even pricing, and be compared with CLV to assess sustainability.",
+        "created_at": "2026-11-25T11:48:26.477656+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 34,
+        "score": 0.5774350341473445,
+        "text": "To help visualize the microwave capacity difference, the assistant suggested measuring a familiar microwave and comparing its dimensions with a box holding 0.2 cubic feet, or looking at microwave pictures or videos alongside familiar objects.",
+        "created_at": "2026-11-25T10:43:27.237063+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 35,
+        "score": 0.5705126889860672,
+        "text": "While comparing microwave capacities, User questioned whether 0.2 cubic feet could be visualized as a 6×6×6-inch box. The assistant revised the analogy to approximately 8×8×5 inches, but its subsequent calculation gave a contradictory height of 0.0375 inches.",
+        "created_at": "2026-11-25T10:43:07.598196+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 36,
+        "score": 0.5683864801299305,
+        "text": "To investigate why the user's train is more crowded on Tuesdays and Thursdays, the assistant suggested comparing train schedules and frequency by day, checking local event and school or university schedules, asking fellow commuters, and contacting the train operator or transportation authority for passenger-traffic data.",
+        "created_at": "2026-11-25T10:41:39.707937+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 37,
+        "score": 0.5599420654242745,
+        "text": "The assistant's illustrative campaign plan used a $50,000 budget and a 3-person team, with weeks 1–2 for planning and content creation, weeks 3–4 for launch and promotion, and weeks 5–6 for optimization and evaluation. Suggested KPIs included website traffic, social media engagement, lead generation, sales revenue, and average order value.",
+        "created_at": "2026-11-25T11:46:12.133457+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 38,
+        "score": 0.5598063145795511,
+        "text": "For the user's campaign, the assistant illustrated a SMART goal for a new product launch: increase brand awareness by 20% among 18–35-year-olds within 6 weeks and reach $100,000 in sales revenue within 3 months of launch. Supporting targets included 10% more social media followers, 15% more website traffic, 500 leads within 2 months, $50,000 in first-month sales, and a 10% increase in average order value within 2 months.",
+        "created_at": "2026-11-25T11:46:12.128893+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 39,
+        "score": 0.5459850276538377,
+        "text": "The assistant estimated that the Canon Rebel T5i could sell for about $200–$400 depending on condition and accessories: $200–$250 for body only, $250–$350 with the EF-S 18–55mm kit lens, and $300–$400 with additional lenses or accessories. The assistant recommended comparing similar listings and exercising caution when arranging Craigslist or Facebook Marketplace sales.",
+        "created_at": "2026-11-25T10:39:05.667483+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 40,
+        "score": 0.5347839276555565,
+        "text": "The assistant described Steven Sater as a playwright, lyricist, and screenwriter who wrote the book and lyrics for “Spring Awakening.” Sater was inspired by Frank Wedekind’s play and was praised for poetic, expressive lyrics; the assistant said he received the Tony Award for Best Book of a Musical.",
+        "created_at": "2026-11-25T10:50:30.510579+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 41,
+        "score": 0.5262921758428044,
+        "text": "The assistant identified Michael Mayer as the director of the original Broadway production of “Spring Awakening” and Bill T. Jones as its choreographer; both received Tony Award nominations for their work.",
+        "created_at": "2026-11-25T10:50:30.538866+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 42,
+        "score": 0.5179145384242321,
+        "text": "User's microwave is 20.5 inches wide and 10.25 inches high; User is comparing its depth with a microwave that has 0.2 cubic feet less capacity.",
+        "created_at": "2026-11-25T10:44:57.800828+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 43,
+        "score": 0.4908297969944656,
+        "text": "The assistant described Duncan Sheik, a singer-songwriter and composer with an alternative-rock background, as the composer of “Spring Awakening”; Sheik was drawn to Frank Wedekind’s play after Steven Sater introduced it to him, and his score blends alternative rock, folk, and pop. The assistant said Sheik received the Tony Award for Best Original Score.",
+        "created_at": "2026-11-25T10:50:30.506267+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 44,
+        "score": 0.48536586284397265,
+        "text": "User asked how to visualize the difference between 1.9-cubic-foot and 1.7-cubic-foot microwave capacities, indicating they are comparing these microwave sizes.",
+        "created_at": "2026-11-25T10:42:24.539008+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 45,
+        "score": 0.47018778428388713,
+        "text": "User was recommended Bionic ReliefGrip Gardening Gloves, Atlas Nitrile Gloves, Carhartt Women's Gardening Gloves, Exemplary Gardens Gardening Gloves, and Garden Works Ultra Grip Gloves. The advice was to compare material, grip, comfort, protection, and durability when choosing gloves.",
+        "created_at": "2026-11-25T11:32:49.640237+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 46,
+        "score": 0.4677761259310701,
+        "text": "User finds it hard to believe that some people prioritize profit over environmental preservation and wonders whether environmental protection will ever be valued more highly than economic gain.",
+        "created_at": "2026-11-25T11:36:58.285135+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 47,
+        "score": 0.46637887189206656,
+        "text": "User was told Walgreens Balance Rewards earns 10 points per $1 on qualifying purchases, with higher rates of 20 points per $1 on vitamins, supplements, healthcare, and wellness products, and 15 points per $1 on baby, childcare, beauty, and personal care products. Bonus-point offers may add 100–1,000 or more points per item; 1,000 points can be redeemed for $1 off a future purchase.",
+        "created_at": "2026-11-25T12:16:53.785518+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 48,
+        "score": 0.4557776014506464,
+        "text": "User was encouraged to pair the Gucci silk scarf with the $10 Target tops for a high-low outfit, experimenting with combinations that feel confident and comfortable.",
+        "created_at": "2026-11-25T12:25:44.374043+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 49,
+        "score": 0.4332198418064303,
+        "text": "User was told that the Corolla Hybrid’s cabin is insulated to reduce road noise and vibrations, and its driving features include adaptive cruise control, Lane Departure Alert, and Automatic High Beams.",
+        "created_at": "2026-11-25T11:14:25.013320+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 50,
+        "score": 0.429295653689855,
+        "text": "For the user's Palm Springs trip in March, the assistant said typical average highs are around 79°F (26°C) and lows around 54°F (12°C), with significant nighttime cooling, and recommended packing layers for evenings outdoors.",
+        "created_at": "2026-11-25T12:22:21.021005+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 51,
+        "score": 0.4193692549080283,
+        "text": "For the post-apocalyptic village quest, the assistant provided two return scenarios: on success, the children are safe and the user receives Stormbringer; on failure, the weapon is withheld, but the user may make amends by helping protect the village.",
+        "created_at": "2026-11-25T11:18:40.534960+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 52,
+        "score": 0.41691497507337943,
+        "text": "The assistant said the Nike Air Zoom Freak 3 may work for occasional casual tennis because its heel-and-forefoot Zoom Air cushioning, herringbone traction, high-cut collar, and Flywire support can help with court movement, but its stiff forefoot and substantial heel-to-toe drop are less suited to tennis than purpose-built shoes. For frequent or serious tennis, Nike Air Zoom Vapor or Adidas Barricade were suggested.",
+        "created_at": "2026-11-25T11:05:00.808767+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 53,
+        "score": 0.41289538078275906,
+        "text": "The assistant suggested choosing an art kit according to the niece’s age, skill level, and interests, with simpler beginner materials for someone just starting and higher-quality supplies for a more experienced artist. Suggested shopping sources included Michael’s, Hobby Lobby, Amazon, and specialty toy stores, with decent kits typically costing $30–$100.",
+        "created_at": "2026-11-25T12:02:14.898059+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 54,
+        "score": 0.4096106981483782,
+        "text": "The assistant said “Spring Awakening” premiered on Broadway in 2006, won eight Tony Awards including Best Musical, Best Book, and Best Original Score, and received the Grammy Award for Best Musical Show Album in 2008.",
+        "created_at": "2026-11-25T10:49:16.852000+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 55,
+        "score": 0.407265307289975,
+        "text": "The assistant described Corolla Hybrid comfort features as including heated seats on higher trims, a power-adjustable driver’s seat, lumbar support, dual-zone climate control, premium fabric or leather trim depending on trim, and 60/40 split-folding rear seats.",
+        "created_at": "2026-11-25T11:12:59.252325+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 56,
+        "score": 0.39720231754516444,
+        "text": "User was told that wider Walker Edison alternatives may suit their device-storage needs: a 60-inch-wide Modern Farmhouse Console Table, a 64-inch-wide Rustic Wood Console Table (18 inches deep and 32 inches high), and a 72-inch-wide Modern Farmhouse Console Table. The assistant said the wider models have adjustable shelves and cabinets, but their interior dimensions and shelf configurations may differ from the original.",
+        "created_at": "2026-11-25T11:08:43.121264+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 57,
+        "score": 0.3924784547284129,
+        "text": "For the user's minimalist coffee table, a sculpture height of 6–12 inches (15–30 cm) was recommended, with width and depth roughly one-half to two-thirds of its height. Suggested sizes were 6–8 inches high for small tables (30–40 inches in diameter), 8–10 inches for medium tables (40–50 inches), and 10–12 inches for large tables (50–60 inches); leave negative space and balance its visual weight with other objects.",
+        "created_at": "2026-11-25T10:33:53.987499+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 58,
+        "score": 0.3755714443515884,
+        "text": "The assistant described the Toyota Corolla Hybrid as having Toyota Safety Sense 2.0, including Pre-Collision System with Pedestrian Detection, Full-Speed Dynamic Radar Cruise Control, Lane Departure Alert with Steering Assist, Automatic High Beams, and Lane Tracing Assist; it also listed seven airbags, a rearview camera, blind spot monitoring, and Rear Cross Traffic Alert.",
+        "created_at": "2026-11-25T11:11:34.637445+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 59,
+        "score": 0.3633961166664902,
+        "text": "User was recommended 'A Spy at the Heart of the Third Reich: The Extraordinary Story of Fritz Kolbe, America's Most Important Spy in World War II' by Lucas Delattre, which includes Virginia Hall's story, and 'Code Name: Lise: The True Story of the Woman Who Became WWII's Most Highly Decorated Spy' by Larry Loftis, described as a novelized biography of Odette Sansom.",
+        "created_at": "2026-11-25T10:53:59.027612+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 60,
+        "score": 0.3588451741918635,
+        "text": "For choosing an art kit for the user's niece, the assistant recommended matching supplies to her age, skill level, and interests: preschoolers (3–5) should have washable, non-toxic, easy-to-handle tools with few small parts; ages 6–7 can use varied basic supplies; ages 8–10 may suit broader or more focused kits with materials such as acrylics or pastels; and ages 11+ may suit higher-quality, specialized tools. The assistant also suggested checking reviews, product descriptions, and manufacturer age guidance.",
+        "created_at": "2026-11-25T12:03:36.985508+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 61,
+        "score": 0.35393505862137864,
+        "text": "User plans to examine Sun Basket’s Low-Carb meal plan to see whether it fits their dietary needs and asked about its pricing and delivery options.",
+        "created_at": "2026-11-25T11:03:49.449479+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 62,
+        "score": 0.33585137202797205,
+        "text": "User plans to prioritize meal-kit services that cater to specific dietary needs and is trying to reduce carbohydrate and sugar intake; this is a priority in evaluating Sun Basket and Home Chef.",
+        "created_at": "2026-11-25T11:03:01.807272+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 63,
+        "score": 0.3357561893826174,
+        "text": "The assistant described Walgreens app features including a shopping list and cart for pickup or delivery, a store locator with hours and services, prescription refills and transfers plus medication-schedule management, photo printing and gifts, barcode scanning for prices and product details, and push notifications for personalized offers, reminders, sales, and points expiration.",
+        "created_at": "2026-11-25T12:18:50.042346+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 64,
+        "score": 0.333281688,
+        "text": "User wants the Fresh Earth Ecosystem materials to include the problem, cost, solution, opportunity, auditing, the digital twin, and the FE Impact Sandbox. User wants the supply chain to be called the FESC, meaning Fresh Earth Supply Chain.",
+        "created_at": "2026-11-25T11:16:29.043470+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 65,
+        "score": 0.33194427400000004,
+        "text": "User was given the example that Uber's 2017 data breach exposed personal information belonging to 57 million customers and drivers after a hacker accessed a third-party vendor's code on an open-source platform. The response said Uber paid a $148 million settlement.",
+        "created_at": "2026-11-25T10:32:41.224691+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 66,
+        "score": 0.317407348,
+        "text": "User bought a 50mm f/1.8 prime lens at Best Buy for $150 after getting a great deal and says the lens has been a game-changer for their photography.",
+        "created_at": "2026-11-25T10:36:00.127575+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 67,
+        "score": 0.31301913862137865,
+        "text": "User was told Sun Basket’s Low-Carb plan starts at $11.49 per serving, with a minimum of 3 meals for 2 people weekly, totaling $68.94 (about $34.47 per meal for the two-person plan). Other plans were quoted at $9.99–$12.99 per serving.",
+        "created_at": "2026-11-25T11:03:49.453755+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 68,
+        "score": 0.31152150599999995,
+        "text": "User has oatmeal with banana and honey on weekends, and this has become one of their favorite breakfasts.",
+        "created_at": "2026-11-25T12:32:19.517615+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 69,
+        "score": 0.308604814,
+        "text": "User clarified that the Fresh Earth community and Expert Network should be treated as one community, empowered by tools in the FEE. User said the component list also needs stakeholders, the B2B Marketplace Sandbox, projects, validation systems, widgets, programs, farm plans, and health plans; health plans combine programs developed by designers and added to a library of validated systems.",
+        "created_at": "2026-11-25T11:16:06.262380+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 70,
+        "score": 0.30812260890782955,
+        "text": "For the week of November 23, 2026, the assistant reported Walgreens promotions that may vary by location: select household goods on BOGO 50% or BOGO, 20% off cleaning supplies, $1 off select batteries, bulbs, and air filters, digital coupons of $1–$2, and bonus offers of 2,000 Balance Rewards points on qualifying spending. Online deals included free shipping over $35 and 10% off household essentials; the assistant advised checking the local ad or app and stacking eligible deals.",
+        "created_at": "2026-11-25T12:17:07.099038+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 71,
+        "score": 0.306663786,
+        "text": "User signed up for a ride-sharing program around the week of November 18, 2026, and colleague Rachel agreed to carpool with User on Fridays to help reduce commute expenses.",
+        "created_at": "2026-11-25T10:41:13.122289+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 72,
+        "score": 0.3061777369078295,
+        "text": "The assistant recommended Crest toothpaste, toothbrushes, and mouthwash; Oral-B toothbrushes and dental-care products; Pantene hair-care products; Tide laundry products; and Febreze products as brands said to earn 20 points per dollar. It also highlighted Tide Pods, Crest Whitestrips, Oral-B electric toothbrushes, Pantene Pro-V shampoo and conditioner, and Febreze Air Effects, and suggested combining sales, digital coupons, bonus offers, bulk purchases, Walgreens app deals, and cashback apps such as Ibotta, Fetch Rewards, and Checkout 51.",
+        "created_at": "2026-11-25T12:18:38.517649+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 73,
+        "score": 0.30518888,
+        "text": "User tracks commute expenses with an app and had spent $240 on commuting so far in November 2026. User is trying to reduce expenses and wants ideas for lowering commute costs.",
+        "created_at": "2026-11-25T10:40:57.598113+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 74,
+        "score": 0.30477976371628374,
+        "text": "The assistant described Fresh Earth Token (FET) as both a unit of account within the Fresh Earth Ecosystem that can be traded on the open market and a token used to reward positive impact and incentivize participation.",
+        "created_at": "2026-11-25T11:16:59.867840+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 75,
+        "score": 0.30468512400000003,
+        "text": "The Fresh Earth Ecosystem (FEE) component list included Fresh Earth Token (FET), a digital token representing ecosystem impact value; Fresh Earth Rewards (FER), a system for redistributing tokens, wealth, and participation as incentives for impact and stakeholder ownership; and Fresh Earth Impact Validation (FEIV), a measurement and valuation system tied to a global standard and four top-level KPIs, each containing additional KPIs.",
+        "created_at": "2026-11-25T11:16:06.243702+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 76,
+        "score": 0.3042361725896415,
+        "text": "User plans to check the new downtown Italian restaurant's social media pages and website for promotions and is considering trying its veggie lasagna.",
+        "created_at": "2026-11-25T11:56:23.893023+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 77,
+        "score": 0.30162768,
+        "text": "User is considering organizing a food drive and sandwich-making station as part of the planned children’s volunteer day at the local community center, inspired by volunteering at a local synagogue’s community outreach program, where User helped serve meals to people experiencing homelessness. User described that experience as humbling and wants to keep making a difference in the community.",
+        "created_at": "2026-11-25T11:43:11.645822+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 78,
+        "score": 0.29999663137513816,
+        "text": "User is considering taking up swimming as another recreational sport. User used to swim competitively in high school and misses being in the water.",
+        "created_at": "2026-11-25T12:21:02.724012+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 79,
+        "score": 0.2956108,
+        "text": "User bought a new lamp from IKEA around November 22, 2026, and finds it convenient for charging their phone while watching TV.",
+        "created_at": "2026-11-25T11:09:11.783758+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 80,
+        "score": 0.2940730532392755,
+        "text": "User was advised that Sun Basket offers a Low-Carb plan with fewer than 35 g net carbs per serving, carb counts, a Sugar-Conscious filter, and a Diabetic-Friendly plan. Home Chef was described as offering a Low-Carb plan with fewer than 30 g net carbs per serving, carb counts, dietary-preference customization, and some sugar-free or low-sugar recipes; Sun Basket was suggested as the stronger fit for low-carb and sugar-conscious variety.",
+        "created_at": "2026-11-25T11:03:01.812597+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 81,
+        "score": 0.29247544063745023,
+        "text": "The assistant described Fresh Earth Impact Validation (FEIV) as using the Guardian Authentication platform to source and validate impact data, then calculate the Fresh Earth Index (FESI), which scores the ecosystem across Health, Economy, Food Quality, and Environment KPIs.",
+        "created_at": "2026-11-25T11:16:59.871387+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 82,
+        "score": 0.2906915453106893,
+        "text": "User was advised to prioritize a meal-kit service that accommodates any non-negotiable dietary requirements; if there are no strict requirements, balance dietary fit with recipe variety. Sun Basket and Home Chef were cited as offering a range of recipes and catering to various dietary needs, while Purple Carrot focuses on vegan meals and Green Chef on organic and non-GMO options.",
+        "created_at": "2026-11-25T11:02:07.983370+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 83,
+        "score": 0.28866914777689245,
+        "text": "User is considering buying toiletries and household essentials during the week of November 25, 2026, and wants to maximize Walgreens Balance Rewards points and savings.",
+        "created_at": "2026-11-25T12:18:38.511071+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 84,
+        "score": 0.28822412000000003,
+        "text": "For the user's Palm Springs visit, the assistant recommended vegan-friendly options: Nature's Health Food & Cafe, Native Foods Cafe, Luscious Lorraine's Organic Cafe, Palm Greens Cafe, Watercress Vietnamese Bistro, Chef Tanya's Kitchen, and Wilma & Frieda's Cafe. The assistant also suggested HappyCow for finding vegan and vegetarian restaurants.",
+        "created_at": "2026-11-25T12:23:12.764978+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 85,
+        "score": 0.28735172000000003,
+        "text": "The FEE components described included an Expert Community—an autonomous, decentralized, transparent, community-governed ecosystem with open-source, independently verifiable impact measures—and a Consumer Movement app for digitizing consumer demand, preferences, and participation. The Marketplace was described as a four-sided e-commerce platform connecting consumers and farmers for produce, and designers and manufacturers for programs and products, with packers, drivers, and physical stores in the supply chain.",
+        "created_at": "2026-11-25T11:16:06.249696+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 86,
+        "score": 0.285226888,
+        "text": "User was additionally informed that traditional retailers compete with Amazon by using virtual reality and mobile apps in stores, offering same-day delivery, partnering with technology companies on AI and IoT, optimizing staffing, and adopting lean supply-chain practices.",
+        "created_at": "2026-11-25T11:15:31.406234+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 87,
+        "score": 0.283690576,
+        "text": "User bought new tops from Target for $10 each and is excited to style them with the $200 Gucci silk scarf, mixing affordable clothing with a designer accessory.",
+        "created_at": "2026-11-25T12:25:44.371320+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 88,
+        "score": 0.28296361000000003,
+        "text": "For the community-center volunteer day, the assistant suggested food projects: collect non-perishable staples such as canned goods, pasta, and rice for a food bank or pantry; have children assemble sandwiches or bag lunches for a shelter or soup kitchen; pack fresh produce for distribution; or bake treats for a food bank or soup kitchen.",
+        "created_at": "2026-11-25T11:42:39.114970+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 89,
+        "score": 0.27996283841758246,
+        "text": "User plans to take a closer look at the Eagle Creek Travel Wallet, previously recommended for organizing documents for a possible Nepal trekking trip, and is evaluating whether its RFID-blocking feature meaningfully prevents credit-card skimming.",
+        "created_at": "2026-11-25T12:09:32.174640+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 90,
+        "score": 0.27963246399999997,
+        "text": "User has noticed that their train commute is usually more crowded on Tuesdays and Thursdays and is curious about what causes the pattern.",
+        "created_at": "2026-11-25T10:41:39.704158+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 91,
+        "score": 0.278876136,
+        "text": "User is trying to return to a regular spiritual practice and is open to exploring practices outside their comfort zone. In October 2026, User attended an Islamic prayer service downtown and later an iftar dinner at Amir’s house.",
+        "created_at": "2026-11-25T11:38:51.407388+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 92,
+        "score": 0.27879292750449547,
+        "text": "User found the gardening glove recommendations helpful and plans to check out the suggested options for a replacement pair.",
+        "created_at": "2026-11-25T11:33:25.188319+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 93,
+        "score": 0.277449764,
+        "text": "User is planning to buy a new car and is researching fuel-efficient options. Since starting a new job, User has been driving a lot and has a 45-minute commute by car; the change has been an adjustment, but User is getting used to it.",
+        "created_at": "2026-11-25T11:10:21.778131+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 94,
+        "score": 0.2765626927185716,
+        "text": "For improving User’s tennis serve, the assistant suggested practicing a consistent toss about 6–8 feet high and slightly in front, bending the knees for power, following through after contact, experimenting with grip pressure and styles, and practicing the toss, swing, and follow-through separately.",
+        "created_at": "2026-11-25T11:06:33.798949+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 95,
+        "score": 0.27631821935664336,
+        "text": "User was additionally advised to use Yelp or Google Reviews to assess local pools’ cleanliness, staff friendliness, and atmosphere, and to contact local swim clubs or Masters swimming programs, which may offer recreational sessions, workouts, and social events for adult swimmers.",
+        "created_at": "2026-11-25T12:21:45.685195+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 96,
+        "score": 0.2731428455936255,
+        "text": "User has previously experienced slow or clunky car infotainment systems and wants a user-friendly, responsive interface while researching the Toyota Corolla Hybrid's Entune 3.0 system.",
+        "created_at": "2026-11-25T11:12:15.800926+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 97,
+        "score": 0.27132145999999996,
+        "text": "User still finds it difficult to picture the size difference between 1.9-cubic-foot and 1.7-cubic-foot microwaves, despite the earlier volume comparison.",
+        "created_at": "2026-11-25T10:43:27.233717+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 98,
+        "score": 0.2703544242549801,
+        "text": "User is finalizing a report and needs to calculate and include commute expenses incurred so far during November 2026; the number of commute days and daily costs have not yet been provided.",
+        "created_at": "2026-11-25T10:40:34.603270+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 99,
+        "score": 0.2693149482162162,
+        "text": "User signed up for the Walgreens Balance Rewards loyalty program on November 25, 2026, and wants to learn how to earn points on purchases by linking the loyalty card to the Walgreens app.",
+        "created_at": "2026-11-25T12:16:39.923849+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 100,
+        "score": 0.26773640800000004,
+        "text": "The Fresh Earth Ecosystem component list includes an Industry Network where agri-food professionals, scientists, researchers, creators, farmers, manufacturers, and supply-chain entities can self-organize into groups around shared goals.",
+        "created_at": "2026-11-25T11:16:29.040090+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 101,
+        "score": 0.26719336,
+        "text": "User requested five Instagram ad taglines for someone selling New Era clothing; the assistant suggested: “Stay fresh in the latest New Era gear,” “Elevate your style with our exclusive New Era collection,” “New Era, new you. Upgrade your wardrobe today,” “Stay on top of the trend game with our New Era clothing,” and “New Era, new level. Step up your fashion game with us.”",
+        "created_at": "2026-11-25T12:25:01.018459+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 102,
+        "score": 0.26532840599999996,
+        "text": "The assistant advised that the Nike Air Zoom Freak 3 generally runs true to size but may feel snug in the toe box; people with wider feet or who prefer more room may want to try half a size up. Trying it on or checking reviews from people with similar foot shapes was suggested.",
+        "created_at": "2026-11-25T11:05:00.803957+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 103,
+        "score": 0.26513649290782954,
+        "text": "To maximize Walgreens Balance Rewards points, the assistant recommended checking the weekly ad, loading digital coupons, combining coupons with sales and bonus-point offers, shopping during bonus-point events, buying items in bulk, and using the Walgreens app to find offers and track rewards.",
+        "created_at": "2026-11-25T12:16:53.788859+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 104,
+        "score": 0.2647329901873327,
+        "text": "User bought a $200 Gucci silk scarf at the upscale mall downtown and wants to get the most out of it, especially by wearing it with casual outfits.",
+        "created_at": "2026-11-25T12:25:33.052059+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 105,
+        "score": 0.2639734440159363,
+        "text": "User is considering a new camera bag that is comfortable to wear and can hold all their gear, and has been eyeing the Peak Design Everyday Backpack.",
+        "created_at": "2026-11-25T10:38:13.210419+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 106,
+        "score": 0.2632624627552032,
+        "text": "User took the 7:15 a.m. train to downtown on Friday, November 20, 2026, which helped them get a head start on the day.",
+        "created_at": "2026-11-25T10:40:07.488583+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 107,
+        "score": 0.26015336392407595,
+        "text": "User is considering auditioning for a local community-theater production of “Rent” and wants to know whether “Spring Awakening” could help prepare them.",
+        "created_at": "2026-11-25T10:51:56.365856+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 108,
+        "score": 0.25804157577689246,
+        "text": "User plans to stock up on household essentials during the week of November 23, 2026.",
+        "created_at": "2026-11-25T12:17:07.093833+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 109,
+        "score": 0.258010029946054,
+        "text": "User confirmed that the Walgreens Balance Rewards card is now linked to the app, completing the linking process.",
+        "created_at": "2026-11-25T12:16:53.780912+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 110,
+        "score": 0.2574285085394606,
+        "text": "User expects approximately 20–25 children, ages 8–12, at the planned sandwich-making activity. User believes children in this age range can understand the importance of giving back and participate actively in making sandwiches.",
+        "created_at": "2026-11-25T11:43:40.038544+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 111,
+        "score": 0.25694998512687317,
+        "text": "For the user's six-week campaign content calendar, the assistant recommended listing channels, setting content themes and formats, and assigning content to dates using columns for date, channel, content type, theme, title, keywords/tags, and target audience. Suggested tracking status, owner, and engagement metrics; reviewing and adjusting the calendar; and managing it in Google Sheets, Trello, or CoSchedule.",
+        "created_at": "2026-11-25T11:46:40.717000+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 112,
+        "score": 0.2568250534385615,
+        "text": "The assistant identified the customer's main problems as ongoing flu and viral illnesses worsened by weather changes and sandstorms, with the customer's children repeatedly passing the illness back and forth and the illness affecting daily life.",
+        "created_at": "2026-11-25T10:48:13.681498+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 113,
+        "score": 0.25573152400000004,
+        "text": "The assistant said the FEE uses digital-twin technology to improve farm health, a transparent ledger to keep money within the ecosystem, and rewards to incentivize participation and impact; it also presented potential significant returns for investors as the ecosystem grows and scales globally.",
+        "created_at": "2026-11-25T11:16:59.877800+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 114,
+        "score": 0.2553190356123876,
+        "text": "User has lately been listening to a lot of indie-folk, especially Lucy Rose, whose albums they play on repeat while doing their skincare routine or reading before bed.",
+        "created_at": "2026-11-25T12:35:02.539004+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 115,
+        "score": 0.255189844,
+        "text": "User was recommended healthy breakfast options for sustained energy: oatmeal with fruit and nuts; avocado toast with egg; Greek yogurt with honey and berries; smoothie bowls; whole-grain waffles with fruit and yogurt; green smoothies; peanut butter banana toast; breakfast burritos with eggs, black beans, and avocado; cottage cheese with fruit and nuts; and scrambled eggs with spinach and cherry tomatoes. The assistant also suggested drinking water and including protein, complex carbohydrates, and healthy fats.",
+        "created_at": "2026-11-25T12:32:02.463370+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 116,
+        "score": 0.25456232908366533,
+        "text": "User started reading 'The Nightingale' by Kristin Hannah on November 25, 2026, and said it had already hooked them.",
+        "created_at": "2026-11-25T10:55:16.757731+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 117,
+        "score": 0.25455008,
+        "text": "User recently bought a designer handbag from Coach and Jimmy Choo heels and is considering pairing both luxury items with their Gucci silk scarf.",
+        "created_at": "2026-11-25T12:26:18.470303+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 118,
+        "score": 0.25390271200000003,
+        "text": "User has been taking blood thinners for an unspecified period and wants to verify the correct dosage, frequency, and current regimen. User reports a three-day hospital stay for anticoagulation therapy from March 18–21; the year was not specified.",
+        "created_at": "2026-11-25T11:48:55.639323+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 119,
+        "score": 0.2538556933986014,
+        "text": "In WIRED’s video “A.I. Tries 20 Jobs,” professionals tested AI on tasks from their fields, including coding a craft-beer locator website, answering a medical question, redesigning the McDonald’s logo as vegan, giving relationship advice, writing comedy, drafting a legal memo, presenting news, and creating a cocktail.",
+        "created_at": "2026-11-25T12:19:10.533615+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 120,
+        "score": 0.25354274863936066,
+        "text": "User was frustrated that the assistant apologized instead of trying to find statistics on cremation popularity, and asked it to make an effort to provide the data. User has not specified the geographic area needed to identify relevant statistics.",
+        "created_at": "2026-11-25T11:53:52.525369+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 121,
+        "score": 0.25317953800000004,
+        "text": "User recently bought a storage cube from Amazon to keep their lenses, filters, and other photography accessories tidy, and says it has been working out great.",
+        "created_at": "2026-11-25T10:38:36.894637+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 122,
+        "score": 0.2531146863136863,
+        "text": "User was recommended “In the Heights,” “Passing Strange,” “Bloody, Bloody Andrew Jackson,” “Freestyle Love Supreme,” and “The Last Five Years” as musicals with elements similar to “Hamilton”; “Spring Awakening,” “Once,” “Natasha, Pierre & The Great Comet of 1812” (also called “The Great Comet”), and “Lazarus” as options similar to “Hadestown”; and “Dear Evan Hansen,” “The Band’s Visit,” and “Jagged Little Pill” as additional suggestions.",
+        "created_at": "2026-11-25T10:48:37.116669+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 123,
+        "score": 0.252843048,
+        "text": "The assistant’s overview described Christianity and Islam as teaching heaven or paradise and hell (often depicted as fiery punishment); Judaism’s Gehenna as generally non-eternal and less central, alongside Olam Ha-Ba; Hinduism’s and Buddhism’s Naraka within cycles of rebirth, with liberation through Moksha or Nirvana; Sikhism as emphasizing liberation and rebirth rather than hell; ancient Greek and Roman afterlife realms including Tartarus, Asphodel, and Elysian Fields; and Taoism as emphasizing harmony with the Tao, with an afterlife that is not clearly defined.",
+        "created_at": "2026-11-25T11:27:15.751267+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 124,
+        "score": 0.25247508,
+        "text": "The assistant provided additional anticoagulant-specific guidance: for warfarin (Coumadin), it discussed keeping vitamin K intake in mind, cranberry product interactions, and telling a provider about antibiotics; for DOACs including apixaban (Eliquis), rivaroxaban (Xarelto), and dabigatran (Pradaxa), it advised taking them with food, avoiding grapefruit products, and reporting bleeding or unusual bruising.",
+        "created_at": "2026-11-25T11:51:07.711036+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 125,
+        "score": 0.2512634,
+        "text": "User bought a new Omega watch for $2,000 in October 2026 and plans to wear it with their Gucci silk scarf because they want an accessory that complements the watch’s sleek design.",
+        "created_at": "2026-11-25T12:26:31.420700+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 126,
+        "score": 0.250443472488189,
+        "text": "For User’s Instagram content about why people have not found their passion at work, User requested five additional reasons that are creative, blunt, and unsparing, emphasizing truth over sensitivity or politeness.",
+        "created_at": "2026-11-25T11:38:02.226447+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 127,
+        "score": 0.25004397132867134,
+        "text": "In a sales call, Lizy Thomson said she and her family were still recovering from the flu while dealing with a change in the weather. The participants also discussed illnesses circulating within families and a severe viral illness in Dubai that was described on the call as having evolved into a superbug.",
+        "created_at": "2026-11-25T10:47:52.925184+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 128,
+        "score": 0.24999409999999997,
+        "text": "User slept until 9:30 a.m. on Saturday, November 21, 2026, after a long week and said the extra sleep felt amazing.",
+        "created_at": "2026-11-25T12:31:38.005226+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 129,
+        "score": 0.24963712626173828,
+        "text": "User is considering wearing their Gucci silk scarf to a black-tie event with a recently purchased floor-length ASOS gown that cost $80, believing the scarf will add elegance.",
+        "created_at": "2026-11-25T12:26:02.811886+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 130,
+        "score": 0.24922084940239042,
+        "text": "User says the hook-setting technique taught by guide Mike on a guided Canada pike trip has been a game-changer; practicing its timing and feel on recent fishing trips has significantly improved their catch rate. User caught a 3-pound trout at Lake Michigan with buddy Alex the weekend of November 21–22, 2026.",
+        "created_at": "2026-11-25T10:57:47.943706+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 131,
+        "score": 0.248931668,
+        "text": "User is getting travel documents organized and is seriously considering a 10-day trekking trip to Nepal in summer 2027; the user wants a travel wallet or organizer with enough capacity to keep receipts and papers tidy.",
+        "created_at": "2026-11-25T12:08:59.901796+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 132,
+        "score": 0.24745540940239047,
+        "text": "User went fishing at Lake Michigan with their buddy Alex the weekend of November 21–22, 2026, and caught 12 trout using spinners and power bait.",
+        "created_at": "2026-11-25T10:55:53.680497+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 133,
+        "score": 0.24689594399999998,
+        "text": "User was informed that brick-and-mortar stores are not expected to disappear anytime soon because shoppers value seeing and touching products, taking purchases home immediately, and shopping socially; groceries, perishable goods, and furniture are also often bought in person. Retailers may stay relevant by integrating online and offline channels or using technology to improve the in-store experience.",
+        "created_at": "2026-11-25T11:15:03.067323+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 134,
+        "score": 0.24642592525896415,
+        "text": "User was given the example that Target's 2013 data breach affected more than 40 million customers and was attributed to a vulnerability in third-party vendor software used for billing, contracting, and project management. The response said Target settled with affected customers for $10 million and paid more than $100 million in legal fees and costs.",
+        "created_at": "2026-11-25T10:32:41.220676+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 135,
+        "score": 0.2459383005874126,
+        "text": "User believes individuals should take responsibility for environmental protection through everyday changes, including using public transportation, reducing waste, and conserving energy, which they believe can make a meaningful difference.",
+        "created_at": "2026-11-25T12:16:18.837571+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 136,
+        "score": 0.24584651340239044,
+        "text": "User has been reading about different religions' views of the afterlife and is reflecting on their own beliefs after a heated discussion with their friend Alex about the existence of God around October 25, 2026. User asked for books and resources on atheism and agnosticism.",
+        "created_at": "2026-11-25T11:26:13.921958+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 137,
+        "score": 0.24545212000000002,
+        "text": "For the user's niece's birthday, the assistant suggested gifts in a similar price range to the approximately $150 spent on back-to-school shopping: an art supplies kit ($50–$70), LEGO or Magna-Tiles ($50–$100), a karaoke machine or beginner instrument ($50–$100), a 3–5-book bundle such as a Harry Potter starter set ($30–$60), a National Geographic Kids subscription ($30–$40), a science kit ($40–$70), outdoor toys ($20–$50), indoor play equipment ($30–$60), sport-specific equipment ($20–$50), a Nintendo Switch Lite or LeapFrog educational gaming console ($100–$150), board games or puzzles ($20–$40), or volume-limiting kids' headphones or earbuds ($20–$40).",
+        "created_at": "2026-11-25T12:01:57.120876+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 138,
+        "score": 0.24531300444755244,
+        "text": "User was advised to find local recreational swimming sessions by searching online for nearby public pools, contacting community or recreation centers, YMCA or YWCA facilities, local colleges and universities, and swim schools or clubs; they should confirm session schedules, prices, membership requirements, and pool rules before visiting.",
+        "created_at": "2026-11-25T12:21:02.727837+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 139,
+        "score": 0.24496998799999997,
+        "text": "User was told that the Corolla Hybrid has MacPherson strut front and torsion beam rear suspension, electric power steering, and regenerative braking, with the ride and braking described as comfortable, precise, and smooth.",
+        "created_at": "2026-11-25T11:14:25.010553+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 140,
+        "score": 0.24459545322834647,
+        "text": "User plays recreational tennis at a local community center and noticed a big difference after trying a new racket; User is seeking advice to improve their serve.",
+        "created_at": "2026-11-25T12:19:34.729887+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 141,
+        "score": 0.244353776,
+        "text": "User was recommended Eagle Claw, Mustad, Gamakatsu, and Owner for hooks and sinkers, and Amazon, Bass Pro Shops, Cabela’s, TackleDirect, and FishUSA as online stores for restocking a tackle box.",
+        "created_at": "2026-11-25T10:55:53.684646+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 142,
+        "score": 0.24395541201593626,
+        "text": "The Peak Design Everyday Backpack was described to the user as a popular premium camera bag with padded shoulder straps, a hip belt, customizable interior, laptop and tablet capacity, weather resistance, and a sleek design; possible drawbacks are its price and weight when fully loaded. Alternatives recommended were the F-Stop Gear Loka UL 40L and Lowepro ProTactic 450 AW, with the best fit depending on gear, photography style, and budget.",
+        "created_at": "2026-11-25T10:38:13.215221+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 143,
+        "score": 0.24356255400000001,
+        "text": "The assistant suggested adding cinnamon or nutmeg, chopped walnuts, almonds, or chia seeds, swapping banana for berries or sliced apples, adding Greek yogurt, or trying manuka or clover honey to vary oatmeal.",
+        "created_at": "2026-11-25T12:32:19.520611+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 144,
+        "score": 0.243172548,
+        "text": "For the planned sandwich-making activity with 20–25 children ages 8–12, the assistant recommended dividing children into groups of 4–5 with specific roles such as sandwich assembly, bread preparation, filling preparation, and wrapping and labeling; each group could have a team leader or “Sandwich Captain.”",
+        "created_at": "2026-11-25T11:43:40.042553+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 145,
+        "score": 0.24315893621621623,
+        "text": "User was advised to link a Walgreens Balance Rewards card by signing in to the Walgreens app or website, choosing “Link Card,” and entering the card number, last name, and ZIP code; the assistant also said points can be earned by scanning the physical card or entering the account phone number at checkout.",
+        "created_at": "2026-11-25T12:16:39.928557+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 146,
+        "score": 0.243142462,
+        "text": "User was given the example that Capital One's 2019 data breach exposed more than 100 million customers' personal information after a firewall configuration error involving a third-party vendor. The response said Capital One faced lawsuits and regulatory fines, including an $80 million settlement with the U.S. Office of the Comptroller of the Currency.",
+        "created_at": "2026-11-25T10:32:41.215095+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 147,
+        "score": 0.24298890599999998,
+        "text": "To help the user boost energy with quick home exercise, the assistant suggested bodyweight squats, push-ups, and leg raises (3 sets of 10–12 reps each); jumping jacks, mountain climbers, wall sits, and plank holds (3 sets of 30–60 seconds each).",
+        "created_at": "2026-11-25T12:31:38.008826+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 148,
+        "score": 0.24293825322834647,
+        "text": "User is considering adding a community service project, possibly a food or clothing drive, to the planned children’s volunteer day at the local community center.",
+        "created_at": "2026-11-25T11:42:39.111004+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 149,
+        "score": 0.242857814,
+        "text": "User and their sister are going through a rough patch, and User has been thinking about reaching out to her to make amends.",
+        "created_at": "2026-11-25T11:40:24.108197+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 150,
+        "score": 0.24236860618733275,
+        "text": "User is considering pairing the Gucci silk scarf with jeans and a trendy top from Target for a casual outfit.",
+        "created_at": "2026-11-25T12:27:11.324582+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 151,
+        "score": 0.24150958200000003,
+        "text": "User is evaluating the Toyota Corolla Hybrid’s interior space and comfort because they have a commute and want the car to be comfortable for daily driving.",
+        "created_at": "2026-11-25T11:12:59.245951+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 152,
+        "score": 0.24108099999999996,
+        "text": "The assistant also recommended two wardrobe-shopping strategies: follow a “one in, one out” rule by removing or donating an old item for each new purchase, and use cost per wear to assess whether an item is worth its price.",
+        "created_at": "2026-11-25T12:34:05.671202+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 153,
+        "score": 0.241072512,
+        "text": "To find local places of worship or spiritual centers offering services and programs, User was advised to search online, consult faith-based directories such as ChurchFinder.com, MosqueFinder.com, and SynagogueFinder.com, follow local spiritual organizations on social media, ask friends or colleagues, and look for interfaith organizations.",
+        "created_at": "2026-11-25T11:38:51.411017+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 154,
+        "score": 0.24073647950849156,
+        "text": "User's old gardening gloves are getting worn out, and User is looking for a replacement pair.",
+        "created_at": "2026-11-25T11:32:49.636692+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 155,
+        "score": 0.23972050400000003,
+        "text": "The assistant described the Corolla Hybrid's Entune 3.0 Audio system as including an 8-inch touchscreen, Apple CarPlay, Android Auto, Amazon Alexa, six speakers, USB and auxiliary inputs, and Bluetooth; an available upgrade adds a 9-speaker JBL system with an 800-watt amplifier and Clari-Fi.",
+        "created_at": "2026-11-25T11:11:34.641383+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 156,
+        "score": 0.23942294000000003,
+        "text": "During the sales call, customer Lizy Thomson expressed excitement about Carry's offerings, especially its analytics, AI features, and dashboards. Stephen Donohoe proposed discussing the consumption component while keeping the conversation flexible; solution engineer Curt Weaver was also on the call.",
+        "created_at": "2026-11-25T10:47:52.928452+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 157,
+        "score": 0.23939506000000002,
+        "text": "The assistant said the wider Walker Edison console tables may work with the user's TV cable-management setup, noting that some models have cable cutouts, adjustable shelves, and extra shelf space. The assistant recommended checking the particular table's cable openings, compartments, width, and depth, since features may vary by model.",
+        "created_at": "2026-11-25T11:09:11.789758+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 158,
+        "score": 0.23935160792407598,
+        "text": "User was advised that “Spring Awakening” and “Rent” share themes of youth and identity, social issues, emotional intensity, and rock-influenced music, making practice in rock-style singing, acting through song, and portraying complex characters potentially useful for a “Rent” audition. The assistant also recommended researching and preparing specifically for the role being auditioned for.",
+        "created_at": "2026-11-25T10:51:56.370349+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 159,
+        "score": 0.23851418859232826,
+        "text": "User is concerned that Amazon deforestation rates have been increasing again under the Bolsonaro government and wants to know how to address deforestation and protect the rainforest.",
+        "created_at": "2026-11-25T11:35:23.743876+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 160,
+        "score": 0.23799740200000002,
+        "text": "User was recommended the Walker Edison Modern Farmhouse Console Table, Winsome Wood Console Table with Storage, and South Shore City Life Console Table, as well as the AVF 1400ES, Monoprice, and Atlantic Furniture TV stands with storage. Advice included measuring the available space, checking device compatibility and storage capacity, matching the room’s style, and setting a budget.",
+        "created_at": "2026-11-25T11:07:44.416884+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 161,
+        "score": 0.23790133600000002,
+        "text": "User was recommended Muuto, Menu, L’Objet, and John Pawson as sources of minimalist sculptures or decorative bowls; the advice emphasized choosing a piece whose size, material, and style complement the coffee table and room without overwhelming the space.",
+        "created_at": "2026-11-25T10:33:37.650941+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 162,
+        "score": 0.23777603200000003,
+        "text": "User is considering selling their Canon Rebel T5i, which they have not used in a while, because they upgraded to a Canon 80D and no longer need the older camera; they still consider the T5i a great camera.",
+        "created_at": "2026-11-25T10:39:05.663423+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 163,
+        "score": 0.23775970800000001,
+        "text": "The FEE component list also described a Guardian Authentication Platform that sources regulated, validated internal and external data into an open-source development sandbox using a farm-lab digital-twin environment to digitize programs, projects, consumers, and farms; monday.com as a database linking community and sandbox systems through APIs; and Visualization Tech for measuring, quantifying, and valuing datasets using an approved methodology.",
+        "created_at": "2026-11-25T11:16:06.258420+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 164,
+        "score": 0.23773313448951053,
+        "text": "User plans to consult their healthcare provider for accurate information about their medication regimen, rather than relying on the assistant for personal prescription instructions.",
+        "created_at": "2026-11-25T11:49:16.454266+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 165,
+        "score": 0.237556428,
+        "text": "The assistant explained that a 1.9-cubic-foot microwave has 0.2 cubic feet more internal capacity than a 1.7-cubic-foot microwave, and noted that cubic footage describes the cooking compartment rather than the microwave’s exterior dimensions.",
+        "created_at": "2026-11-25T10:42:24.542391+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 166,
+        "score": 0.23749978,
+        "text": "To refresh the user's wardrobe, the assistant recommended defining personal style, assessing current clothes and wardrobe gaps, setting a budget, prioritizing quality and neutral basics, and considering a mix-and-match capsule wardrobe. Other suggestions included shopping from a list, trying clothes before buying, using accessories, taking inspiration from aligned fashion sources, focusing on most-worn items, and regularly editing the wardrobe.",
+        "created_at": "2026-11-25T12:34:05.667764+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 167,
+        "score": 0.2371610215936255,
+        "text": "The assistant described the Toyota Corolla Hybrid's Entune 3.0 interface as clean, intuitive, and customizable, with an 8-inch touchscreen and generally responsive touch controls, voice commands, Apple CarPlay, Android Auto, built-in Wi-Fi, and available Dynamic Navigation. It also noted occasional lag and some features buried in deeper menus.",
+        "created_at": "2026-11-25T11:12:15.805151+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 168,
+        "score": 0.236867704,
+        "text": "For User's car search, the assistant recommended Toyota Corolla Hybrid (53 mpg highway; $23,650–$27,750), Honda Insight Hybrid (51 mpg; $23,870–$28,590), Hyundai Ioniq Hybrid (52 mpg; $23,550–$28,550), Honda Civic Sedan (42 mpg; $20,650–$24,450), Chevrolet Cruze (40 mpg; $19,995–$24,395), Nissan Sentra (39 mpg; $19,360–$23,610), Kia Forte (40 mpg; $18,490–$23,490), Mazda3 Sedan (40 mpg; $21,640–$26,640), and Subaru Impreza Sedan (36 mpg; $23,595–$28,595). The assistant suggested researching the models, reading reviews, and test-driving several.",
+        "created_at": "2026-11-25T11:10:59.200994+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 169,
+        "score": 0.23663330908366537,
+        "text": "User started reading 'The Nightingale' by Kristin Hannah on November 25, 2026, and is very interested in historical fiction.",
+        "created_at": "2026-11-25T10:52:24.728988+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 170,
+        "score": 0.2359564487056492,
+        "text": "User likes the idea of adding a focal point to their minimalist coffee table and is exploring sculpture or decorative bowl styles that suit the design.",
+        "created_at": "2026-11-25T10:33:37.643941+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 171,
+        "score": 0.23565680799999997,
+        "text": "The assistant described the Fresh Earth Ecosystem as addressing climate change and food security by promoting regenerative agriculture and sustainable food systems, using technology, data, and community engagement to optimize the supply chain and reduce costs for stakeholders.",
+        "created_at": "2026-11-25T11:16:59.874257+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 172,
+        "score": 0.23531171999999997,
+        "text": "For the children's cards or drawings to accompany the sandwiches, the assistant suggested offering prompts, colorful markers, crayons, or paints, encouraging creativity without right-or-wrong rules, and optionally displaying the finished artwork at the community center or sandwich distribution site.",
+        "created_at": "2026-11-25T11:44:13.281432+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 173,
+        "score": 0.23523371399999998,
+        "text": "For a casual outfit with the user's Gucci scarf, the assistant recommended simple dark-wash straight-leg or skinny jeans, a trendy Target top with a bold graphic, bright color, or interesting texture, and sneakers or ankle boots. A denim or leather jacket can add edge; keep jewelry simple so the scarf remains the focal point.",
+        "created_at": "2026-11-25T12:27:11.329073+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 174,
+        "score": 0.23515215572427578,
+        "text": "User is excited to try the gardening tips with their new tools and is considering setting up a simple DIY trellis for their cucumbers.",
+        "created_at": "2026-11-25T11:32:06.114383+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 175,
+        "score": 0.23514604,
+        "text": "For measuring the user's campaign, the assistant recommended tracking channel-specific metrics: social media engagement rate, reach, impressions, follower growth, and conversions; email open, click-through, conversion, bounce, and unsubscribe rates; content page views, unique visitors, bounce rate, time on site, and conversions; and paid-ad CPC, CPA, ROAS, CTR, and conversions. Overall metrics included ROI, CAC, CLV, conversion rate, and NPS.",
+        "created_at": "2026-11-25T11:47:55.874474+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 176,
+        "score": 0.23508162236963043,
+        "text": "User caught massive pike on a guided fishing trip to Canada with their dad around October 2026. Their guide, Mike, taught them a new hook-setting technique, which the user has continued practicing.",
+        "created_at": "2026-11-25T10:57:23.423944+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 177,
+        "score": 0.234950442,
+        "text": "For the personalized card accompanying the niece’s art-supplies birthday gift, the assistant suggested a handwritten heartfelt note sharing a fond memory or inside joke and encouraging creativity, or a customized card featuring the niece’s name, favorite theme, personal message, or a photo. Hallmark and American Greetings were suggested as customization services.",
+        "created_at": "2026-11-25T12:04:28.057848+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 178,
+        "score": 0.23415475199999997,
+        "text": "To help individuals address Amazon deforestation, the assistant recommended reducing consumption of beef, soybeans, palm oil, and timber; choosing products certified by the Forest Stewardship Council (FSC), the Roundtable on Sustainable Palm Oil (RSPO), or the Rainforest Alliance; supporting Indigenous communities through donations or advocacy; contacting elected officials; and raising awareness with friends and family. The assistant also suggested supporting environmental organizations working to protect the Amazon.",
+        "created_at": "2026-11-25T11:36:08.440947+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 179,
+        "score": 0.23406940999999998,
+        "text": "For the user's possible Nepal trip, the assistant advised avoiding magnetic-stripe-only cards and asking the bank for an EMV chip card; it also cautioned about contactless cards and older cards with outdated security features, and suggested considering chip-and-PIN, biometric authentication, or tokenization. The assistant described EMV cards as more secure against skimming.",
+        "created_at": "2026-11-25T12:10:19.752352+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 180,
+        "score": 0.23328520059232827,
+        "text": "User is frustrated that the Brazilian government is prioritizing economic gain over protecting the Amazon rainforest and is interested in what individuals can do to address the issue.",
+        "created_at": "2026-11-25T11:36:08.436017+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 181,
+        "score": 0.2317610171707317,
+        "text": "User plans to visit Palm Springs with some friends from March 1–8; the year is not specified in the message.",
+        "created_at": "2026-11-25T12:22:21.017211+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 182,
+        "score": 0.230968188,
+        "text": "User has lately been planning outfits for the week on Sundays and is looking for tools to organize their wardrobe and create a stylish weekly lineup.",
+        "created_at": "2026-11-25T12:32:45.467060+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 183,
+        "score": 0.23062380716083916,
+        "text": "User plans to start with bodyweight squats and push-ups to help restore their energy.",
+        "created_at": "2026-11-25T12:32:02.458395+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 184,
+        "score": 0.23061339841758244,
+        "text": "The assistant stated that the Eagle Creek Travel Wallet blocks RFID frequencies up to 13.56 MHz, while cautioning that RFID blocking is not foolproof. It also recommended monitoring accounts, using cards with chip technology, avoiding public Wi-Fi for sensitive information, and keeping cards and documents secure.",
+        "created_at": "2026-11-25T12:09:32.182116+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 185,
+        "score": 0.229323202,
+        "text": "For the user's Palm Springs visit, the assistant described Joshua Tree National Park as an approximately one-hour drive and possible day trip, reachable by rental car, guided tour, or shuttle. Suggested activities included Hidden Valley Nature Trail, Barker Dam Trail, Lost Palms Oasis Trail, Keys View Road, Pinto Basin Road, rock climbing among more than 8,000 routes, and wildlife watching; the assistant advised planning ahead, bringing water, sun protection, and a map because GPS may be unreliable, and keeping a safe distance from wildlife.",
+        "created_at": "2026-11-25T12:23:46.339262+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 186,
+        "score": 0.2289711031648352,
+        "text": "For User’s planned food drive and sandwich-making station, the assistant recommended partnering with a food bank or pantry to check needs and donation rules; promoting the drive; setting up an accessible collection point; clearly listing accepted non-perishable foods; and involving children in collecting, sorting, and packing donations. For sandwich-making, the assistant suggested planning quantities and ingredients, gathering supplies, assigning children assembly, wrapping, and labeling roles, teaching food safety, and making the activity enjoyable. The assistant also recommended obtaining permissions, providing adult supervision, explaining the project’s purpose, and following up about its impact.",
+        "created_at": "2026-11-25T11:43:11.652576+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 187,
+        "score": 0.22798002,
+        "text": "User’s tennis instructor has User practice the serve in stages: repeatedly tossing a basket of balls without hitting them, rehearsing the swing and follow-through without a ball, then putting the motion together with the ball. The instructor also gives tips for generating more power and spin; the practice is helping, but User still struggles with consistency and hopes more practice will make the serve click.",
+        "created_at": "2026-11-25T11:07:29.328337+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 188,
+        "score": 0.227974028,
+        "text": "User is considering adding a few more plants to the living room and wants easy-care options that can thrive in a room with a TV and gaming console.",
+        "created_at": "2026-11-25T11:09:58.307224+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 189,
+        "score": 0.22758200908366533,
+        "text": "User says 'The Nightingale' by Kristin Hannah has already hooked them; they started reading it on November 25, 2026.",
+        "created_at": "2026-11-25T10:53:59.022747+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 190,
+        "score": 0.227241796,
+        "text": "The professionals found AI useful for first drafts and brainstorming in some areas: it generated readable website code, a starting point for a song, scene ideas, workout plans, and possible advertising taglines. However, they criticized outputs as generic, inaccurate, insufficiently tailored, or needing expert review—for example, the legal memo lacked citations and penalties, and a recipe omitted yogurt and risked drying out chicken.",
+        "created_at": "2026-11-25T12:19:10.538928+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 191,
+        "score": 0.2271493360159363,
+        "text": "The assistant recommended the Peak Design Everyday Backpack as a good fit for the user's Canon EOS 80D and 50mm f/1.8 lens, saying the camera with the lens attached should fit snugly in the main compartment and that dividers and pockets can organize other gear. The assistant also suggested a lens wrap or pouch and evenly distributing the weight.",
+        "created_at": "2026-11-25T10:38:36.898537+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 192,
+        "score": 0.226370334,
+        "text": "Other community-service project ideas suggested for the children’s volunteer day included assembling care packages with toiletries and essentials, collecting pet food and supplies for an animal shelter, and holding a gently used book drive for a library, school, or literacy organization. The assistant advised considering children’s ages and abilities, partner organizations’ needs and donation rules, and obtaining necessary permissions.",
+        "created_at": "2026-11-25T11:42:39.123110+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 193,
+        "score": 0.2261530127056492,
+        "text": "User is interested in adding a woven basket to their minimalist coffee table, alongside the other decor they are considering.",
+        "created_at": "2026-11-25T10:34:06.972247+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 194,
+        "score": 0.2259192358601399,
+        "text": "User now plans to bring a portable Wi-Fi hotspot on the possible Nepal trekking trip and intends to take precautions to secure it.",
+        "created_at": "2026-11-25T12:11:29.799718+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 195,
+        "score": 0.2257626503136863,
+        "text": "User is looking for musicals similar to “Hamilton” and “Hadestown,” indicating interest in innovative storytelling, varied musical styles, and thematic depth.",
+        "created_at": "2026-11-25T10:48:37.110653+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 196,
+        "score": 0.22553373349606298,
+        "text": "The assistant calculated that, assuming a 20.5-inch width and 10.25-inch height, the 1.9-cubic-foot microwave’s depth would be approximately 2.63 inches and the 1.7-cubic-foot microwave’s depth approximately 2.18 inches, a difference of 0.45 inches; this contradicts the assistant’s initial confirmation of 1.47 inches.",
+        "created_at": "2026-11-25T10:45:09.253961+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 197,
+        "score": 0.22510237800000002,
+        "text": "The assistant also listed later March observances: World Theatre Day (March 27), Palm Tuesday (March 28), Maundy Thursday (March 29), Good Friday (March 30), Cesar Chavez Day and Transfer Day in the US Virgin Islands (March 31), and March designations including National Nutrition Month, Women's History Month, National Reading Month, and National Kidney Month in the US.",
+        "created_at": "2026-11-25T11:38:37.043034+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 198,
+        "score": 0.22492044817443016,
+        "text": "The assistant added dialogue to Segment 3, “A Meeting of Kings,” in the hypothetical Leonidas-and-Shaka story: Leonidas introduces himself and his 300 warriors, explains they were lost at sea, and thanks Shaka for his hospitality; Shaka welcomes them to Zululand and invites them to stay and learn from each other. Linked to the existing story memory.",
+        "created_at": "2026-11-25T11:21:45.172637+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 199,
+        "score": 0.224790196,
+        "text": "The assistant explained that merchants saw the Crusades as opening routes to Middle Eastern and Asian markets for profitable goods and technologies, while Crusader naval forces could offer protection from piracy and fewer merchants willing to travel meant less competition. Crusades also created demand for religious goods such as relics, Christian artifacts, and holy water; merchants considered potential profits sufficient to outweigh travel risks.",
+        "created_at": "2026-11-25T12:13:11.678386+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 200,
+        "score": 0.22423276799999997,
+        "text": "User was advised to wear compression stockings to help prevent further blood clots and wants to understand how they work and how to choose the right ones.",
+        "created_at": "2026-11-25T11:49:54.977584+00:00",
+        "is_evidence": false
+      }
+    ]
+  },
+  "answer_and_judge": {
+    "this_run_by_cutoff": {
+      "top_200": {
+        "verdict": "FAIL",
+        "answer": "The information provided is not enough. I have your HelloFresh first-order discount as 40%, but I don’t have what discount (if any) you got on your first UberEats order. What was the discount on your very first UberEats order?",
+        "reason": "Generated answer: The information provided is not enough. I have your HelloFresh first-order discount as 40%, but I don’t have what discount (if any) you got on your first UberEats order. What was the discount on your very first UberEats order?"
+      },
+      "top_50": {
+        "verdict": "FAIL",
+        "answer": "The information provided is not enough. I know you got 40% off your first HelloFresh order, but I don’t have the discount from your first UberEats order. If that first UberEats order was 20% off, then yes—HelloFresh was higher. If not, tell me the percent (or order total and $ off) and I’ll compare.",
+        "reason": "Generated answer: The information provided is not enough. I know you got 40% off your first HelloFresh order, but I don’t have the discount from your first UberEats order. If that first UberEats order was 20% off, then yes—HelloFresh was higher. If not, tell me the percent (or order total and $ off) and I’ll compare."
+      },
+      "top_20": {
+        "verdict": "FAIL",
+        "answer": "The information provided is not enough. We know HelloFresh was 40% off your first order. If your first UberEats order was the one with 20% off, then yes—HelloFresh was higher. If not, tell me what discount you got on your first UberEats order.",
+        "reason": "Generated answer: The information provided is not enough. We know HelloFresh was 40% off your first order. If your first UberEats order was the one with 20% off, then yes—HelloFresh was higher. If not, tell me what discount you got on your first UberEats order."
+      },
+      "top_10": {
+        "verdict": "FAIL",
+        "answer": "The information provided is not enough. I have your HelloFresh first-order discount (40%), but no record of any discount on your first UberEats order. If you tell me what you got on that first UberEats order, I’ll compare.",
+        "reason": "Generated answer: The information provided is not enough. I have your HelloFresh first-order discount (40%), but no record of any discount on your first UberEats order. If you tell me what you got on that first UberEats order, I’ll compare."
+      }
+    },
+    "mem0_pub_120b_top_200_answer": "The information provided is not enough. I know you got 40% off your first HelloFresh order, but I don’t have the discount for your first UberEats order (only a 20% discount on an order last week, not necessarily your first). Share what discount you got on your first UberEats order (or the order total and amount off), and I’ll compare.",
+    "mem0_pub_gpt5_top_200_answer": "The information provided is not enough. I know you got 40% off your first HelloFresh order, but I don’t have the discount for your first UberEats order. Share the discount (percent, or dollar-off and order total) from that first UberEats order and I’ll compare."
+  },
+  "cost": {
+    "recorded": false,
+    "reason": "answer+judge were refilled after the run for this question (its GPT-5 step failed mid-run on OpenAI credits); the refill was not captured in eval_trace, so answerer/judge tokens are not recorded. See metadata.repair_note in longmemeval_results_*.json.",
+    "answerer_tokens": "not recorded",
+    "judge_tokens": "not recorded",
+    "answer_ms": "not recorded",
+    "search_ms": "not recorded"
+  }
+}

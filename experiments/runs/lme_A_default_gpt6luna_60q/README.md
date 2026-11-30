@@ -98,3 +98,27 @@ Measured 2026-11-26. Written by run_longmemeval.sh at end of run. Qdrant collect
 ## Observations
 
 <!-- written by hand -->
+
+## Disagreement questions (traces)
+
+The 16 shared question_ids that at least one of the four runs (Luna, GPT-OSS-120B, Mem0 published 120B, Mem0 published GPT-5) gets wrong at top_200. Groups: `ours_wrong_mem0_right`, `ours_wrong_mem0_split`, `all_wrong`, `ours_disagree`, `only_ours_right`. One trace per question in [`traces/`](traces/) for this run (lme_A_default_gpt6luna_60q). Facts only.
+
+| question_id | type | group | our verdict (top_200) | Mem0 120B | Mem0 GPT-5 | evidence mem created / in top_200 | first evidence rank | trace |
+|---|---|---|---|---|---|---|---|---|
+| `0a995998` | multi-session | ours_wrong_mem0_split | FAIL | PASS | FAIL | 38 / 7 | 1 | [traces/0a995998.json](traces/0a995998.json) |
+| `0a34ad58` | single-session-preference | ours_disagree | PASS | PASS | PASS | 21 / 6 | 1 | [traces/0a34ad58.json](traces/0a34ad58.json) |
+| `184da446` | knowledge-update | ours_disagree | FAIL | PASS | PASS | 39 / 7 | 1 | [traces/184da446.json](traces/184da446.json) |
+| `195a1a1b` | single-session-preference | only_ours_right | PASS | FAIL | PASS | 17 / 2 | 5 | [traces/195a1a1b.json](traces/195a1a1b.json) |
+| `1c0ddc50` | single-session-preference | only_ours_right | PASS | PASS | FAIL | 20 / 3 | 4 | [traces/1c0ddc50.json](traces/1c0ddc50.json) |
+| `2ce6a0f2` | multi-session | ours_wrong_mem0_right | FAIL | PASS | PASS | 66 / 13 | 6 | [traces/2ce6a0f2.json](traces/2ce6a0f2.json) |
+| `4dfccbf8` | temporal-reasoning | ours_wrong_mem0_right | FAIL | PASS | PASS | 25 / 1 | 1 | [traces/4dfccbf8.json](traces/4dfccbf8.json) |
+| `7405e8b1` | multi-session | all_wrong | FAIL | FAIL | FAIL | 29 / 6 | 1 | [traces/7405e8b1.json](traces/7405e8b1.json) |
+| `81507db6` | multi-session | ours_wrong_mem0_right | FAIL | PASS | PASS | 72 / 5 | 1 | [traces/81507db6.json](traces/81507db6.json) |
+| `982b5123` | temporal-reasoning | ours_wrong_mem0_right | FAIL | PASS | PASS | 28 / 5 | 1 | [traces/982b5123.json](traces/982b5123.json) |
+| `caf03d32` | single-session-preference | only_ours_right | PASS | FAIL | FAIL | 12 / 4 | 1 | [traces/caf03d32.json](traces/caf03d32.json) |
+| `gpt4_1d4ab0c9` | temporal-reasoning | ours_wrong_mem0_right | FAIL | PASS | PASS | 36 / 9 | 1 | [traces/gpt4_1d4ab0c9.json](traces/gpt4_1d4ab0c9.json) |
+| `gpt4_59149c77` | temporal-reasoning | ours_wrong_mem0_right | FAIL | PASS | PASS | 37 / 7 | 1 | [traces/gpt4_59149c77.json](traces/gpt4_59149c77.json) |
+| `gpt4_7ddcf75f` | temporal-reasoning | ours_wrong_mem0_right | FAIL | PASS | PASS | 10 / 2 | 1 | [traces/gpt4_7ddcf75f.json](traces/gpt4_7ddcf75f.json) |
+| `gpt4_85da3956` | temporal-reasoning | ours_wrong_mem0_right | FAIL | PASS | PASS | 15 / 3 | 1 | [traces/gpt4_85da3956.json](traces/gpt4_85da3956.json) |
+| `gpt4_d12ceb0e` | multi-session | ours_wrong_mem0_split | FAIL | FAIL | PASS | 40 / 7 | 5 | [traces/gpt4_d12ceb0e.json](traces/gpt4_d12ceb0e.json) |
+

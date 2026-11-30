@@ -1,0 +1,1703 @@
+{
+  "question": {
+    "question_id": "gpt4_7ddcf75f",
+    "question_type": "temporal-reasoning",
+    "question": "How many days ago did I go on a whitewater rafting trip in the Oregon mountains?",
+    "question_date": "2023/06/20 (Tue) 16:30",
+    "gold_answer": "3 days ago. 4 days (including the last day) is also acceptable.",
+    "group": "ours_wrong_mem0_right"
+  },
+  "verdicts": {
+    "four_runs_top_200": {
+      "luna": "FAIL",
+      "gpt_oss_120b": "FAIL",
+      "mem0_pub_120b": "PASS",
+      "mem0_pub_gpt5": "PASS"
+    },
+    "this_run_by_cutoff": {
+      "top_200": "FAIL",
+      "top_50": "FAIL",
+      "top_20": "FAIL",
+      "top_10": "FAIL"
+    }
+  },
+  "evidence": {
+    "evidence_sessions": [
+      {
+        "session_id": "answer_ad8a76cb_1",
+        "session_date": "2023/06/17 (Sat) 17:34"
+      }
+    ],
+    "has_answer_turns": [
+      {
+        "session_id": "answer_ad8a76cb_1",
+        "session_date": "2023/06/17 (Sat) 17:34",
+        "role": "user",
+        "content": "I'm looking for some recommendations on waterproof cameras for my next outdoor adventure. By the way, I just got back from an amazing whitewater rafting trip in the Oregon mountains with a group of coworkers today, and I wish I had a waterproof camera to capture some of the thrilling moments on the river."
+      }
+    ]
+  },
+  "ingestion": {
+    "n_memories_from_evidence_sessions": 31,
+    "n_lost_silently": 0,
+    "memories": [
+      {
+        "text": "User is seeking recommendations for waterproof cameras for an upcoming outdoor adventure",
+        "created_at": "2026-11-18T18:16:46.431220+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User returned from a whitewater rafting trip in the Oregon mountains with coworkers on 2026-11-18 and wishes they had a waterproof camera to capture the thrilling moments",
+        "created_at": "2026-11-18T18:16:46.434193+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant recommended the GoPro Hero8 Black, waterproof up to 30 feet (9 m) without a housing, compact, rugged, capable of 4K video and 12 MP photos",
+        "created_at": "2026-11-18T18:16:46.436995+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant recommended the Olympus TG‑6, waterproof up to 50 ft (15 m), featuring a 12 MP sensor, 4K video and a wide‑angle lens",
+        "created_at": "2026-11-18T18:16:46.439779+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant recommended the Fujifilm FinePix XP140, waterproof up to 82 ft (25 m), with a 16.4 MP sensor, 4K video and a 5× optical zoom lens",
+        "created_at": "2026-11-18T18:16:46.442570+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant recommended the Nikon Coolpix W300, waterproof up to 100 ft (30 m), 16 MP sensor, 4K video, 5× optical zoom, and shock‑proof and freeze‑proof construction",
+        "created_at": "2026-11-18T18:16:46.445458+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant recommended the Ricoh WG‑60, waterproof up to 45 ft (14 m), 16 MP sensor, full HD video, 5× optical zoom, and crush‑proof, cold‑resistant design",
+        "created_at": "2026-11-18T18:16:46.448410+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant advised that when choosing a waterproof camera, consider waterproof rating, image quality, video capabilities, durability, and size/weight",
+        "created_at": "2026-11-18T18:16:46.450765+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant suggested pre‑adventure steps: check battery life, pack extra batteries, use a waterproof case or housing, and practice using the camera before the trip",
+        "created_at": "2026-11-18T18:16:46.453238+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User is particularly interested in the GoPro Hero8 Black because of its video quality and wants details about its stabilization feature, asking whether it performs well in high‑shake situations such as whitewater rafting.",
+        "created_at": "2026-11-18T18:17:27.933719+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant explained that the GoPro Hero8 Black uses HyperSmooth 2.0 stabilization, which operates in all video modes (4K 60 fps, 2.7K 120 fps, 1080p 240 fps), reduces rolling‑shutter distortion, improves low‑light performance, and delivers remarkably steady footage in intense, high‑shake activities like whitewater rafting.",
+        "created_at": "2026-11-18T18:17:27.938869+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant advised mounting the Hero8 Black securely (helmet, chest, etc.), using a narrower field of view, and experimenting with angles to further minimize camera shake during rugged activities.",
+        "created_at": "2026-11-18T18:17:27.941768+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User asked whether the GoPro Hero8 Black can be used to capture photos during whitewater rafting, or if it is primarily for video.",
+        "created_at": "2026-11-18T18:18:06.213145+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant explained that the GoPro Hero8 Black has a 12‑megapixel sensor with improved low‑light performance, burst mode up to 25 photos per second, RAW image capture, SuperPhoto HDR mode, and a touchscreen for touch zoom, making it well suited for still photography during high‑shake activities like whitewater rafting.",
+        "created_at": "2026-11-18T18:18:06.217059+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant recommended best practices for photographing while whitewater rafting with the Hero8 Black: securely mount the camera on a helmet or chest, use a waterproof case for extra protection, employ burst mode, experiment with SuperPhoto mode, and review and adjust settings to ensure optimal results.",
+        "created_at": "2026-11-18T18:18:06.220588+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is curious about the battery life of the GoPro Hero8 Black for a full day of whitewater rafting and camping, planning to capture both video and photos.",
+        "created_at": "2026-11-18T18:18:37.432089+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant explained that in video mode the GoPro Hero8 Black provides roughly 45–60 minutes of continuous 4K 60 fps recording, with longer battery duration when using lower resolutions.",
+        "created_at": "2026-11-18T18:18:37.435021+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant noted that in photo mode the Hero8 Black can capture several hundred photos on a single charge, depending on burst mode settings and resolution.",
+        "created_at": "2026-11-18T18:18:37.437489+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant estimated that with moderate use—intermittent video clips and photo capture over a full day—the battery can last 6–8 hours, yielding about 200–300 photos and 1–2 hours of video footage.",
+        "created_at": "2026-11-18T18:18:37.440391+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant estimated that with heavy use—continuous video recording and frequent photo capture—the battery lasts about 4–6 hours, producing roughly 100–200 photos and 1–2 hours of video footage.",
+        "created_at": "2026-11-18T18:18:37.443053+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant recommended battery‑saving measures: turn off Wi‑Fi and GPS when not needed, lower resolution and frame rate, reduce screen brightness, use a battery case or external pack, bring spare batteries, and keep the camera warm and dry during camping.",
+        "created_at": "2026-11-18T18:18:37.446249+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User plans to bring a portable 10,000 mAh power bank to keep devices charged during the camping portion of the whitewater rafting trip.",
+        "created_at": "2026-11-18T18:18:50.374255+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant estimated that a 10,000 mAh power bank can recharge the GoPro Hero8 Black approximately 6–8 times, accounting for real‑world charging inefficiencies.",
+        "created_at": "2026-11-18T18:18:50.376762+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant advised charging the Hero8 Black between 20 % and 80 % battery capacity to help prolong its lifespan.",
+        "created_at": "2026-11-18T18:18:50.379027+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant recommended turning off the Hero8 Black when not in use to conserve battery during the trip.",
+        "created_at": "2026-11-18T18:18:50.381236+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant suggested using a high‑quality power bank with high energy density, low self‑discharge rate, and multiple USB ports for reliable charging.",
+        "created_at": "2026-11-18T18:18:50.383587+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant reminded to keep the power bank fully charged before the trip and to top it up when possible to ensure readiness.",
+        "created_at": "2026-11-18T18:18:50.385816+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant advised packing the power bank, charging cables, and other accessories in a waterproof bag to protect them from the elements.",
+        "created_at": "2026-11-18T18:18:50.388066+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User plans to bring a 7W solar charger to charge their 10,000 mAh power bank during the camping portion of the whitewater rafting trip.",
+        "created_at": "2026-11-18T18:19:13.138963+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant estimated that a 7W solar charger can produce about 1.4 A at 5 V, yielding roughly 8.4 Ah of energy with six hours of peak sun, which can charge the 10,000 mAh power bank to approximately 80‑90 % capacity in 6‑8 hours.",
+        "created_at": "2026-11-18T18:19:13.142488+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant recommended positioning the solar charger in direct sunlight, angling it for optimal sun exposure, using a high‑efficiency panel (>20 % efficiency), and monitoring the power bank’s charging status to avoid overheating.",
+        "created_at": "2026-11-18T18:19:13.145515+00:00",
+        "session_id": "answer_ad8a76cb_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      }
+    ]
+  },
+  "search": {
+    "n_results": 200,
+    "n_evidence_memories_in_top_200": 6,
+    "first_evidence_rank": 1,
+    "results": [
+      {
+        "rank": 1,
+        "score": 0.8605715720000001,
+        "text": "User returned from a whitewater rafting trip in the Oregon mountains with coworkers on 2026-11-18 and wishes they had a waterproof camera to capture the thrilling moments",
+        "created_at": "2026-11-18T18:16:46.434193+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 2,
+        "score": 0.8132404184044224,
+        "text": "User plans to bring a portable 10,000 mAh power bank to keep devices charged during the camping portion of the whitewater rafting trip.",
+        "created_at": "2026-11-18T18:18:50.374255+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 3,
+        "score": 0.8091120540240724,
+        "text": "User asked whether the GoPro Hero8 Black can be used to capture photos during whitewater rafting, or if it is primarily for video.",
+        "created_at": "2026-11-18T18:18:06.213145+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 4,
+        "score": 0.7978155504028437,
+        "text": "User plans to bring a 7W solar charger to charge their 10,000 mAh power bank during the camping portion of the whitewater rafting trip.",
+        "created_at": "2026-11-18T18:19:13.138963+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 5,
+        "score": 0.781502955780028,
+        "text": "User is particularly interested in the GoPro Hero8 Black because of its video quality and wants details about its stabilization feature, asking whether it performs well in high‑shake situations such as whitewater rafting.",
+        "created_at": "2026-11-18T18:17:27.933719+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 6,
+        "score": 0.7514230059226708,
+        "text": "Assistant suggested taking a stroll along the shore of Lake Batur from Toya Devasya to enjoy scenic mountain and water vistas.",
+        "created_at": "2026-11-18T18:05:09.072411+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 7,
+        "score": 0.7467448910344179,
+        "text": "Assistant suggests a day trip to Everglades National Park, where visitors can take an airboat tour or hike through the unique ecosystem just outside Miami.",
+        "created_at": "2026-11-18T17:05:18.247765+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 8,
+        "score": 0.7435752522181052,
+        "text": "Assistant recommends starting at Shark Valley, driving the 15‑mile paved loop road to view wildlife such as alligators, birds, and turtles during the day trip.",
+        "created_at": "2026-11-18T17:06:59.716014+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 9,
+        "score": 0.740267075552264,
+        "text": "Assistant recommended a day trip to nearby hot‑spring sites, including the popular Toya Bungkah hot springs, for additional soaking experiences.",
+        "created_at": "2026-11-18T18:05:09.074629+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 10,
+        "score": 0.7358651704204144,
+        "text": "User plans to visit Everglades National Park on a day trip from Miami and is asking for a concise route or guided tour to see the park's highlights within limited time.",
+        "created_at": "2026-11-18T17:06:59.713117+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 11,
+        "score": 0.7145000764113416,
+        "text": "Assistant recommended best practices for photographing while whitewater rafting with the Hero8 Black: securely mount the camera on a helmet or chest, use a waterproof case for extra protection, employ burst mode, experiment with SuperPhoto mode, and review and adjust settings to ensure optimal results.",
+        "created_at": "2026-11-18T18:18:06.220588+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 12,
+        "score": 0.7112129769544977,
+        "text": "Assistant suggests day trips to the Florida Keys, Fort Lauderdale, or the Everglades to add variety and new scenery to the Miami itinerary.",
+        "created_at": "2026-11-18T17:05:18.270388+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 13,
+        "score": 0.7091898189778069,
+        "text": "Assistant explained that the GoPro Hero8 Black has a 12‑megapixel sensor with improved low‑light performance, burst mode up to 25 photos per second, RAW image capture, SuperPhoto HDR mode, and a touchscreen for touch zoom, making it well suited for still photography during high‑shake activities like whitewater rafting.",
+        "created_at": "2026-11-18T18:18:06.217059+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 14,
+        "score": 0.7047420760051756,
+        "text": "User likes mountains and beaches and is looking for a place to stay in Bali that offers both mountain and beach experiences.",
+        "created_at": "2026-11-18T18:07:47.762000+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 15,
+        "score": 0.702938866210771,
+        "text": "User plans to rent an SUV for a single day to explore the surrounding areas of Miami, seeking a suitable model for the trip.",
+        "created_at": "2026-11-18T17:06:39.958833+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 16,
+        "score": 0.6889872431897087,
+        "text": "User returned from a week-long trip to Hawaii on November 18, 2026, feeling refreshed after the vacation.",
+        "created_at": "2026-11-18T18:43:12.977991+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 17,
+        "score": 0.6823092660422727,
+        "text": "User has visited Miami before, but that visit was a while ago, indicating prior familiarity with the city.",
+        "created_at": "2026-11-18T17:05:18.227418+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 18,
+        "score": 0.6809493385978783,
+        "text": "Assistant recommended the following SUV models for a day trip in Miami: Honda CR‑V, Toyota RAV4, Hyundai Tucson, Ford Escape, Jeep Compass, and Nissan Rogue.",
+        "created_at": "2026-11-18T17:06:39.961844+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 19,
+        "score": 0.6696723007267362,
+        "text": "Assistant recommended Ubud, Lovina, Amed, and Jimbaran as Bali locations that provide access to both mountains and beaches, noting Ubud’s cultural hub and rice paddies, Lovina’s black‑sand beaches near Mount Batur, Amed’s eastern coast snorkeling with views of Mount Agung, and Jimbaran’s white‑sand beaches with nearby mountain day‑trip options.",
+        "created_at": "2026-11-18T18:07:47.766441+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 20,
+        "score": 0.6588066564551135,
+        "text": "User recalls a conversation with manager Rachel about three months ago (around August 2026) where she hinted at growth opportunities, and User took her advice to step up their performance.",
+        "created_at": "2026-11-18T16:57:19.019727+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 21,
+        "score": 0.6387675980454477,
+        "text": "Assistant explained that the GoPro Hero8 Black uses HyperSmooth 2.0 stabilization, which operates in all video modes (4K 60 fps, 2.7K 120 fps, 1080p 240 fps), reduces rolling‑shutter distortion, improves low‑light performance, and delivers remarkably steady footage in intense, high‑shake activities like whitewater rafting.",
+        "created_at": "2026-11-18T18:17:27.938869+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 22,
+        "score": 0.629643679957596,
+        "text": "User is curious about the battery life of the GoPro Hero8 Black for a full day of whitewater rafting and camping, planning to capture both video and photos.",
+        "created_at": "2026-11-18T18:18:37.432089+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 23,
+        "score": 0.6267877961253616,
+        "text": "User is interested in volunteering in the hospital's silent auction department, leveraging their positive experience helping with the silent auction at a charity gala two weeks ago.",
+        "created_at": "2026-11-18T18:33:00.205509+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 24,
+        "score": 0.6174932354161028,
+        "text": "Assistant’s story states that Natalia, Ashley, Jack, Michael, Cindy, and Steve had planned their camping trip for months and arrived at the campsite in high spirits.",
+        "created_at": "2026-11-18T17:18:14.317897+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 25,
+        "score": 0.6115916570502223,
+        "text": "User is planning a trip to Miami and is looking for travel recommendations to make the most of the visit.",
+        "created_at": "2026-11-18T17:05:18.225140+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 26,
+        "score": 0.6024057014716844,
+        "text": "User has prior experience with car rentals, having previously rented vehicles for personal trips, indicating familiarity with the rental process.",
+        "created_at": "2026-11-18T17:06:39.954019+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 27,
+        "score": 0.6013116029148816,
+        "text": "User is planning an upcoming trip and asked for tips to keep their jewelry safe while traveling.",
+        "created_at": "2026-11-18T18:51:42.083552+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 28,
+        "score": 0.5976847381863803,
+        "text": "Assistant suggested pre‑adventure steps: check battery life, pack extra batteries, use a waterproof case or housing, and practice using the camera before the trip",
+        "created_at": "2026-11-18T18:16:46.453238+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 29,
+        "score": 0.5957514235820132,
+        "text": "User wants to work out five days a week with two rest days on the weekend.",
+        "created_at": "2026-11-18T17:27:18.673294+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 30,
+        "score": 0.5902578209224819,
+        "text": "Assistant recommends splitting workouts into 3–4 days, assigning Day 1 to chest and triceps, Day 2 to back and biceps, Day 3 to legs, and Day 4 to shoulders and abs.",
+        "created_at": "2026-11-18T17:30:07.673083+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 31,
+        "score": 0.5825975471965639,
+        "text": "Assistant reminded to keep the power bank fully charged before the trip and to top it up when possible to ensure readiness.",
+        "created_at": "2026-11-18T18:18:50.385816+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 32,
+        "score": 0.5739642337296529,
+        "text": "Assistant recommends ending the day at the 0.8‑mile Anhinga Trail boardwalk, renowned for abundant alligator, bird, and turtle sightings.",
+        "created_at": "2026-11-18T17:06:59.723557+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 33,
+        "score": 0.567094069157116,
+        "text": "User is planning to rent a car for a single day to explore the surrounding areas of Miami.",
+        "created_at": "2026-11-18T17:06:22.788564+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 34,
+        "score": 0.5647060651680892,
+        "text": "Assistant provides an example balanced routine: Day 1 – Barbell Bench Press, Incline Dumbbell Press, Cable Fly, Tricep Pushdown, Tricep Dips; Day 2 – Pull‑ups, Barbell Rows, Lat Pulldowns, Dumbbell Bicep Curls, Hammer Curls; Day 3 – Squats, Leg Press, Lunges, Leg Extensions, Leg Curls; Day 4 – Dumbbell Shoulder Press, Lateral Raises, Rear Delt Fly, Plank, Russian Twists.",
+        "created_at": "2026-11-18T17:30:07.692531+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 35,
+        "score": 0.5587534457717288,
+        "text": "User plans to visit Kew Gardens on their next trip to London, considering it a must‑visit place.",
+        "created_at": "2026-11-18T17:44:31.243870+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 36,
+        "score": 0.5434174740915969,
+        "text": "User's morning routine includes a 30‑minute walk on Mondays, Tuesdays, and Thursdays before starting the day.",
+        "created_at": "2026-11-18T16:51:23.474305+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 37,
+        "score": 0.5404514210657597,
+        "text": "Assistant explained that the \"Fed day\" effect refers to systematic differences in stock returns on days when the Federal Reserve announces monetary policy decisions, driven primarily by interest‑rate changes and shifts in investor sentiment.",
+        "created_at": "2026-11-18T17:41:09.450134+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 38,
+        "score": 0.5126997322143546,
+        "text": "Assistant recommended choosing a sunny location with at least 6 hours of direct sunlight per day, ideally 8‑10 hours, for tomato plants",
+        "created_at": "2026-11-18T17:19:03.701138+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 39,
+        "score": 0.48764521221435453,
+        "text": "Assistant recommended James Allen as an online jeweler that offers a free engagement ring resizing service within 60 days of purchase.",
+        "created_at": "2026-11-18T18:50:33.025674+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 40,
+        "score": 0.48459188086969923,
+        "text": "Assistant advised User to listen to their body and take rest days as needed, emphasizing a balance between physical activity and relaxation for overall well‑being",
+        "created_at": "2026-11-18T16:52:40.577716+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 41,
+        "score": 0.48103259908356694,
+        "text": "From that day forward, Sandra feels comfortable taking breaks and leave, her boss and colleagues support her, and she continues to perform her job well without added stress.",
+        "created_at": "2026-11-18T17:15:33.111078+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 42,
+        "score": 0.46912773500710275,
+        "text": "Assistant recommended Mrs. Meyer’s Clean Day dish soap, noting it is gentle, effective, biodegradable, non‑toxic, and formulated without phthalates, parabens or other harsh chemicals.",
+        "created_at": "2026-11-18T18:35:33.569341+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 43,
+        "score": 0.4500876170502224,
+        "text": "Assistant recommended turning off the Hero8 Black when not in use to conserve battery during the trip.",
+        "created_at": "2026-11-18T18:18:50.381236+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 44,
+        "score": 0.44824471118970866,
+        "text": "Assistant warned that visa fees and airport taxes may apply to the trip and should be included when calculating the total expense.",
+        "created_at": "2026-11-18T18:07:07.412458+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 45,
+        "score": 0.4039958213064601,
+        "text": "Assistant noted that Hanna Andersson typically runs sales during holidays like Mother’s Day, Father’s Day, and Black Friday.",
+        "created_at": "2026-11-18T18:29:29.079050+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 46,
+        "score": 0.40077734239267304,
+        "text": "User has a Spotify playlist called “Morning Boost” that consistently pumps them up and prepares them for the day.",
+        "created_at": "2026-11-18T18:11:58.498791+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 47,
+        "score": 0.3929650101698488,
+        "text": "In the code, Assistant creates an 'Option Expiration' column, filters pre‑option and option days, buys the stock on the first expiration date, sells four days later, and calculates the holding‑period return.",
+        "created_at": "2026-11-18T17:41:39.431901+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 48,
+        "score": 0.3910018463926731,
+        "text": "User has a Spotify playlist titled 'Morning Boost' that they say always gets them pumped up and ready for the day.",
+        "created_at": "2026-11-18T18:09:38.155013+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 49,
+        "score": 0.3857931421751199,
+        "text": "User drinks at least 8 cups of water each day, limits caffeine to one cup of coffee in the morning and one cup of tea in the afternoon, and reports feeling more focused and less jittery.",
+        "created_at": "2026-11-18T18:49:13.747420+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 50,
+        "score": 0.38423380893998277,
+        "text": "User aims to read at least 20 pages each day and plans to use the extra commute time to catch up on reading.",
+        "created_at": "2026-11-18T18:40:44.182367+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 51,
+        "score": 0.3826453527678749,
+        "text": "Assistant recommended using a sun‑tracking planter for container‑grown tomatoes to follow the sun’s movement throughout the day",
+        "created_at": "2026-11-18T17:19:03.714220+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 52,
+        "score": 0.3744619636184913,
+        "text": "User intends to use the extra commute time to read, setting a personal goal of at least 20 pages per day to stay on track with their reading habit.",
+        "created_at": "2026-11-18T18:39:27.859485+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 53,
+        "score": 0.3717282716184913,
+        "text": "Assistant explained that the option expiration effect in equities causes heightened volatility and atypical price movements on the days leading up to the expiration of stock options.",
+        "created_at": "2026-11-18T17:41:39.419585+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 54,
+        "score": 0.3686822146875855,
+        "text": "Assistant suggested that maintaining a consistent 7:30 am wake‑up time can set a positive tone for the day and improve overall well‑being.",
+        "created_at": "2026-11-18T18:48:55.670729+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 55,
+        "score": 0.3686603716184913,
+        "text": "Assistant advises a short pre‑sleep journaling habit: write down things you’re grateful for or reflect on the day, helping to process emotions and ease the mind before bedtime.",
+        "created_at": "2026-11-18T18:13:30.509785+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 56,
+        "score": 0.36542583961849134,
+        "text": "Assistant estimated that with moderate use—intermittent video clips and photo capture over a full day—the battery can last 6–8 hours, yielding about 200–300 photos and 1–2 hours of video footage.",
+        "created_at": "2026-11-18T18:18:37.440391+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 57,
+        "score": 0.3650219836184913,
+        "text": "Assistant suggested reading‑goal tips: choose books that genuinely interest you, always carry a book, track the number of pages read each day, and make reading during the commute a consistent habit.",
+        "created_at": "2026-11-18T18:39:27.856763+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 58,
+        "score": 0.3635556546875855,
+        "text": "User is seeking an extremely lightweight Linux distribution suitable for running a script once a day.",
+        "created_at": "2026-11-18T17:37:41.603883+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 59,
+        "score": 0.36351578493998277,
+        "text": "User is looking for an extremely lightweight Linux distribution suitable for running a script that executes once a day",
+        "created_at": "2026-11-18T17:40:35.084259+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 60,
+        "score": 0.35947634400000006,
+        "text": "User is seeking recommendations for waterproof cameras for an upcoming outdoor adventure",
+        "created_at": "2026-11-18T18:16:46.431220+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 61,
+        "score": 0.3593689746875855,
+        "text": "Assistant advised transitioning the pet to a new food gradually over 7–10 days to prevent digestive upset.",
+        "created_at": "2026-11-18T17:46:28.788775+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 62,
+        "score": 0.3563010866875855,
+        "text": "Assistant recommended rotating tomato plants every 1‑2 weeks so each plant receives equal sunlight throughout the day",
+        "created_at": "2026-11-18T17:19:03.707798+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 63,
+        "score": 0.3550292950412655,
+        "text": "Assistant recommended establishing a consistent yoga habit by practicing at the same time each day or week to maximize digestive benefits and overall well‑being.",
+        "created_at": "2026-11-18T18:43:59.914788+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 64,
+        "score": 0.35304015200000005,
+        "text": "Assistant describes the campsite as situated in a dense forest with tall trees overhead and a babbling stream nearby.",
+        "created_at": "2026-11-18T17:18:14.320068+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 65,
+        "score": 0.34936552,
+        "text": "Assistant mentions a 2‑hour Shark Valley Guided Tram Tour, offering a narrated exploration of the area’s history, geology, and wildlife.",
+        "created_at": "2026-11-18T17:06:59.730772+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 66,
+        "score": 0.34752002800000004,
+        "text": "Assistant describes a 1‑hour Everglades Airboat Tour departing from the Alligator Farm, taking visitors deep into the wetlands to observe alligators and birdlife.",
+        "created_at": "2026-11-18T17:06:59.728448+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 67,
+        "score": 0.34313073507109493,
+        "text": "Assistant advised User to identify the top 3‑5 high‑priority tasks each day, allocate them to focus blocks, break larger tasks into smaller chunks, and use scheduled breaks to check emails or handle minor tasks.",
+        "created_at": "2026-11-18T16:51:53.023862+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 68,
+        "score": 0.337258852,
+        "text": "Assistant reminds the traveler to pack for Miami’s hot, sunny weather, stay hydrated, and use sun protection during outdoor activities.",
+        "created_at": "2026-11-18T17:05:18.272691+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 69,
+        "score": 0.33649784007992006,
+        "text": "Assistant highlights the Everglades Alligator Farm, a 30‑minute drive from Shark Valley, offering an airboat tour that showcases wetlands, alligators, birds, and turtles.",
+        "created_at": "2026-11-18T17:06:59.721191+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 70,
+        "score": 0.333325507250996,
+        "text": "User has taken two personal vacation flights in the past month, indicating frequent recent travel.",
+        "created_at": "2026-11-18T17:05:56.633325+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 71,
+        "score": 0.3326070842477523,
+        "text": "Assistant suggests a short 0.4‑mile boardwalk hike on the Gumbo Limbo Trail to experience a lush hardwood forest and spot diverse wildlife.",
+        "created_at": "2026-11-18T17:06:59.718616+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 72,
+        "score": 0.32893892725099605,
+        "text": "User took two personal vacation flights in the month leading up to November 18, 2026, reflecting recent frequent travel.",
+        "created_at": "2026-11-18T17:06:39.956290+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 73,
+        "score": 0.32190876,
+        "text": "Assistant advises practical tips: verify trail closures and permits on the park website, bring sunscreen, insect repellent, plenty of water, wear comfortable shoes, and keep a safe distance from wildlife.",
+        "created_at": "2026-11-18T17:06:59.733550+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 74,
+        "score": 0.3217442496072569,
+        "text": "Assistant provided example Python code using yfinance to download iShares 20+ Year Treasury Bond ETF (TLT) data from 2010‑01‑01 to 2022‑02‑25, mark specific auction dates, filter the hour before each auction, compute the average hourly return, decide a long or short position, hold for three days, and calculate the holding‑period return.",
+        "created_at": "2026-11-18T17:42:26.726825+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 75,
+        "score": 0.32147616800000006,
+        "text": "User intends to book the Everglades National Park Guided Tour, viewing it as the best way to see the park's highlights in a short amount of time.",
+        "created_at": "2026-11-18T17:07:35.317062+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 76,
+        "score": 0.32007896799999996,
+        "text": "Assistant outlines a 4‑hour guided tour that covers Shark Valley, Gumbo Limbo Trail, and Anhinga Trail, providing expert commentary on the park’s ecosystem.",
+        "created_at": "2026-11-18T17:06:59.726032+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 77,
+        "score": 0.3187476731707317,
+        "text": "User completed their first marathon in October 2026, describing it as a huge personal milestone.",
+        "created_at": "2026-11-18T18:43:12.980166+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 78,
+        "score": 0.318611715023622,
+        "text": "User asked about the height of Mount Batur, indicating interest in the volcano's elevation.",
+        "created_at": "2026-11-18T18:06:33.421751+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 79,
+        "score": 0.318058195250996,
+        "text": "User has been traveling frequently recently, having taken two personal vacation flights within the past month, showing a high travel frequency.",
+        "created_at": "2026-11-18T17:05:18.229744+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 80,
+        "score": 0.31725778024775225,
+        "text": "The tour includes a short drive through Shark Valley’s scenic loop road, a 0.4‑mile boardwalk hike on the Gumbo Limbo Trail, and a 0.8‑mile boardwalk walk on the Anhinga Trail, providing chances to spot alligators, birds, turtles, and fish.",
+        "created_at": "2026-11-18T17:07:35.324184+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 81,
+        "score": 0.315341154,
+        "text": "User asked for suggestions on activities to do in Toya Devasya, a hot‑springs resort in Toya Bungkah, Bali.",
+        "created_at": "2026-11-18T18:05:09.063039+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 82,
+        "score": 0.31483323199999996,
+        "text": "Mount Batur is an active volcano in the Bangli regency of Bali, Indonesia, standing 1,717 meters (5,633 feet) above sea level and popular for sunrise hikes.",
+        "created_at": "2026-11-18T18:06:33.424833+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 83,
+        "score": 0.31183057000000003,
+        "text": "Assistant described that the campers fled deeper into the woods and stumbled upon a rickety rope bridge suspended high above a ravine, its planks creaking and swaying in the wind as the ghost closed in, forcing them to cross one by one.",
+        "created_at": "2026-11-18T17:17:33.660975+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 84,
+        "score": 0.30950447312983154,
+        "text": "User asked how to reach Toya Bungkah, a village on the shores of Lake Batur in Bali.",
+        "created_at": "2026-11-18T18:04:51.184867+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 85,
+        "score": 0.309124568,
+        "text": "User is looking for the cheapest way to travel from Tokyo, Japan to Bali, Indonesia.",
+        "created_at": "2026-11-18T18:07:07.402606+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 86,
+        "score": 0.305103744,
+        "text": "Assistant advises renting a bike to ride the Miami Beach Boardwalk, which stretches from South Pointe Park to 46th Street, for a scenic coastal ride.",
+        "created_at": "2026-11-18T17:05:18.252573+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 87,
+        "score": 0.304317552,
+        "text": "The Everglades National Park Guided Tour lasts four hours, departs from the Shark Valley Visitor Center at 36000 SW 8th St, Miami, FL 33194, and is led by a knowledgeable park ranger or naturalist in an air‑conditioned vehicle.",
+        "created_at": "2026-11-18T17:07:35.320861+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 88,
+        "score": 0.30391418000000003,
+        "text": "User requested that the ghost‑story scene include a rope bridge suspended about 20 ft above water, where the campers must cross while being chased, and that the rope snaps as the last camper attempts to cross, narrowly avoiding death by diving and grabbing another camper’s hand.",
+        "created_at": "2026-11-18T17:17:33.657330+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 89,
+        "score": 0.302429848,
+        "text": "Recommended items to bring are plenty of water, sunscreen, insect repellent, comfortable shoes or hiking boots, and a camera; arrive at least 30 minutes early for check‑in and parking, dress for changing weather, and keep a safe distance from wildlife.",
+        "created_at": "2026-11-18T17:07:35.327489+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 90,
+        "score": 0.300044824,
+        "text": "Assistant advised mounting the Hero8 Black securely (helmet, chest, etc.), using a narrower field of view, and experimenting with angles to further minimize camera shake during rugged activities.",
+        "created_at": "2026-11-18T18:17:27.941768+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 91,
+        "score": 0.2990866730199203,
+        "text": "Assistant recommended enjoying a traditional Balinese massage at Toya Devasya as a relaxing way to unwind after hiking.",
+        "created_at": "2026-11-18T18:05:09.067853+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 92,
+        "score": 0.29872281569721115,
+        "text": "User decided to try the brisk walking option, noting it is comfortable and easy to fit into their schedule",
+        "created_at": "2026-11-18T16:53:31.611097+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 93,
+        "score": 0.2978819349322709,
+        "text": "Assistant mentioned that Portuguese‑speaking communities exist as significant minorities in the United States, Canada, and various European countries due to recent emigration.",
+        "created_at": "2026-11-18T17:10:34.101792+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 94,
+        "score": 0.29746258455598457,
+        "text": "Assistant recommended the GoPro Hero8 Black, waterproof up to 30 feet (9 m) without a housing, compact, rugged, capable of 4K video and 12 MP photos",
+        "created_at": "2026-11-18T18:16:46.436995+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 95,
+        "score": 0.2970850303296704,
+        "text": "Assistant noted that in North America, the United States hosts large Portuguese‑speaking communities in New Bedford and Fall River, Massachusetts, as well as in parts of California and New Jersey.",
+        "created_at": "2026-11-18T17:11:37.064407+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 96,
+        "score": 0.297058432,
+        "text": "User recalls that Mike's wife Sarah brought a new spicy, smoky BBQ sauce from Texas, which the user loved.",
+        "created_at": "2026-11-18T18:41:59.357726+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 97,
+        "score": 0.296690011023622,
+        "text": "Assistant suggested soaking in Toya Devasya’s hot‑spring pools, which range from warm to hot and offer views of Mount Batur and Lake Batur.",
+        "created_at": "2026-11-18T18:05:09.065718+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 98,
+        "score": 0.29221929199999996,
+        "text": "Toya Bungkah is a village on the shores of Lake Batur and serves as the starting point for the popular hiking trail to the summit of Mount Batur in Bali.",
+        "created_at": "2026-11-18T18:04:51.187921+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 99,
+        "score": 0.29012948400000005,
+        "text": "User is looking for volunteer opportunities in their local area and wants information about upcoming charity events or organizations that need help.",
+        "created_at": "2026-11-18T18:31:08.859190+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 100,
+        "score": 0.29007066,
+        "text": "User is interested in notable Portuguese‑speaking communities that exist in unexpected places around the world.",
+        "created_at": "2026-11-18T17:11:37.053857+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 101,
+        "score": 0.2896371196972112,
+        "text": "Assistant advised starting brisk walking slowly, gradually increasing pace and duration, wearing comfortable shoes and clothing, and staying hydrated before, during, and after the walk",
+        "created_at": "2026-11-18T16:53:31.613732+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 102,
+        "score": 0.2890331452923687,
+        "text": "User went to the gym during lunch breaks on Monday, 2026-11-14, and Tuesday, 2026-11-15, reporting that the workouts help de-stress and support fitness goals.",
+        "created_at": "2026-11-18T18:46:55.203457+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 103,
+        "score": 0.2871374425498008,
+        "text": "User started a new job around August 18 2026 (three months before the observation date) and began commuting by bus instead of driving, which gives extra time to listen to podcasts.",
+        "created_at": "2026-11-18T17:37:41.612006+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 104,
+        "score": 0.28702402,
+        "text": "Assistant recommended the Olympus TG‑6, waterproof up to 50 ft (15 m), featuring a 12 MP sensor, 4K video and a wide‑angle lens",
+        "created_at": "2026-11-18T18:16:46.439779+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 105,
+        "score": 0.28386557999999995,
+        "text": "Assistant concludes that after the rope‑bridge collapse the group fled, saw a glimmer of light, reached the lights of a nearby town, emerged from the forest alive, and survived the haunted woods.",
+        "created_at": "2026-11-18T17:18:14.328311+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 106,
+        "score": 0.2837470487804878,
+        "text": "User missed their train on Wednesday, 2026-11-16, by five minutes, took a taxi instead that cost $12, and is actively tracking daily commute expenses.",
+        "created_at": "2026-11-18T18:39:27.809238+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 107,
+        "score": 0.2835427580891972,
+        "text": "Assistant recommended Padma Resort Legian, a beachfront resort in Legian that includes halal food, prayer facilities, a private beach, and a kids' club.",
+        "created_at": "2026-11-18T18:06:06.133437+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 108,
+        "score": 0.282922172,
+        "text": "Assistant advised that when choosing a waterproof camera, consider waterproof rating, image quality, video capabilities, durability, and size/weight",
+        "created_at": "2026-11-18T18:16:46.450765+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 109,
+        "score": 0.281508302,
+        "text": "User described a construction opportunity for Roadway Widening and Reconstruction in Montgomery County, New York, covering all labor, materials, machinery, tools, equipment, and other means necessary to complete the work per the plans and specifications.",
+        "created_at": "2026-11-18T18:12:28.038908+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 110,
+        "score": 0.28135359600000004,
+        "text": "User wants to create a workout schedule for the upcoming week that incorporates yoga, jogging, and strength training exercises.",
+        "created_at": "2026-11-18T17:26:52.426484+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 111,
+        "score": 0.28129136800000004,
+        "text": "Assistant suggested the user could inquire about upcoming fundraising galas, silent auctions, online auctions, benefit dinners, wine tastings, and golf tournaments that may be scheduled for the summer, holiday season, next quarter, or the next few months.",
+        "created_at": "2026-11-18T18:33:53.649065+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 112,
+        "score": 0.28103606000000003,
+        "text": "Assistant notes that on the first night the six campers gathered around a roaring campfire, swapping stories and enjoying each other's company.",
+        "created_at": "2026-11-18T17:18:14.322435+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 113,
+        "score": 0.2807743549380204,
+        "text": "User expressed interest in Moosejaw's winter boot sale and asked for details about the brands and boot styles available.",
+        "created_at": "2026-11-18T17:59:49.697669+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 114,
+        "score": 0.280204296,
+        "text": "Assistant suggested renting a scooter to ride to Toya Bungkah, noting that the roads are generally well‑maintained for comfortable travel.",
+        "created_at": "2026-11-18T18:04:51.192927+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 115,
+        "score": 0.2798345749613479,
+        "text": "Assistant recommended The Westin Resort Nusa Dua, a beachfront property in Nusa Dua offering halal food, prayer facilities, and a private beach.",
+        "created_at": "2026-11-18T18:06:06.130710+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 116,
+        "score": 0.279075718,
+        "text": "Assistant recommended following local non‑profits on social media (Facebook, Twitter, Instagram) and checking online event calendars like Eventbrite and Meetup for volunteer events.",
+        "created_at": "2026-11-18T18:31:08.868872+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 117,
+        "score": 0.2773396187250996,
+        "text": "User has been playing many games on a PS5, which was a birthday gift from their brother on 10 January",
+        "created_at": "2026-11-18T17:07:54.835644+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 118,
+        "score": 0.2770362,
+        "text": "Assistant created a ghost story in which six experienced campers (three men, three women) hear rumors, encounter a tall gaunt ghost with glowing eyes, confront it, see it vanish, flee through the woods to a nearby town, drink coffee in a cafe, and all survive, vowing never to camp there again.",
+        "created_at": "2026-11-18T17:16:36.312881+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 119,
+        "score": 0.27696398,
+        "text": "Assistant recommended tracking progress by keeping a workout log, taking regular body measurements, using progress photos, monitoring heart rate, and utilizing mobile apps such as MyFitnessPal, Strava, or Fitbit Coach.",
+        "created_at": "2026-11-18T17:27:44.574834+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 120,
+        "score": 0.276784252,
+        "text": "Assistant recommended specific tools for tracking reading progress, including the Goodreads platform, personal reading logs or journals, spreadsheets, and habit‑tracking apps such as Habitica, HabitBull, and Loop Habit Tracker.",
+        "created_at": "2026-11-18T16:55:25.007739+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 121,
+        "score": 0.2767199531707317,
+        "text": "User has been taking guitar lessons with Alex for six weeks, starting around October 7, 2026, and has noticed significant improvement in playing.",
+        "created_at": "2026-11-18T17:50:27.804948+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 122,
+        "score": 0.2766377587250996,
+        "text": "User purchased a Razer DeathAdder Elite gaming mouse on 15 February 2026, noting it has been a game-changer for their Overwatch gameplay.",
+        "created_at": "2026-11-18T17:08:14.713198+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 123,
+        "score": 0.27614769439043824,
+        "text": "User recently resumed guitar lessons after a ten‑year hiatus, feeling inspired to explore the indie‑folk genre further.",
+        "created_at": "2026-11-18T17:12:05.790734+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 124,
+        "score": 0.2758541909613479,
+        "text": "Assistant recommended Grand Mirage Resort & Thalasso Bali, a beachfront resort in Nusa Dua offering halal food, prayer facilities, and separate swimming pools for men and women.",
+        "created_at": "2026-11-18T18:06:06.125685+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 125,
+        "score": 0.27506646172111554,
+        "text": "The North Face boots are known to run slightly smaller than true to size, so they may feel snug if ordered at regular size.",
+        "created_at": "2026-11-18T18:01:17.537950+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 126,
+        "score": 0.2750628531707317,
+        "text": "User plans to make a burger with bacon and a type of cheese, inspired by a similar burger they had at friend Mike's house around October 28, 2026",
+        "created_at": "2026-11-18T18:41:10.717438+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 127,
+        "score": 0.2749160041398601,
+        "text": "User recently started learning ukulele online and finds it surprisingly easy to pick up as of November 2026.",
+        "created_at": "2026-11-18T17:50:27.807158+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 128,
+        "score": 0.27460475672150647,
+        "text": "User expressed enthusiasm about the London parks and gardens, stating they sound amazing and expressing excitement to explore them.",
+        "created_at": "2026-11-18T17:43:53.434544+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 129,
+        "score": 0.27394043999999995,
+        "text": "Assistant advised visiting community centers, libraries, and places of worship to ask about volunteer opportunities and upcoming events.",
+        "created_at": "2026-11-18T18:31:08.866312+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 130,
+        "score": 0.2738043827250996,
+        "text": "User purchased a Razer DeathAdder Elite gaming mouse on 15 February 2026, reporting that it has significantly improved their Overwatch gameplay.",
+        "created_at": "2026-11-18T17:10:34.077069+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 131,
+        "score": 0.273753344,
+        "text": "Assistant highlights Little River as an up‑and‑coming Miami neighborhood offering a vibrant brewery scene, artisanal shops, and a relaxed atmosphere for visitors.",
+        "created_at": "2026-11-18T17:05:18.254857+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 132,
+        "score": 0.27279551199999996,
+        "text": "Assistant advised packing the power bank, charging cables, and other accessories in a waterproof bag to protect them from the elements.",
+        "created_at": "2026-11-18T18:18:50.388066+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 133,
+        "score": 0.27232322972111556,
+        "text": "The North Face provides a generous 30‑day return and exchange policy for the Thermoball boots, as long as they are returned in their original condition.",
+        "created_at": "2026-11-18T18:01:17.545984+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 134,
+        "score": 0.2722108309613479,
+        "text": "Assistant recommended Meliã Bali, a luxury beachfront resort in Nusa Dua that provides halal food, prayer facilities, and a private beach.",
+        "created_at": "2026-11-18T18:06:06.128252+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 135,
+        "score": 0.2719714996923077,
+        "text": "User asked for the locations of halal beach resorts in Bali, seeking options that provide halal food and prayer facilities.",
+        "created_at": "2026-11-18T18:06:06.122634+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 136,
+        "score": 0.2718918309613479,
+        "text": "Assistant recommended The Sakala Resort Bali, a beachfront resort in Nusa Dua providing halal food, prayer facilities, and a private beach.",
+        "created_at": "2026-11-18T18:06:06.135871+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 137,
+        "score": 0.27119577432967035,
+        "text": "User is interested in a construction opportunity titled “Gettysburg/Norwich Alley Reconstruction” (Invitation # CIP 19‑15) located in Fresno County, California (Planning and Development 1033 Fifth Street, Clovis). The bid was posted on October 10, 2022 at 2:35:21 PM PDT and is due November 1, 2022 at 2:00 PM PDT. The project is in the bidding stage, with a lump‑sum award, paper response format, line‑item response type, and falls under categories 74500, 91314, 91336, and 91394.",
+        "created_at": "2026-11-18T18:11:58.490451+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 138,
+        "score": 0.27074843800000004,
+        "text": "User is interested in how The North Face Thermoball boots perform in terms of grip and traction on icy and snowy surfaces",
+        "created_at": "2026-11-18T18:00:42.511653+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 139,
+        "score": 0.2707112650949051,
+        "text": "User is looking for podcast recommendations that provide a global perspective, similar to \"The Daily\" and \"Pod Save America\".",
+        "created_at": "2026-11-18T17:37:41.601756+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 140,
+        "score": 0.2696876532923687,
+        "text": "User reports going to the gym during lunch breaks on Monday and Tuesday, finding it helps de‑stress and supports their fitness goals.",
+        "created_at": "2026-11-18T18:48:11.690380+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 141,
+        "score": 0.26919798875675677,
+        "text": "User is planning a BBQ on the weekend of November 19–20, 2026.",
+        "created_at": "2026-11-18T18:42:29.565003+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 142,
+        "score": 0.2688882345498008,
+        "text": "User started a new job around August 18, 2026, and has been taking the bus to work instead of driving, giving extra time to listen to podcasts during the commute.",
+        "created_at": "2026-11-18T17:37:22.378636+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 143,
+        "score": 0.26830657799999996,
+        "text": "Assistant suggested checking the local government website for information on volunteer opportunities, community events, and charity organizations.",
+        "created_at": "2026-11-18T18:31:08.871032+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 144,
+        "score": 0.267298936,
+        "text": "Assistant recommended Blue Nile as an online jeweler that provides engagement ring resizing services.",
+        "created_at": "2026-11-18T18:50:33.027678+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 145,
+        "score": 0.266353076,
+        "text": "Assistant recommended Hampstead Heath, a large natural park in North London with swimming ponds, open-air theatres, playgrounds, and some of the best views of the city.",
+        "created_at": "2026-11-18T17:42:48.231577+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 146,
+        "score": 0.265962398,
+        "text": "User has been performing push-ups and pull-ups and now wants to add new back and shoulder exercises, specifically bent-over rows and lateral raises, stressing that proper form is crucial to avoid injury.",
+        "created_at": "2026-11-18T17:29:00.857873+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 147,
+        "score": 0.26560099400000003,
+        "text": "Assistant recommended Richmond Park, the largest Royal Park, known for its expansive landscapes, herds of deer, and Pembroke Lodge offering afternoon tea and city views.",
+        "created_at": "2026-11-18T17:42:48.218247+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 148,
+        "score": 0.26553661799999995,
+        "text": "Assistant recommended reaching Toya Bungkah by hiring a private car or taxi, which offers flexibility to stop at other attractions and can be arranged through a hotel or local tour operator.",
+        "created_at": "2026-11-18T18:04:51.190692+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 149,
+        "score": 0.26520424552647354,
+        "text": "On Wednesdays and Fridays, User spends 30 minutes catching up on a favorite podcast or responding to urgent work emails.",
+        "created_at": "2026-11-18T16:51:23.476631+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 150,
+        "score": 0.2647296988503937,
+        "text": "User is interested in The North Face Thermoball boots and asked for details about their waterproofing and insulation features",
+        "created_at": "2026-11-18T18:00:18.943206+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 151,
+        "score": 0.264223744,
+        "text": "Assistant lists the Relax and Sleep Well app by Glenn Harrold as a resource offering guided sleep‑focused mindfulness exercises.",
+        "created_at": "2026-11-18T18:13:30.520287+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 152,
+        "score": 0.264094424,
+        "text": "Assistant suggested the user could inquire about various upcoming event types, such as fundraising galas, silent auctions, online auctions, benefit dinners, wine tastings, golf tournaments, holiday‑themed events, and toy drives.",
+        "created_at": "2026-11-18T18:33:23.172413+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 153,
+        "score": 0.2638951728351649,
+        "text": "Assistant recommended Alexandra Palace Park, mentioning its historic palace building, city views, boating lake, ice skating rink, and regular events and concerts.",
+        "created_at": "2026-11-18T17:42:48.228941+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 154,
+        "score": 0.2635988850551181,
+        "text": "User usually takes the 7:45 am train for their daily commute; this routine has been reliable except for an incident last Wednesday when they missed the train.",
+        "created_at": "2026-11-18T18:40:44.175355+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 155,
+        "score": 0.2632350495264736,
+        "text": "User currently does yoga on Mondays, Wednesdays, and Fridays; jogging on Tuesdays and Thursdays; and strength training three times a week, focusing on upper‑body exercises.",
+        "created_at": "2026-11-18T17:27:18.682550+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 156,
+        "score": 0.2631254886374502,
+        "text": "Fetch Rewards partners with Petco, PetSmart, Chewy.com, Hill's Science Diet, and Royal Canin, offering up to 5% cashback on pet food purchases",
+        "created_at": "2026-11-18T17:47:39.235581+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 157,
+        "score": 0.262786676,
+        "text": "User attends yoga classes about three times per week and also practices yoga at home, maintaining a regular practice schedule.",
+        "created_at": "2026-11-18T18:46:55.195977+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 158,
+        "score": 0.26258898799999997,
+        "text": "Assistant advised making the habit of leaving earlier consistent, so it becomes second nature and reduces the chance of being caught out by unexpected delays.",
+        "created_at": "2026-11-18T18:38:45.275640+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 159,
+        "score": 0.2622753401398601,
+        "text": "User sat next to a snoring passenger on the bus around November 11, 2026, found it very annoying and switched seats to escape the noise",
+        "created_at": "2026-11-18T18:08:17.312757+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 160,
+        "score": 0.262208364,
+        "text": "User wants to diversify their strength‑training routine by incorporating a variety of upper‑body exercises that target multiple muscle groups.",
+        "created_at": "2026-11-18T17:28:17.082129+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 161,
+        "score": 0.261925472,
+        "text": "Assistant mentions Sleep Meditations such as counting down from ten or visualizing a peaceful place, with guided recordings available on meditation apps or YouTube to help fall asleep more easily.",
+        "created_at": "2026-11-18T18:13:30.512416+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 162,
+        "score": 0.26162515317073176,
+        "text": "User gave her sister a silver necklace with a small pendant for the sister's birthday in October 2026, and the sister loved it.",
+        "created_at": "2026-11-18T18:28:12.273018+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 163,
+        "score": 0.261044012,
+        "text": "Assistant offered to recalculate Pig's MTOW and dimensions if the user adjusts the cabin size or seating arrangement",
+        "created_at": "2026-11-18T18:21:17.082738+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 164,
+        "score": 0.26097955893802033,
+        "text": "User is interested in purchasing The North Face Thermoball boots from Moosejaw and asked for help with the checkout process and information on any available discounts or promotions.",
+        "created_at": "2026-11-18T18:01:47.458979+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 165,
+        "score": 0.260969416,
+        "text": "Assistant recommends Richmond Upon Thames, a picturesque town near Kew Gardens known for its historic architecture, boutique shops, and scenic riverside walks.",
+        "created_at": "2026-11-18T17:44:31.248870+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 166,
+        "score": 0.26089229199999997,
+        "text": "User can dedicate 30‑45 minutes per workout session and prefers to exercise in the morning around 6:30 am.",
+        "created_at": "2026-11-18T17:27:18.679865+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 167,
+        "score": 0.26024351,
+        "text": "User volunteered at a charity gala for a local children's hospital on November 4, 2026, confirming there is a nearby hospital they have previously helped.",
+        "created_at": "2026-11-18T18:32:22.211293+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 168,
+        "score": 0.2601451447072928,
+        "text": "Assistant suggested the YouTube channel Music Theory with Ben, covering music theory, harmony, and composition topics.",
+        "created_at": "2026-11-18T17:51:02.311083+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 169,
+        "score": 0.2593104887804878,
+        "text": "On that last Wednesday, User missed the train by five minutes, took a taxi, and paid $12 for the ride.",
+        "created_at": "2026-11-18T18:40:44.177779+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 170,
+        "score": 0.259169938374502,
+        "text": "User plans to try the Baked Salmon with Roasted Vegetables recipe this weekend, aiming to incorporate more fish into their diet.",
+        "created_at": "2026-11-18T18:48:55.661425+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 171,
+        "score": 0.2591202058531935,
+        "text": "User met filmmaker Alex at the International Film Festival in October 2026, and Alex mentioned he plans to enter his new film in a 2027 festival, prompting User to consider collaboration or an early preview.",
+        "created_at": "2026-11-18T17:04:26.682676+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 172,
+        "score": 0.259010468,
+        "text": "User asked for recommendations of popular parks or gardens in London and wanted to know what is unique about each one.",
+        "created_at": "2026-11-18T17:42:48.203800+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 173,
+        "score": 0.2585007069380204,
+        "text": "Assistant outlined Moosejaw's checkout process for the Thermoball boots: add to cart, view cart, log in or checkout as guest, enter shipping address, provide payment details, review order summary, and submit the purchase.",
+        "created_at": "2026-11-18T18:01:47.462157+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 174,
+        "score": 0.25834236,
+        "text": "User expressed fascination with how Portuguese spread historically and asked whether unique dialects or regional variations of the language have developed in different areas.",
+        "created_at": "2026-11-18T17:11:06.485693+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 175,
+        "score": 0.25814257317073175,
+        "text": "User finished listening to \"The Hating Game\" by Sally Thorne around October 2026, the month before the observation date.",
+        "created_at": "2026-11-18T16:57:19.007780+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 176,
+        "score": 0.258038938,
+        "text": "Assistant mentions free online resources for focus‑enhancing music such as Noisli, SimplyNoise, and lo‑fi music channels on YouTube",
+        "created_at": "2026-11-18T18:08:57.426507+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 177,
+        "score": 0.257849584,
+        "text": "Assistant noted that the campers remembered the brave man's earlier words and resolved to face the ghost together",
+        "created_at": "2026-11-18T17:16:57.070449+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 178,
+        "score": 0.25770879563346616,
+        "text": "User ate a bacon and cheese burger at friend Mike's house, found it really good, and is recalling the tasty experience while planning his own BBQ.",
+        "created_at": "2026-11-18T18:41:37.189558+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 179,
+        "score": 0.2574974817443013,
+        "text": "Assistant added that additional Portuguese variations exist in Africa, Asia, and other world regions, where local languages and cultures blend with Portuguese to create unique regional mixes.",
+        "created_at": "2026-11-18T17:11:06.494400+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 180,
+        "score": 0.25745491613986016,
+        "text": "User usually takes the 7:45 am train for their daily commute, which generally works fine except for the missed train incident on Wednesday, November 11, 2026.",
+        "created_at": "2026-11-18T18:38:09.325343+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 181,
+        "score": 0.25732307493802037,
+        "text": "Assistant offered additional purchasing tips: review Moosejaw's return and exchange policies, consider buying during off‑peak seasons, use price‑comparison tools for best deals, and contact Moosejaw customer service for checkout assistance.",
+        "created_at": "2026-11-18T18:01:47.470619+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 182,
+        "score": 0.256750952,
+        "text": "Assistant suggested considering mail‑in cleaning providers, specifically naming Jeweluxe, The Jewelry Cleaning Co., and Diamond Spa as options for sending jewelry to be cleaned and restored.",
+        "created_at": "2026-11-18T18:50:08.200452+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 183,
+        "score": 0.2564230663736264,
+        "text": "Assistant noted that Portugal’s 15th‑ and 16th‑century colonial expansion established Portuguese in Africa, Asia, and the Americas, contributing to its global spread.",
+        "created_at": "2026-11-18T17:10:34.095726+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 184,
+        "score": 0.2563844214173228,
+        "text": "User listens to news‑related podcasts such as \"The Daily\" and \"Pod Save America\" to stay up‑to‑date on current events, and reports feeling more informed and engaged in conversations with friends and family.",
+        "created_at": "2026-11-18T17:37:41.596896+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 185,
+        "score": 0.25631015,
+        "text": "Assistant recommends Coyo Taco in Wynwood for authentic, delicious tacos as a tasty food option during the Miami visit.",
+        "created_at": "2026-11-18T17:05:18.261320+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 186,
+        "score": 0.25609768,
+        "text": "User was advised to review each rental company’s policies, compare prices and vehicle options, and read customer reviews before booking to ensure a smooth rental experience.",
+        "created_at": "2026-11-18T17:06:22.795669+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 187,
+        "score": 0.25604308541732285,
+        "text": "Assistant suggested The Guardian's \"The Audio Long Read\" podcast as a global‑perspective option comparable to \"The Daily\" and \"Pod Save America\".",
+        "created_at": "2026-11-18T17:37:41.609145+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 188,
+        "score": 0.255755256,
+        "text": "Assistant also suggested region‑specific podcasts: The Africa Report, The Asia Podcast, Latino USA, and The Middle East Week.",
+        "created_at": "2026-11-18T17:36:34.255083+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 189,
+        "score": 0.25573057152191236,
+        "text": "User has been using cashback apps Ibotta and Fetch Rewards and is interested in earning cashback on pet food purchases",
+        "created_at": "2026-11-18T17:47:39.230578+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 190,
+        "score": 0.255668632,
+        "text": "Assistant noted that in South America, besides Brazil, there are smaller Portuguese‑speaking communities in Uruguay, Paraguay, and Argentina.",
+        "created_at": "2026-11-18T17:11:37.066694+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 191,
+        "score": 0.2553859275219123,
+        "text": "User requested tips and tricks to maximize cashback earnings on pet food purchases, seeking ways to get the most out of cashback apps such as Ibotta and Fetch Rewards.",
+        "created_at": "2026-11-18T17:47:56.643898+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 192,
+        "score": 0.2552111450949051,
+        "text": "User is looking for podcast recommendations similar to \"The Daily\" and \"Pod Save America\" but with a more global perspective to learn about events in other parts of the world.",
+        "created_at": "2026-11-18T17:36:34.249058+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 193,
+        "score": 0.25501876369721116,
+        "text": "Assistant recommended a 30‑minute brisk‑walking routine: 5‑minute warm‑up walk, 20‑minute brisk walk at 3‑4 mph, and 5‑minute cool‑down walk.",
+        "created_at": "2026-11-18T16:53:17.438130+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 194,
+        "score": 0.254590272,
+        "text": "User is looking for ways to prevent overwatering tomato plants, particularly during hot weather.",
+        "created_at": "2026-11-18T17:19:34.248245+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 195,
+        "score": 0.25410360941732285,
+        "text": "User has been trying to listen to more news‑related podcasts, specifically “The Daily” and “Pod Save America”, to stay up‑to‑date on current events, and reports that this has made them feel more informed and more engaged in conversations with friends and family.",
+        "created_at": "2026-11-18T17:36:05.502418+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 196,
+        "score": 0.25397379999999997,
+        "text": "Assistant recommended Puracy dish soap, describing it as natural, non‑toxic, biodegradable, free from harsh chemicals and gentle on hands.",
+        "created_at": "2026-11-18T18:35:33.573715+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 197,
+        "score": 0.25372016483516485,
+        "text": "Assistant recommended Battersea Park, highlighting its outdoor sports facilities, Thames views, boating lake, children's zoo, and the Victorian Peace Pagoda.",
+        "created_at": "2026-11-18T17:42:48.226568+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 198,
+        "score": 0.253621044,
+        "text": "Assistant recommended Hyde Park, one of London's largest and most famous parks, highlighting its Serpentine Lake, the Diana Memorial Fountain, and Speaker's Corner as unique features.",
+        "created_at": "2026-11-18T17:42:48.206895+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 199,
+        "score": 0.25361476400000005,
+        "text": "User is currently reading a novel, is on chapter 7, finds it engaging, and is trying to finish it quickly by making the most of their daily commute time",
+        "created_at": "2026-11-18T18:40:07.041207+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 200,
+        "score": 0.2527543092187812,
+        "text": "Assistant advises periodizing the workout routine every 4–6 weeks by changing exercises, sets, reps, or weight to prevent plateaus and overtraining.",
+        "created_at": "2026-11-18T17:30:07.686836+00:00",
+        "is_evidence": false
+      }
+    ]
+  },
+  "answer_and_judge": {
+    "this_run_by_cutoff": {
+      "top_200": {
+        "verdict": "FAIL",
+        "answer": "You haven’t gone yet—your rafting trip was on Nov 18, 2026, which is 1,247 days from today (Tuesday, June 20, 2023).",
+        "reason": "Generated answer: You haven’t gone yet—your rafting trip was on Nov 18, 2026, which is 1,247 days from today (Tuesday, June 20, 2023)."
+      },
+      "top_50": {
+        "verdict": "FAIL",
+        "answer": "You haven’t yet—the trip is on Nov 18, 2026, which is 1,247 days from today.",
+        "reason": "Generated answer: You haven’t yet—the trip is on Nov 18, 2026, which is 1,247 days from today."
+      },
+      "top_20": {
+        "verdict": "FAIL",
+        "answer": "You haven’t gone yet—it’s 1,247 days from today (return date: Nov 18, 2026).",
+        "reason": "Generated answer: You haven’t gone yet—it’s 1,247 days from today (return date: Nov 18, 2026)."
+      },
+      "top_10": {
+        "verdict": "FAIL",
+        "answer": "You haven’t gone yet—it’s in 1,247 days (on Nov 18, 2026).",
+        "reason": "Generated answer: You haven’t gone yet—it’s in 1,247 days (on Nov 18, 2026)."
+      }
+    },
+    "mem0_pub_120b_top_200_answer": "3 days ago (on Saturday, June 17, 2023).",
+    "mem0_pub_gpt5_top_200_answer": "3 days ago."
+  },
+  "cost": {
+    "recorded": true,
+    "answerer_tokens": 30652,
+    "judge_tokens": 7762,
+    "answer_ms": 125696.8,
+    "search_ms": 0.0
+  }
+}

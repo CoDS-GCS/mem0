@@ -1,0 +1,2019 @@
+{
+  "question": {
+    "question_id": "81507db6",
+    "question_type": "multi-session",
+    "question": "How many graduation ceremonies have I attended in the past three months?",
+    "question_date": "2023/07/21 (Fri) 23:33",
+    "gold_answer": "3",
+    "group": "ours_wrong_mem0_right"
+  },
+  "verdicts": {
+    "four_runs_top_200": {
+      "luna": "FAIL",
+      "gpt_oss_120b": "FAIL",
+      "mem0_pub_120b": "PASS",
+      "mem0_pub_gpt5": "PASS"
+    },
+    "this_run_by_cutoff": {
+      "top_200": "FAIL",
+      "top_50": "FAIL",
+      "top_20": "FAIL",
+      "top_10": "FAIL"
+    }
+  },
+  "evidence": {
+    "evidence_sessions": [
+      {
+        "session_id": "answer_da3c1266_3",
+        "session_date": "2023/07/21 (Fri) 02:52"
+      },
+      {
+        "session_id": "answer_da3c1266_4",
+        "session_date": "2023/07/21 (Fri) 06:56"
+      },
+      {
+        "session_id": "answer_da3c1266_1",
+        "session_date": "2023/07/21 (Fri) 09:29"
+      },
+      {
+        "session_id": "answer_da3c1266_5",
+        "session_date": "2023/07/21 (Fri) 13:23"
+      },
+      {
+        "session_id": "answer_da3c1266_2",
+        "session_date": "2023/07/21 (Fri) 14:52"
+      }
+    ],
+    "has_answer_turns": [
+      {
+        "session_id": "answer_da3c1266_1",
+        "session_date": "2023/07/21 (Fri) 09:29",
+        "role": "user",
+        "content": "I'm looking into certification programs in digital marketing. Can you help me compare the pros and cons of online vs. in-person programs? Oh, and by the way, it's crazy how fast kids grow up - I just attended my little cousin Emma's preschool graduation about two months ago!"
+      },
+      {
+        "session_id": "answer_da3c1266_5",
+        "session_date": "2023/07/21 (Fri) 13:23",
+        "role": "user",
+        "content": "I'm considering pursuing a certification in digital marketing and I've narrowed it down to two programs. Can you help me compare the pros and cons of each program? By the way, I just attended my colleague Alex's graduation from a leadership development program at work a few weeks ago, and it got me thinking about my own educational goals."
+      },
+      {
+        "session_id": "answer_da3c1266_2",
+        "session_date": "2023/07/21 (Fri) 14:52",
+        "role": "user",
+        "content": "I'm thinking of pursuing a certification in digital marketing, could you help me compare two programs I'm interested in? By the way, I just attended my best friend Rachel's master's degree graduation ceremony a couple of weeks ago, it was really inspiring."
+      }
+    ]
+  },
+  "ingestion": {
+    "n_memories_from_evidence_sessions": 72,
+    "n_lost_silently": 0,
+    "memories": [
+      {
+        "text": "User attended their little cousin Emma’s preschool graduation around late September 2026.",
+        "created_at": "2026-11-25T13:22:44.983355+00:00",
+        "session_id": "answer_da3c1266_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "In comparing digital marketing certification formats, the assistant additionally highlighted online learning’s comfortable home environment and possible benefits for introverts or people with mobility issues, along with potentially limited instructor feedback; in-person programs may offer immediate feedback and networking with industry professionals.",
+        "created_at": "2026-11-25T13:22:44.987577+00:00",
+        "session_id": "answer_da3c1266_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "While User considers a digital marketing certification, the assistant provided estimated post-certification salary increases of 15–20% for HubSpot Inbound Marketing, 10–15% for Google Analytics, 12–18% for Facebook Blueprint, and 10–20% for general certifications, plus an estimated first-year ROI of 300–400%. The assistant noted that outcomes vary with certification, industry, location, experience, skills, and performance.",
+        "created_at": "2026-11-25T13:23:07.819100+00:00",
+        "session_id": "answer_da3c1266_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was recommended additional well-regarded digital marketing credentials: HubSpot Email Marketing, Sales Enablement, and Content Marketing Certifications; Google Digital Garage Certification; Facebook Marketing Science Certification; DMI’s Certified Digital & Social Media Marketing Professional (CDSMP) and Certified Search Marketing Professional (CSMP); Hootsuite Advanced Social Media Strategy Certification; Marketo Certified Associate, Expert, and Master; AMA Professional Certified Marketer (PCM) and Digital Marketing Certification (DMC); and Coursera specializations from the University of Illinois at Urbana-Champaign and the University of Southampton.",
+        "created_at": "2026-11-25T13:23:38.338283+00:00",
+        "session_id": "answer_da3c1266_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is considering the HubSpot Inbound Marketing Certification, having heard positive things about it, and is evaluating whether it suits someone new to digital marketing or whether to start with a more foundational course.",
+        "created_at": "2026-11-25T13:24:27.257763+00:00",
+        "session_id": "answer_da3c1266_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant recommended that a digital marketing beginner start with foundational learning before the HubSpot Inbound Marketing Certification, suggesting free or low-cost options: Google Digital Garage, Facebook Blueprint, or HubSpot’s Digital Marketing Course. The proposed next steps were to complete a course, apply the knowledge through a personal project or helping others, then revisit HubSpot Inbound Marketing once the fundamentals are understood.",
+        "created_at": "2026-11-25T13:24:27.262164+00:00",
+        "session_id": "answer_da3c1266_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User plans to start with the free Google Digital Garage course to build a broad foundation in digital marketing, then decide whether to pursue a more advanced certification such as the HubSpot Inbound Marketing Certification. User has heard positive things about the course and considers it a good resource.",
+        "created_at": "2026-11-25T13:24:44.646985+00:00",
+        "session_id": "answer_da3c1266_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant said Google Digital Garage covers topics including search marketing and analytics, and recommended taking notes and reviewing them, practicing through personal projects or helping friends or family, and joining Reddit communities such as r/digitalmarketing and r/googleanalytics or Stack Exchange’s Digital Marketing community.",
+        "created_at": "2026-11-25T13:24:44.651331+00:00",
+        "session_id": "answer_da3c1266_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User attended little cousin Emma’s preschool graduation around late September 2026 and is still amazed by how quickly Emma is growing up.",
+        "created_at": "2026-11-25T13:25:06.353368+00:00",
+        "session_id": "answer_da3c1266_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User attended their best friend Rachel's master's degree graduation ceremony around November 11, 2026, and found it inspiring.",
+        "created_at": "2026-11-25T14:08:26.559131+00:00",
+        "session_id": "answer_da3c1266_2",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User is considering the Digital Marketing Certified Associate (DMCA) from the Digital Marketing Institute and the Certified Digital Marketing Professional (CDMP) from the American Marketing Association to strengthen their current role and potentially move into a more senior position.",
+        "created_at": "2026-11-25T14:09:04.899149+00:00",
+        "session_id": "answer_da3c1266_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant compared the DMCA as a broader, more extensive program (about 3–4 months, 60 hours total study, around $1,995, and a 3-hour, 180-question exam) with the AMA CDMP (self-paced, about 12–15 study hours, around $1,495 for AMA members or $1,995 for nonmembers, and a 2-hour, 120-question exam). It described both certifications as valid for 3 years and industry-recognized, with DMI having stronger global presence; it suggested DMI for deeper digital-marketing specialization and AMA for a more general marketing credential with a digital focus.",
+        "created_at": "2026-11-25T14:09:04.905979+00:00",
+        "session_id": "answer_da3c1266_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User remains undecided between the Digital Marketing Institute’s DMCA and the American Marketing Association’s CDMP and says budget and time commitment need to factor into the decision. Rachel’s graduation ceremony reinforced for User the importance of investing in personal education and growth.",
+        "created_at": "2026-11-25T14:10:49.771779+00:00",
+        "session_id": "answer_da3c1266_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was given job-prospect information for DMCA and AMA CDMP holders, including Digital Marketing Specialist, SEO Specialist, PPC Specialist, Social Media Manager, Content Marketing Specialist, Email Marketing Specialist, Digital Marketing Manager, and Marketing Automation Specialist roles. The assistant cited a 6% projected growth in marketing-manager employment from 2020 to 2030, attributed to the Bureau of Labor Statistics.",
+        "created_at": "2026-11-25T14:10:49.775908+00:00",
+        "session_id": "answer_da3c1266_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was given approximate annual salary ranges by certification: DMCA—Digital Marketing Specialist $45,000–$65,000, SEO Specialist $50,000–$75,000, PPC Specialist $55,000–$80,000, and Digital Marketing Manager $70,000–$110,000; AMA CDMP—Digital Marketing Specialist $40,000–$60,000, Social Media Manager $45,000–$70,000, Content Marketing Specialist $50,000–$75,000, and Digital Marketing Manager $65,000–$100,000. The assistant said salaries vary by location, industry, experience, and company size.",
+        "created_at": "2026-11-25T14:10:49.780576+00:00",
+        "session_id": "answer_da3c1266_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant cited certification-value statistics: 92% of Digital Marketing Institute-certified professionals reportedly experienced improved career prospects and 80% reported a salary increase; DMI holders reportedly averaged a 20% salary increase within 6–12 months, while American Marketing Association certification holders reportedly averaged a 15% increase in that period.",
+        "created_at": "2026-11-25T14:10:49.784657+00:00",
+        "session_id": "answer_da3c1266_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User understands that both digital marketing certifications may create more opportunities and increase salary, and is leaning toward the Digital Marketing Certified Associate (DMCA) from the Digital Marketing Institute to strengthen their current role and possibly advance to a more senior position. Budget and time commitment remain factors in the decision.",
+        "created_at": "2026-11-25T14:11:08.768233+00:00",
+        "session_id": "answer_da3c1266_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was given a cost and time comparison: the Digital Marketing Institute's DMCA was estimated at $1,995 for the program, with optional materials costing $200–$500 and the exam included, for a total of $1,995–$2,495; the estimated study commitment was 30 hours of video lessons plus 30 hours of self-paced study, 1–2 weeks of exam preparation, and 3–4 months overall at 5–10 hours weekly.",
+        "created_at": "2026-11-25T14:11:08.772976+00:00",
+        "session_id": "answer_da3c1266_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was told that the American Marketing Association's CDMP costs $1,495 for AMA members or $1,995 for nonmembers, with optional materials costing $100–$300 and the exam included; estimated totals were $1,495–$2,295 for members and $1,995–$2,995 for nonmembers. The estimated study commitment was 12–15 self-paced hours, 1–2 weeks of exam preparation, and 2–3 months overall at 5–10 hours weekly.",
+        "created_at": "2026-11-25T14:11:08.777551+00:00",
+        "session_id": "answer_da3c1266_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is getting closer to choosing the Digital Marketing Institute’s Digital Marketing Certified Associate (DMCA) program and is still leaning toward it, but wants to think through how to fit study time into their schedule before deciding.",
+        "created_at": "2026-11-25T14:11:45.037932+00:00",
+        "session_id": "answer_da3c1266_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "To create a personalized DMCA study plan, the assistant asked User about their work schedule, weekly study availability, most productive time of day, existing commitments, and preferred study duration. The assistant recommended setting aside a consistent weekly study time and adjusting the schedule as needed.",
+        "created_at": "2026-11-25T14:11:45.041281+00:00",
+        "session_id": "answer_da3c1266_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User works full-time and can study 5–6 hours per week, is most productive in the morning, prefers weekend study, and plans to dedicate two mornings per week to the DMCA program. User hopes to complete the program in 3–4 months and wants buffer time in the schedule.",
+        "created_at": "2026-11-25T14:12:05.445074+00:00",
+        "session_id": "answer_da3c1266_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant suggested a DMCA weekend schedule of 2.5 hours on Saturday and Sunday mornings, 9:00–11:30 AM, with adjustable start times. The proposed four-month outline was Modules 1–3 in month 1, Modules 4–6 in month 2, Modules 7–9 in month 3, and exam review in month 4, with approximately 10 study hours per month.",
+        "created_at": "2026-11-25T14:12:05.449039+00:00",
+        "session_id": "answer_da3c1266_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "To build flexibility into User’s DMCA study plan, the assistant suggested reserving 1–2 flexible weeks for catching up or taking a break and adding 1–2 study hours each month for challenging topics or missed sessions. Other suggestions included using a dedicated study space, setting reminders, breaking sessions into smaller tasks, reviewing material regularly, and taking breaks.",
+        "created_at": "2026-11-25T14:12:05.452684+00:00",
+        "session_id": "answer_da3c1266_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is considering pursuing a digital marketing certification and has narrowed the choice to two programs; User wants help comparing their pros and cons.",
+        "created_at": "2026-11-25T12:48:03.854537+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is considering attending their alma mater’s annual alumni reunion, expected to take place a few weeks after November 25, 2026, but has not decided whether to attend.",
+        "created_at": "2026-11-25T12:48:03.857311+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User has some experience in social media marketing and is considering a digital marketing certification to enhance their skills and become more competitive in the job market; the choice is between an SEO and content marketing program and a broader comprehensive program.",
+        "created_at": "2026-11-25T12:49:23.192517+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant compared the specialized SEO and content marketing program with a comprehensive digital marketing program covering areas such as SEO, social media, email marketing, and PPC. Given the user's social media experience and goal of building broader job-market competitiveness, the assistant suggested the comprehensive program may be a good fit, while noting the specialized program could suit a strong interest in SEO and content marketing.",
+        "created_at": "2026-11-25T12:49:23.197040+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is considering program costs and financial aid or scholarships as factors in choosing between the specialized SEO and content marketing certification and the comprehensive digital marketing program.",
+        "created_at": "2026-11-25T12:49:38.471691+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "For the specialized SEO and content marketing program, the assistant estimated tuition at $1,000–$5,000 and materials at $500–$1,000, for a total of $1,500–$6,000. Suggested aid avenues included program scholarships, grants, early-registration/referral/group discounts, industry or employer partnerships, and external options such as the Digital Marketing Scholarship and HubSpot Scholarship.",
+        "created_at": "2026-11-25T12:49:38.476973+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "For the comprehensive digital marketing program, the assistant estimated tuition at $5,000–$15,000 or more and materials at $1,000–$2,000, for a total of $6,000–$17,000. Suggested financial support included payment plans, employer tuition reimbursement, government-funded programs, company partnerships, and external options such as the Google Analytics Scholarship and American Marketing Association (AMA) Scholarship.",
+        "created_at": "2026-11-25T12:49:38.481552+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant described prospects for an SEO and content marketing certification as including SEO Specialist, Content Marketing Specialist, Digital Content Creator, and Search Engine Optimization Analyst roles, especially in e-commerce, publishing, advertising, marketing agencies, and startups; estimated job growth was 10–15%.",
+        "created_at": "2026-11-25T12:49:53.442860+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant described prospects for a comprehensive digital marketing certification as including Digital Marketing Manager, Marketing Automation Specialist, Social Media Manager, Email Marketing Specialist, and PPC Specialist roles, across e-commerce, finance, healthcare, technology, agencies, and startups; estimated job growth was 12–18%.",
+        "created_at": "2026-11-25T12:49:53.446545+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant estimated annual salaries for SEO and content marketing professionals at $40,000–$60,000 for entry-level (0–2 years), $60,000–$80,000 for mid-level (2–5 years), and $80,000–$110,000 for senior-level (5–10 years) roles; actual pay varies by location, industry, experience, and company size.",
+        "created_at": "2026-11-25T12:49:53.450707+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant estimated annual salaries for professionals with a comprehensive digital marketing certification at $50,000–$70,000 for entry-level (0–2 years), $70,000–$90,000 for mid-level (2–5 years), and $90,000–$120,000 for senior-level (5–10 years) roles; actual pay varies by location, industry, experience, and company size.",
+        "created_at": "2026-11-25T12:49:53.454734+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is still considering attending their alma mater’s annual alumni reunion, expected in the weeks after November 25, 2026, and sees it as a chance to network with industry professionals and learn about potential job opportunities.",
+        "created_at": "2026-11-25T12:51:10.953430+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "To prepare for the alumni reunion, the assistant recommended updating LinkedIn, preparing a brief elevator pitch about the user's background and career goals, researching attendees, bringing business cards or a digital version, and following up with contacts afterward.",
+        "created_at": "2026-11-25T12:51:10.958147+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User plans to prepare for the alma mater’s reunion by updating LinkedIn, preparing an elevator pitch, researching attendees, bringing business cards, and following up with people they meet.",
+        "created_at": "2026-11-25T12:51:53.271540+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User’s favorite professor from undergraduate days, Dr. Smith, will receive a lifetime achievement award at the alma mater’s reunion.",
+        "created_at": "2026-11-25T12:51:53.274073+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was encouraged to contact Dr. Smith before the reunion with congratulations and appreciation, and to ask about discussing career goals and seeking advice during the event.",
+        "created_at": "2026-11-25T12:51:53.276675+00:00",
+        "session_id": "answer_da3c1266_3",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is researching digital marketing certification programs and wants to compare the advantages and disadvantages of online versus in-person study as part of choosing a program.",
+        "created_at": "2026-11-25T13:04:19.188720+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User has been thinking about family and still feels guilty about missing nephew Jack’s eighth-grade graduation ceremony in October 2026.",
+        "created_at": "2026-11-25T13:04:19.191186+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "For choosing between online and in-person digital marketing certification programs, the assistant outlined online benefits including flexibility, potentially lower cost, global access, and self-paced review, with drawbacks such as less face-to-face interaction, technical issues, weaker accountability, and possibly limited hands-on training. In-person benefits include interaction, practical training, structure, and physical resources, while drawbacks include location, higher cost, scheduling constraints, and accessibility limitations.",
+        "created_at": "2026-11-25T13:04:19.196062+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant suggested that User could reconnect with nephew Jack soon and celebrate his eighth-grade graduation achievement in a special way after missing the ceremony.",
+        "created_at": "2026-11-25T13:04:19.198483+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "While User researches digital marketing certifications, the assistant listed Google Analytics Certification, HubSpot Inbound Marketing Certification, Facebook Blueprint Certification, Digital Marketing Institute’s Digital Marketing Certified Associate (DMCA) and Certified Digital Marketing Master (CDMM), American Marketing Association’s Certified Digital Marketing Professional (CDMP), Google Ads Certification, Hootsuite Social Media Marketing Certification, Content Marketing Institute’s Certified Content Marketer (CCM), Moz’s SEO Certification, MarketingProfs University’s Certified Email Marketing Professional (CEMP), and Microsoft’s Digital Media Solutions (DMS) Certification as industry-regarded options.",
+        "created_at": "2026-11-25T13:04:35.374316+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is particularly interested in the Digital Marketing Certified Associate (DMCA) from the Digital Marketing Institute and wants to understand its curriculum, completion time, and prerequisites.",
+        "created_at": "2026-11-25T13:05:52.624828+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant described the Digital Marketing Institute’s DMCA curriculum as covering digital marketing fundamentals, SEO, PPC advertising, social media marketing, email marketing, mobile marketing, analytics and reporting, and digital marketing strategy and planning.",
+        "created_at": "2026-11-25T13:05:52.627861+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant said the Digital Marketing Institute’s DMCA is a self-paced online course requiring around 30–40 hours, with completion recommended within 3–6 months, and has no formal prerequisites. Suggested preparation includes basic digital marketing knowledge, 1–2 years of related experience, and English proficiency.",
+        "created_at": "2026-11-25T13:05:52.631193+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant said the DMCA assessment is a three-hour online exam with 60 multiple-choice questions, divided into 40 standard questions and 20 case-study questions; a score of at least 60% is required, and certification is valid for two years.",
+        "created_at": "2026-11-25T13:05:52.634492+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant estimated the Digital Marketing Institute’s DMCA program costs around $1,995–$2,495 depending on region and promotions, and said support includes course materials and video lectures, quizzes, downloadable resources and templates, student support, and access to a digital marketing community.",
+        "created_at": "2026-11-25T13:05:52.637660+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is still deciding between the Digital Marketing Certified Associate (DMCA) and another program, and specifically wants to compare the DMCA with the American Marketing Association’s Certified Digital Marketing Professional (CDMP).",
+        "created_at": "2026-11-25T13:06:42.955560+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant compared the DMCA as more focused on practical digital marketing strategy, planning, and execution with the CDMP’s broader strategic and tactical emphasis on marketing principles, consumer behavior, and brand management. It described the DMCA as covering 8 modules and the CDMP 12, with both including areas such as SEO, PPC, social media, email, mobile, analytics, and strategy.",
+        "created_at": "2026-11-25T13:06:42.959773+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant said the DMCA exam is 3 hours with 60 multiple-choice questions (40 standard and 20 case-study questions), while the CDMP exam is 4 hours with 120 multiple-choice questions. Neither has formal prerequisites; recommended experience is 1–2 years for the DMCA and 2–5 years in marketing or a related field for the CDMP.",
+        "created_at": "2026-11-25T13:06:42.963934+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant estimated DMCA costs at $1,995–$2,495 and CDMP costs at $1,495–$2,295 for AMA members or $1,995–$2,695 for non-members. It said the DMCA certification is valid for 2 years and the CDMP for 3 years; the DMCA is offered by the Digital Marketing Institute and the CDMP by the American Marketing Association.",
+        "created_at": "2026-11-25T13:06:42.967742+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant said both the DMCA and CDMP offer online, self-paced learning, are recognized in the industry, and cover a broad range of digital marketing topics. It suggested choosing based on whether User prefers practical, hands-on digital marketing or broader strategic marketing education, along with budget and the importance of certification validity.",
+        "created_at": "2026-11-25T13:06:42.971432+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User decided to pursue the Digital Marketing Certified Associate (DMCA) from the Digital Marketing Institute because the Institute has a good reputation and the program’s practical approach aligns with User’s goals.",
+        "created_at": "2026-11-25T13:07:03.335242+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was advised to register for the DMCA by creating an account on digitalmarketinginstitute.com, selecting the program, reviewing its details and terms, and completing enrollment with payment. After enrolling, User should receive course-access instructions by email and find materials under “My Programs”; the assistant also recommended reviewing refund policies, checking for discounts, planning study time, and contacting DMI support with questions.",
+        "created_at": "2026-11-25T13:07:03.339882+00:00",
+        "session_id": "answer_da3c1266_4",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User attended colleague Alex’s graduation from a leadership development program at work a few weeks before November 25, 2026; seeing Alex graduate prompted User to reflect on their own educational goals.",
+        "created_at": "2026-11-25T13:58:30.400222+00:00",
+        "session_id": "answer_da3c1266_5",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "For comparing digital marketing certification programs, User was advised to consider career-goal alignment, industry recognition, networking opportunities, and student and alumni support and resources.",
+        "created_at": "2026-11-25T13:58:30.402743+00:00",
+        "session_id": "answer_da3c1266_5",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User is comparing an online, self-paced HubSpot digital marketing program, which is free, with an online, self-paced Digital Marketing Institute program costing around $5,000. Both cover similar topics, including SEO, social media, and email marketing.",
+        "created_at": "2026-11-25T13:58:57.876242+00:00",
+        "session_id": "answer_da3c1266_5",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant’s comparison suggested HubSpot’s free program may offer practical skills and familiarity with HubSpot tools, but could be narrower and less comprehensive. The Digital Marketing Institute program was presented as potentially broader, with an industry-recognized certification, career support, and networking opportunities; these were considerations rather than confirmed program features.",
+        "created_at": "2026-11-25T13:58:57.880728+00:00",
+        "session_id": "answer_da3c1266_5",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User remains unsure about how much industry recognition the HubSpot digital marketing certification receives and wants to compare its recognition directly with the Digital Marketing Institute certification.",
+        "created_at": "2026-11-25T13:59:37.917265+00:00",
+        "session_id": "answer_da3c1266_5",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "In comparing recognition, the assistant described HubSpot’s certification as especially valued in inbound-marketing communities, agencies, and small or medium businesses that use HubSpot, while saying recognition may be more limited in large or traditional marketing organizations. The assistant characterized the Digital Marketing Institute certification as broader and more widely recognized across digital marketing roles and globally, including in large enterprises, agencies, and small businesses.",
+        "created_at": "2026-11-25T13:59:37.921802+00:00",
+        "session_id": "answer_da3c1266_5",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant contrasted the certifications’ focus: it described HubSpot’s program as centered on inbound marketing and HubSpot tools, and the Digital Marketing Institute certification as covering a wider range of topics, including digital marketing strategy, analytics, and SEO. The assistant suggested HubSpot for careers involving inbound marketing or HubSpot-using companies, and DMI for broader applicability across roles and industries.",
+        "created_at": "2026-11-25T13:59:37.926081+00:00",
+        "session_id": "answer_da3c1266_5",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User remains concerned about paying the approximately $5,000 tuition for the Digital Marketing Institute program and is exploring ways to make the cost manageable.",
+        "created_at": "2026-11-25T14:00:12.482256+00:00",
+        "session_id": "answer_da3c1266_5",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was advised to investigate education financing from SoFi, Climb Credit, or Meritize; check whether the employer offers tuition reimbursement; and ask the Digital Marketing Institute about its payment plans and limited scholarships.",
+        "created_at": "2026-11-25T14:00:12.485356+00:00",
+        "session_id": "answer_da3c1266_5",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was also advised to look into scholarships from the American Marketing Association, Direct Marketing Association, or Interactive Advertising Bureau, as well as government-funded professional-development assistance that may be available depending on location.",
+        "created_at": "2026-11-25T14:00:12.488315+00:00",
+        "session_id": "answer_da3c1266_5",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Other options suggested for reducing the Digital Marketing Institute program’s cost included early-registration discounts, negotiating a bundle deal for multiple programs, and checking whether an employer has a corporate partnership with the institute that offers discounted tuition or sponsorship.",
+        "created_at": "2026-11-25T14:00:12.491518+00:00",
+        "session_id": "answer_da3c1266_5",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User was told that the Digital Marketing Institute may allow its approximately $5,000 program tuition to be paid in 3–6 monthly installments, with six installments estimated at about $833 each. The assistant said the plan has no interest or administration fees and no credit check, but late payments may incur a fee; setup involves contacting admissions, providing payment details, and reviewing and signing the agreement.",
+        "created_at": "2026-11-25T14:00:54.444221+00:00",
+        "session_id": "answer_da3c1266_5",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant said the Digital Marketing Institute provides one-on-one career coaching for career planning, résumé updates, and interview preparation; a career services team to connect graduates with relevant openings; exclusive job boards and career portals; networking events, webinars, and workshops; and access to a global alumni network of over 10,000 professionals.",
+        "created_at": "2026-11-25T14:01:20.894553+00:00",
+        "session_id": "answer_da3c1266_5",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant said Digital Marketing Institute alumni work at Google, Facebook, Microsoft, IBM, Accenture, Deloitte, Ogilvy, and WPP, and listed industry partnerships with Google Analytics, Facebook Blueprint, HubSpot, Hootsuite, and Mailchimp.",
+        "created_at": "2026-11-25T14:01:20.897745+00:00",
+        "session_id": "answer_da3c1266_5",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant reported that the Digital Marketing Institute says 80% of graduates find employment within six months of graduation, 60% see a salary increase within six months, and 90% report improved job prospects; it cautioned that outcomes vary by location, industry, and individual performance.",
+        "created_at": "2026-11-25T14:01:20.902732+00:00",
+        "session_id": "answer_da3c1266_5",
+        "has_answer_add": false,
+        "lost_silently": false
+      }
+    ]
+  },
+  "search": {
+    "n_results": 200,
+    "n_evidence_memories_in_top_200": 5,
+    "first_evidence_rank": 1,
+    "results": [
+      {
+        "rank": 1,
+        "score": 0.7726371742081876,
+        "text": "User attended colleague Alex’s graduation from a leadership development program at work a few weeks before November 25, 2026; seeing Alex graduate prompted User to reflect on their own educational goals.",
+        "created_at": "2026-11-25T13:58:30.400222+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 2,
+        "score": 0.7595579962056664,
+        "text": "User is considering attending their alma mater’s annual alumni reunion, expected to take place a few weeks after November 25, 2026, but has not decided whether to attend.",
+        "created_at": "2026-11-25T12:48:03.857311+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 3,
+        "score": 0.7451234416261345,
+        "text": "The assistant suggested that User could reconnect with nephew Jack soon and celebrate his eighth-grade graduation achievement in a special way after missing the ceremony.",
+        "created_at": "2026-11-25T13:04:19.198483+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 4,
+        "score": 0.7402340275037249,
+        "text": "User has been thinking about family and still feels guilty about missing nephew Jack’s eighth-grade graduation ceremony in October 2026.",
+        "created_at": "2026-11-25T13:04:19.191186+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 5,
+        "score": 0.739341752330598,
+        "text": "User is still considering attending their alma mater’s annual alumni reunion, expected in the weeks after November 25, 2026, and sees it as a chance to network with industry professionals and learn about potential job opportunities.",
+        "created_at": "2026-11-25T12:51:10.953430+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 6,
+        "score": 0.7270317874752559,
+        "text": "User attended their little cousin Emma’s preschool graduation around late September 2026.",
+        "created_at": "2026-11-25T13:22:44.983355+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 7,
+        "score": 0.724066780549233,
+        "text": "User attended little cousin Emma’s preschool graduation around late September 2026 and is still amazed by how quickly Emma is growing up.",
+        "created_at": "2026-11-25T13:25:06.353368+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 8,
+        "score": 0.7217119939109994,
+        "text": "The assistant suggested a post-event celebration with food, drinks, music, an awards ceremony, raffle prizes, or a silent auction; swag bags for early registrants; local-business sponsorships or corporate teams; and follow-up training runs, group workouts, or social events throughout the year.",
+        "created_at": "2026-11-25T12:46:05.443458+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 9,
+        "score": 0.7128459706384496,
+        "text": "User remains undecided between the Digital Marketing Institute’s DMCA and the American Marketing Association’s CDMP and says budget and time commitment need to factor into the decision. Rachel’s graduation ceremony reinforced for User the importance of investing in personal education and growth.",
+        "created_at": "2026-11-25T14:10:49.771779+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 10,
+        "score": 0.7022732053270281,
+        "text": "The assistant reported that the Digital Marketing Institute says 80% of graduates find employment within six months of graduation, 60% see a salary increase within six months, and 90% report improved job prospects; it cautioned that outcomes vary by location, industry, and individual performance.",
+        "created_at": "2026-11-25T14:01:20.902732+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 11,
+        "score": 0.6992890046602391,
+        "text": "User attended their best friend Rachel's master's degree graduation ceremony around November 11, 2026, and found it inspiring.",
+        "created_at": "2026-11-25T14:08:26.559131+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 12,
+        "score": 0.6991944415417997,
+        "text": "The assistant said the Digital Marketing Institute provides one-on-one career coaching for career planning, résumé updates, and interview preparation; a career services team to connect graduates with relevant openings; exclusive job boards and career portals; networking events, webinars, and workshops; and access to a global alumni network of over 10,000 professionals.",
+        "created_at": "2026-11-25T14:01:20.894553+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 13,
+        "score": 0.6801711816415851,
+        "text": "User attended a 3-day project management workshop in October 2026, where they learned Agile methodologies and the Scrum framework, and wants to apply those principles to a team project they are organizing.",
+        "created_at": "2026-11-25T12:54:07.593567+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 14,
+        "score": 0.6785552869402884,
+        "text": "The assistant suggested Alex could be a practice partner and encouraged User to ask Alex about practicing together or attending more salsa events.",
+        "created_at": "2026-11-25T14:16:50.841542+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 15,
+        "score": 0.6757673777392982,
+        "text": "User has recently been getting into salsa and attended a salsa social around November 21–22, 2026, where User met several new people and danced with a man named Alex for almost an hour straight.",
+        "created_at": "2026-11-25T14:16:00.263160+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 16,
+        "score": 0.6569251094181211,
+        "text": "The assistant suggested a DMCA weekend schedule of 2.5 hours on Saturday and Sunday mornings, 9:00–11:30 AM, with adjustable start times. The proposed four-month outline was Modules 1–3 in month 1, Modules 4–6 in month 2, Modules 7–9 in month 3, and exam review in month 4, with approximately 10 study hours per month.",
+        "created_at": "2026-11-25T14:12:05.449039+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 17,
+        "score": 0.6566090246912334,
+        "text": "User is planning a charity event for a few months after November 25, 2026, and finds it helpful to use the fact that January comes before February as a calendar reference point.",
+        "created_at": "2026-11-25T12:45:09.390042+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 18,
+        "score": 0.649797453798556,
+        "text": "User is considering visiting the Arc de Triomphe during the Paris trip with their girlfriend and is interested in its views from the top and its status as a famous landmark. User compared it with the Washington Monument, which User said they visited during a four-day New York City trip the previous month.",
+        "created_at": "2026-11-25T13:53:20.947352+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 19,
+        "score": 0.6449067891268789,
+        "text": "For the family history journal the User is developing as a children's journal, the assistant suggested a logical chapter sequence with sample titles: “Ancestors and Origins” for early family history; “Generations Past” for grandparents, great-grandparents, and other earlier relatives; “Growing Up” for parents’ and close relatives’ childhoods and early adulthoods; “Recent History” for the User’s childhood and other recent events and milestones; and “Traditions and Family Culture” for inherited family customs and cultural practices.",
+        "created_at": "2026-11-25T13:20:16.097265+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 20,
+        "score": 0.6389643684539463,
+        "text": "User visited the Metropolitan Museum of Art (the Met) in New York City during a four-day trip from March 15 to 19, which they described as taking place last month.",
+        "created_at": "2026-11-25T13:52:22.587294+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 21,
+        "score": 0.6287948309069213,
+        "text": "User was advised to review a shoe calendar every 3–6 months for maintenance, cleaning, or rotation needs, and to use it to plan outfits and avoid wearing the same shoes too often. A shoe-rotation system can give pairs a break and help prevent overuse.",
+        "created_at": "2026-11-25T12:58:44.950201+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 22,
+        "score": 0.6276078306847784,
+        "text": "The assistant cited certification-value statistics: 92% of Digital Marketing Institute-certified professionals reportedly experienced improved career prospects and 80% reported a salary increase; DMI holders reportedly averaged a 20% salary increase within 6–12 months, while American Marketing Association certification holders reportedly averaged a 15% increase in that period.",
+        "created_at": "2026-11-25T14:10:49.784657+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 23,
+        "score": 0.6272924633261425,
+        "text": "For the charity-event timeline, the assistant suggested a general month-by-month outline: plan in January, select a venue and set the theme and budget in February, book vendors in March, begin promotion in April, open registration in May, finalize logistics in June, increase marketing and seek sponsors in July, finalize the program and setup in August, and confirm details in September. October and November were suggested for follow-up and evaluation, with December for reviewing lessons and planning the next event.",
+        "created_at": "2026-11-25T12:45:09.395283+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 24,
+        "score": 0.618161616084981,
+        "text": "The assistant compared the DMCA as a broader, more extensive program (about 3–4 months, 60 hours total study, around $1,995, and a 3-hour, 180-question exam) with the AMA CDMP (self-paced, about 12–15 study hours, around $1,495 for AMA members or $1,995 for nonmembers, and a 2-hour, 120-question exam). It described both certifications as valid for 3 years and industry-recognized, with DMI having stronger global presence; it suggested DMI for deeper digital-marketing specialization and AMA for a more general marketing credential with a digital focus.",
+        "created_at": "2026-11-25T14:09:04.905979+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 25,
+        "score": 0.6177072599969268,
+        "text": "For tracking shoes in Google Keep, the assistant recommended creating a dedicated “Shoe Log” note, using labels for shoe type, occasion, or season, adding photos, and recording each pair’s last-worn date, issues, and replacement needs. Suggested reminders included cleaning black boots on Sunday, conditioning leather shoes on the 15th of each month, and switching to winter shoes on December 1; per-pair checklists could track cleaning, conditioning, and repairs.",
+        "created_at": "2026-11-25T12:59:48.379050+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 26,
+        "score": 0.6088800681258723,
+        "text": "User was told that the American Marketing Association's CDMP costs $1,495 for AMA members or $1,995 for nonmembers, with optional materials costing $100–$300 and the exam included; estimated totals were $1,495–$2,295 for members and $1,995–$2,995 for nonmembers. The estimated study commitment was 12–15 self-paced hours, 1–2 weeks of exam preparation, and 2–3 months overall at 5–10 hours weekly.",
+        "created_at": "2026-11-25T14:11:08.777551+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 27,
+        "score": 0.6025077484658887,
+        "text": "The assistant said the Digital Marketing Institute’s DMCA is a self-paced online course requiring around 30–40 hours, with completion recommended within 3–6 months, and has no formal prerequisites. Suggested preparation includes basic digital marketing knowledge, 1–2 years of related experience, and English proficiency.",
+        "created_at": "2026-11-25T13:05:52.631193+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 28,
+        "score": 0.5913087237237395,
+        "text": "User was given a cost and time comparison: the Digital Marketing Institute's DMCA was estimated at $1,995 for the program, with optional materials costing $200–$500 and the exam included, for a total of $1,995–$2,495; the estimated study commitment was 30 hours of video lessons plus 30 hours of self-paced study, 1–2 weeks of exam preparation, and 3–4 months overall at 5–10 hours weekly.",
+        "created_at": "2026-11-25T14:11:08.772976+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 29,
+        "score": 0.5786611558653381,
+        "text": "To build flexibility into User’s DMCA study plan, the assistant suggested reserving 1–2 flexible weeks for catching up or taking a break and adding 1–2 study hours each month for challenging topics or missed sessions. Other suggestions included using a dedicated study space, setting reminders, breaking sessions into smaller tasks, reviewing material regularly, and taking breaks.",
+        "created_at": "2026-11-25T14:12:05.452684+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 30,
+        "score": 0.5600329060740169,
+        "text": "User has been getting more involved in autocross for a few months and says it has been a great experience. User is planning to attend an event in California in August 2027 and is looking for good autocross tracks there.",
+        "created_at": "2026-11-25T14:03:22.392174+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 31,
+        "score": 0.526084755358113,
+        "text": "User was told that the Digital Marketing Institute may allow its approximately $5,000 program tuition to be paid in 3–6 monthly installments, with six installments estimated at about $833 each. The assistant said the plan has no interest or administration fees and no credit check, but late payments may incur a fee; setup involves contacting admissions, providing payment details, and reviewing and signing the agreement.",
+        "created_at": "2026-11-25T14:00:54.444221+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 32,
+        "score": 0.5064904987745875,
+        "text": "For the user's five-person team, the assistant described Jira as scalable from small teams to enterprises, with customizable workflows, multiple projects, role-based permissions, and integrations with Confluence, Bitbucket, and Trello. The assistant quoted a free plan for up to 10 users, Standard at $7 per user/month billed annually ($35/month for five users), and Premium at $14 per user/month billed annually.",
+        "created_at": "2026-11-25T12:54:27.172547+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 33,
+        "score": 0.5061509091930582,
+        "text": "User plans to try the previously discussed low-harsh-chemical cleaning methods and is especially interested in a baking soda and vinegar paste because they have heard it is effective; User also asked about Castile soap and where to find it.",
+        "created_at": "2026-11-25T13:34:49.759970+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 34,
+        "score": 0.49668837174276154,
+        "text": "User works full-time and can study 5–6 hours per week, is most productive in the morning, prefers weekend study, and plans to dedicate two mornings per week to the DMCA program. User hopes to complete the program in 3–4 months and wants buffer time in the schedule.",
+        "created_at": "2026-11-25T14:12:05.445074+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 35,
+        "score": 0.48668745501894933,
+        "text": "For cleaning a shower and bathtub with fewer harsh chemicals, User was advised to try baking soda and vinegar paste, diluted Castile soap, microfiber cloths, essential oils diluted in water, steam cleaning, and natural scrubbers such as borax, washing soda, or Epsom salt; spot-test new solutions first.",
+        "created_at": "2026-11-25T13:34:32.643015+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 36,
+        "score": 0.4285604853630641,
+        "text": "For maintaining the shine and condition of User's polished brown loafers, the assistant recommended regular gentle cleaning, matching leather polish as needed (about every 2–3 months depending on wear), occasional conditioner, avoiding harsh chemicals and extreme temperatures, and storing them in a cool, dry place with a shoe tree or paper stuffing. A waterproofing spray was also suggested for protection from water and stains.",
+        "created_at": "2026-11-25T13:50:15.840342+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 37,
+        "score": 0.4017460812538577,
+        "text": "The assistant explained that bak kut teh spice mix commonly includes star anise, cloves, cinnamon, fennel seeds, and white pepper, though ingredients vary by brand or recipe. A homemade version uses 2 tablespoons each of star anise, cloves, and cinnamon, plus 1 tablespoon each of fennel seeds and white pepper; grind the first four spices, stir in the white pepper, and store airtight at room temperature for up to 6 months.",
+        "created_at": "2026-11-25T12:57:58.447868+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 38,
+        "score": 0.33242346,
+        "text": "User is organizing their closet and wants a system to keep track of their shoes. A new pair of black-and-white sneakers worn to a birthday party on a Sunday prompted the user to improve their shoe organization.",
+        "created_at": "2026-11-25T12:58:10.867668+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 39,
+        "score": 0.330145524,
+        "text": "To prepare for the alumni reunion, the assistant recommended updating LinkedIn, preparing a brief elevator pitch about the user's background and career goals, researching attendees, bringing business cards or a digital version, and following up with contacts afterward.",
+        "created_at": "2026-11-25T12:51:10.958147+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 40,
+        "score": 0.3277299133746254,
+        "text": "User remains unsure about how much industry recognition the HubSpot digital marketing certification receives and wants to compare its recognition directly with the Digital Marketing Institute certification.",
+        "created_at": "2026-11-25T13:59:37.917265+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 41,
+        "score": 0.327618393518335,
+        "text": "User plans to prepare for the alma mater’s reunion by updating LinkedIn, preparing an elevator pitch, researching attendees, bringing business cards, and following up with people they meet.",
+        "created_at": "2026-11-25T12:51:53.271540+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 42,
+        "score": 0.321823173518335,
+        "text": "User’s favorite professor from undergraduate days, Dr. Smith, will receive a lifetime achievement award at the alma mater’s reunion.",
+        "created_at": "2026-11-25T12:51:53.274073+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 43,
+        "score": 0.32050144399999997,
+        "text": "User asked about the different forms of digital marketing tools used in promotional campaigns, continuing their exploration of digital marketing alongside certification research.",
+        "created_at": "2026-11-25T14:20:27.626793+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 44,
+        "score": 0.31928424984615383,
+        "text": "To find upcoming salsa events and festivals, User was advised to search Eventbrite, Meetup, Facebook Events, salsa-specific websites and social media groups; contact local salsa studios or schools; follow local dancers, instructors, and organizers; and ask other dancers at socials. The assistant noted that it could not access User’s location or identify specific local listings.",
+        "created_at": "2026-11-25T14:16:00.268604+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 45,
+        "score": 0.3183480361259843,
+        "text": "User is considering beginner-friendly charity runs or walks but is unsure about being ready for a marathon; the sense of community at the Walk for a Cure event was something User enjoyed.",
+        "created_at": "2026-11-25T13:08:18.953508+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 46,
+        "score": 0.318084892,
+        "text": "User was advised that a shoe-wear calendar can be physical or digital. Suggested tracking date, shoe type, shoe name or description, and cleaning, repair, or maintenance notes; digital options included Google Keep, Google Calendar, Trello, Habitica, Shoeboxed, and SoleMates. A hybrid approach could combine daily physical tracking with digital reminders and a photo backup.",
+        "created_at": "2026-11-25T12:58:44.946681+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 47,
+        "score": 0.3145224921718282,
+        "text": "User was encouraged to contact Dr. Smith before the reunion with congratulations and appreciation, and to ask about discussing career goals and seeking advice during the event.",
+        "created_at": "2026-11-25T12:51:53.276675+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 48,
+        "score": 0.31333102,
+        "text": "User is considering program costs and financial aid or scholarships as factors in choosing between the specialized SEO and content marketing certification and the comprehensive digital marketing program.",
+        "created_at": "2026-11-25T12:49:38.471691+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 49,
+        "score": 0.3127464779282868,
+        "text": "User asked for updates on the Academy’s efforts to promote diversity and inclusion in the entertainment industry, indicating interest in the progress of those efforts.",
+        "created_at": "2026-11-25T12:43:39.085852+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 50,
+        "score": 0.311582604,
+        "text": "User is considering holding the charity event in Quarter 1 rather than Quarter 2 and is open to trying a new, unique idea; User specifically asked about events in January or February.",
+        "created_at": "2026-11-25T12:45:45.241660+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 51,
+        "score": 0.3078650253746254,
+        "text": "For comparing digital marketing certification programs, User was advised to consider career-goal alignment, industry recognition, networking opportunities, and student and alumni support and resources.",
+        "created_at": "2026-11-25T13:58:30.402743+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 52,
+        "score": 0.304898738,
+        "text": "User is interested in historical events beyond the Treaty of Westphalia that have had a lasting influence on the present-day world.",
+        "created_at": "2026-11-25T13:15:11.550938+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 53,
+        "score": 0.30318202000000005,
+        "text": "User is looking for local charity events taking place in the next few weeks. The assistant explained it cannot access real-time local listings and suggested checking Eventbrite, Meetup, Facebook Events, charity websites and social media, community boards, and volunteer centers; possible event types include charity walks, fundraising dinners, food drives, auctions, bake sales, and community cleanups.",
+        "created_at": "2026-11-25T13:07:43.867354+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 54,
+        "score": 0.30184335,
+        "text": "User's Week 3 program includes Coaching Call 3, a Community Connections Review in which the care manager reviews progress with social-support participation and medication compliance, discusses local support-group involvement, listens to the patient's views, and asks forward-looking questions.",
+        "created_at": "2026-11-25T13:11:36.397034+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 55,
+        "score": 0.30018851612598424,
+        "text": "User volunteered at the Walk for a Cure event at a local park, helping set up the registration booth and distribute water bottles to participants; User described the experience as amazing.",
+        "created_at": "2026-11-25T13:07:43.863129+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 56,
+        "score": 0.29958821599999996,
+        "text": "User is particularly interested in the Digital Marketing Certified Associate (DMCA) from the Digital Marketing Institute and wants to understand its curriculum, completion time, and prerequisites.",
+        "created_at": "2026-11-25T13:05:52.624828+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 57,
+        "score": 0.29861294,
+        "text": "User was advised to investigate education financing from SoFi, Climb Credit, or Meritize; check whether the employer offers tuition reimbursement; and ask the Digital Marketing Institute about its payment plans and limited scholarships.",
+        "created_at": "2026-11-25T14:00:12.485356+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 58,
+        "score": 0.296018814,
+        "text": "User plans to start their shoe-tracking system by creating a note and adding their existing pairs, and will add a reminder to return red high heels that did not fit quite right.",
+        "created_at": "2026-11-25T12:59:58.770660+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 59,
+        "score": 0.295619436,
+        "text": "After feeling comfortable following Alex's lead during their salsa social around November 21–22, 2026, User wants to improve salsa technique and plans to try searching online and contacting local studios to find events.",
+        "created_at": "2026-11-25T14:16:50.834901+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 60,
+        "score": 0.295416626965035,
+        "text": "User's Week 3 program includes a post-call Testimonial Tile featuring patients' stories about the benefits of support groups and community programs, intended to inspire participation and expand support networks.",
+        "created_at": "2026-11-25T13:11:36.399582+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 61,
+        "score": 0.29345413266409265,
+        "text": "The assistant stated that the Academy began setting membership goals in 2016 to double the number of women and diverse members by 2020; it reported women’s membership rising from 31% to 33% and diverse membership from 16% to 19% in 2020.",
+        "created_at": "2026-11-25T12:44:11.391128+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 62,
+        "score": 0.29248999195204795,
+        "text": "User spent an extra 30 minutes catching up on cleaning on Wednesday, November 25, 2026, got things back in order, and feels the effort made a real difference.",
+        "created_at": "2026-11-25T13:35:20.068169+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 63,
+        "score": 0.2909294,
+        "text": "User's Week 4 COPD program includes Assessment Tile 4, “Future Commitments,” with videos and questions about patients' and families' willingness to continue their progress and commitment to COPD management. It aims to support motivation and long-term maintenance of health improvements.",
+        "created_at": "2026-11-25T13:11:57.111611+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 64,
+        "score": 0.29046818,
+        "text": "The assistant mentioned potential Jira discounts for annual billing, educational institutions and nonprofits, and eligible startups, and suggested the free plan as a starting point for the user's five-person team.",
+        "created_at": "2026-11-25T12:54:27.175398+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 65,
+        "score": 0.2898568554330709,
+        "text": "User wore the new black-and-white sneakers to their niece’s birthday party on Sunday, November 22, 2026, received many compliments, and feels very happy with the purchase.",
+        "created_at": "2026-11-25T13:00:22.789266+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 66,
+        "score": 0.28888198000000004,
+        "text": "User has worked with a driving instructor and found the instruction genuinely helpful for improving driving skills; User also uses a data logger and finds it very helpful for identifying areas to improve.",
+        "created_at": "2026-11-25T14:06:08.523009+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 67,
+        "score": 0.28773497201998005,
+        "text": "User has completed a few charity walks and is considering starting with a 5K run; User asked about beginner training plans and resources.",
+        "created_at": "2026-11-25T13:09:00.553093+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 68,
+        "score": 0.28703962,
+        "text": "User wants to expand a modular brand-strategy workshop bank with additional workshops focused on innovation, building on their interest in designing flexible workshop offerings.",
+        "created_at": "2026-11-25T12:53:12.293409+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 69,
+        "score": 0.28609271912087914,
+        "text": "User is expanding a modular brand-strategy workshop bank with workshops focused on narrative design and brand story, building on their interest in designing flexible workshop offerings.",
+        "created_at": "2026-11-25T12:53:56.024128+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 70,
+        "score": 0.286053688,
+        "text": "User's COPD program includes an Encouragement Tile, “Post-Call Follow-Up,” featuring a positive follow-up note and patient success testimonials to motivate patients and foster accomplishment.",
+        "created_at": "2026-11-25T13:12:22.925150+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 71,
+        "score": 0.28577581199999996,
+        "text": "User plans to start with the free Google Digital Garage course to build a broad foundation in digital marketing, then decide whether to pursue a more advanced certification such as the HubSpot Inbound Marketing Certification. User has heard positive things about the course and considers it a good resource.",
+        "created_at": "2026-11-25T13:24:44.646985+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 72,
+        "score": 0.28498086,
+        "text": "User plans to participate in more drifting events and track days to improve drifting skills and become more comfortable with the car’s performance. User has been watching online tutorials and reading drift-related articles to learn car control and technique.",
+        "created_at": "2026-11-25T15:04:35.169199+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 73,
+        "score": 0.28497512,
+        "text": "User is very interested in cooking competitions and cooking shows generally. A recent conversation with User's friend Rachel about their favorite cooking shows prompted User to consider trying new recipes and techniques.",
+        "created_at": "2026-11-25T13:34:18.387127+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 74,
+        "score": 0.2848513654545454,
+        "text": "User's Week 3 program includes a Quality Check-In Tile assessing patient and family satisfaction with care quality, progress in social support programs, and medication compliance, so care managers can make needed care-plan adjustments.",
+        "created_at": "2026-11-25T13:11:36.393839+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 75,
+        "score": 0.2834263632287713,
+        "text": "User is getting closer to choosing the Digital Marketing Institute’s Digital Marketing Certified Associate (DMCA) program and is still leaning toward it, but wants to think through how to fit study time into their schedule before deciding.",
+        "created_at": "2026-11-25T14:11:45.037932+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 76,
+        "score": 0.28207444066409265,
+        "text": "The assistant stated that, as of 2021, the Academy had introduced new membership rules, launched the Aperture 2025 initiative, and established its Office of Equity, Diversity, and Inclusion to improve representation for marginalized communities in the film industry; the assistant could not provide real-time updates.",
+        "created_at": "2026-11-25T12:43:39.089553+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 77,
+        "score": 0.281313454965035,
+        "text": "User's Week 3 program includes a Family Feedback Tile that gathers patient and family feedback about care quality and content, helping care teams understand community needs and improve community programs and care plans.",
+        "created_at": "2026-11-25T13:11:36.391002+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 78,
+        "score": 0.28103192066409266,
+        "text": "User believes the Academy should go beyond implementing diversity initiatives by holding people who perpetuate discrimination accountable and creating a genuinely inclusive working environment; User asked how the Academy plans to do this.",
+        "created_at": "2026-11-25T12:44:46.525823+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 79,
+        "score": 0.28069351745454546,
+        "text": "User wore polished brown loafers to work on January 10, 2026, and received comments about looking sharp.",
+        "created_at": "2026-11-25T13:48:57.856365+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 80,
+        "score": 0.28028236399999995,
+        "text": "User explored what modular workshops a brand strategist could offer as a flexible workshop bank, indicating interest in brand strategy workshop design.",
+        "created_at": "2026-11-25T12:52:56.763804+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 81,
+        "score": 0.2802388672191235,
+        "text": "User's Week 4 COPD program includes a Discharge Education Improvement Tile, “Feedback and Recommendations,” asking patients and families what they liked about their care, what could be improved, and what additional resources they recommend. Their feedback is intended to help care teams improve future care plans.",
+        "created_at": "2026-11-25T13:11:57.115068+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 82,
+        "score": 0.27908693212598423,
+        "text": "User plans to look for local running groups through Meetup.com and Facebook Groups and by asking at local running stores; User is also considering contacting colleague Rachel, whom User met at the Walk for a Cure event, to ask whether she would like to run together.",
+        "created_at": "2026-11-25T13:09:36.869810+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 83,
+        "score": 0.27897945599999996,
+        "text": "User was advised to mine journal entries for recurring themes, emotions, and images, develop the person behind an entry into a character with motivations, desires, and fears, expand entries into fragmented vignettes, and add dialogue or internal monologue.",
+        "created_at": "2026-11-25T13:28:21.813699+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 84,
+        "score": 0.27788954,
+        "text": "The passage describes the Carolingian Renaissance around 800 CE as prompting renewed education in the Artes liberales for the land-owning, warrior aristocracy. The trivium comprised grammar, rhetoric, and dialectics, while the quadrivium comprised arithmetica, musica, geometria, and astronomia; it also notes that a tenth-century Boethius manuscript in Lund University Library displays powers of three in Roman numerals.",
+        "created_at": "2026-11-25T15:05:33.632426+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 85,
+        "score": 0.27740537600000004,
+        "text": "The assistant described the Academy’s Aperture 2025 as a five-year plan to increase on- and off-screen representation through mentorship programs, career development initiatives, and outreach to underrepresented communities.",
+        "created_at": "2026-11-25T12:44:11.394090+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 86,
+        "score": 0.2773663001259843,
+        "text": "User decided to reach out to colleague Rachel, whom User met at the Walk for a Cure event, to see if she is interested in running together; this moves from considering contacting Rachel to a definite plan.",
+        "created_at": "2026-11-25T13:09:59.351239+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 87,
+        "score": 0.27602657995204793,
+        "text": "On Wednesday, November 25, 2026, User spent an extra 30 minutes catching up on cleaning and getting things back in order, which made a big difference.",
+        "created_at": "2026-11-25T13:34:32.638263+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 88,
+        "score": 0.2759675853858268,
+        "text": "User has been doing longer bike rides and completed a 30-mile ride on April 17, 2026, averaging 18 miles per hour. User is considering a professional bike fit to optimize cycling performance.",
+        "created_at": "2026-11-25T14:44:53.474324+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 89,
+        "score": 0.27573353999999994,
+        "text": "User restarted writing short stories around November 4, 2026, and describes writing them as a great creative outlet.",
+        "created_at": "2026-11-25T13:27:05.992618+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 90,
+        "score": 0.27572105599999996,
+        "text": "To add novelty and engagement to User’s workouts, the assistant suggested trying dance classes, martial arts, or rock climbing; exercising outdoors by running, hiking, or biking; and working out with a partner or group.",
+        "created_at": "2026-11-25T14:28:24.507580+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 91,
+        "score": 0.275681728,
+        "text": "To create a personalized DMCA study plan, the assistant asked User about their work schedule, weekly study availability, most productive time of day, existing commitments, and preferred study duration. The assistant recommended setting aside a consistent weekly study time and adjusting the schedule as needed.",
+        "created_at": "2026-11-25T14:11:45.041281+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 92,
+        "score": 0.27536530400000003,
+        "text": "User has some experience in social media marketing and is considering a digital marketing certification to enhance their skills and become more competitive in the job market; the choice is between an SEO and content marketing program and a broader comprehensive program.",
+        "created_at": "2026-11-25T12:49:23.192517+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 93,
+        "score": 0.27525465745454547,
+        "text": "User's Week 3 COPD community-connections program includes a Social Support Tile with videos and information about social support programs, medication reminders, and local community services for patients and families. It aims to encourage participation, improve health outcomes, and strengthen social connections.",
+        "created_at": "2026-11-25T13:11:36.388318+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 94,
+        "score": 0.27492054,
+        "text": "User's COPD program includes a Check-in Tile, “Medication Review,” using video to review inhaler use and medication benefits and gather information about breathing ability, vitals, medications, and community resources; it reinforces medication compliance and tracks patient progress.",
+        "created_at": "2026-11-25T13:12:22.919444+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 95,
+        "score": 0.27390304,
+        "text": "The assistant’s comparison suggested HubSpot’s free program may offer practical skills and familiarity with HubSpot tools, but could be narrower and less comprehensive. The Digital Marketing Institute program was presented as potentially broader, with an industry-recognized certification, career support, and networking opportunities; these were considerations rather than confirmed program features.",
+        "created_at": "2026-11-25T13:58:57.880728+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 96,
+        "score": 0.2738461499282868,
+        "text": "The assistant advised the user to compare project-management tools for the team project based on scalability, workflow customization, integration with the team's existing tools, ease of adoption, and total cost, and to try free trials or demos before choosing.",
+        "created_at": "2026-11-25T12:54:07.599546+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 97,
+        "score": 0.273722868,
+        "text": "User has recently been reading a lot of poetry and wants to explore contemporary poets; Mary Oliver and Warsan Shire have inspired User and serve as reference points for discovering new voices.",
+        "created_at": "2026-11-25T13:27:05.990449+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 98,
+        "score": 0.27337323404595404,
+        "text": "In comparing digital marketing certification formats, the assistant additionally highlighted online learning’s comfortable home environment and possible benefits for introverts or people with mobility issues, along with potentially limited instructor feedback; in-person programs may offer immediate feedback and networking with industry professionals.",
+        "created_at": "2026-11-25T13:22:44.987577+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 99,
+        "score": 0.2728882672191235,
+        "text": "User's COPD program includes a Phone Book Tile, “Updates and Feedback Analysis,” which adds resources based on patient and family interests and analyzes feedback from previous tiles so resources and care plans stay relevant.",
+        "created_at": "2026-11-25T13:12:22.915429+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 100,
+        "score": 0.2719472686640927,
+        "text": "The assistant said the Academy launched “Academy Dialogues” in 2016, a series of conversations in which Academy members discussed diversity and inclusion issues in the entertainment industry.",
+        "created_at": "2026-11-25T12:44:11.399926+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 101,
+        "score": 0.27110084063745016,
+        "text": "User completed a 5K charity run on Saturday, March 19 (year not specified), setting a personal-best time of 27 minutes 12 seconds. User wants to keep their running momentum going and is looking for new running shoes suited to their foot type.",
+        "created_at": "2026-11-25T14:41:44.426219+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 102,
+        "score": 0.27078883400000003,
+        "text": "User has a Pisces friend whose birthday is November 25, 2026, and planned to pass along the Boston time update and the assistant’s respectful, non-sexual birthday wishes.",
+        "created_at": "2026-11-25T13:02:42.181081+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 103,
+        "score": 0.27070758,
+        "text": "User heard positive things about Enkei wheels from their friend Alex, whom User met at a community college parking lot while they were both practicing for the Turbocharged Weekend event.",
+        "created_at": "2026-11-25T15:03:06.705475+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 104,
+        "score": 0.268941486,
+        "text": "User was advised to register for the DMCA by creating an account on digitalmarketinginstitute.com, selecting the program, reviewing its details and terms, and completing enrollment with payment. After enrolling, User should receive course-access instructions by email and find materials under “My Programs”; the assistant also recommended reviewing refund policies, checking for discounts, planning study time, and contacting DMI support with questions.",
+        "created_at": "2026-11-25T13:07:03.339882+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 105,
+        "score": 0.266782588,
+        "text": "The assistant reported that Cottbus's efforts to retain young talent have shown early positive results: university enrollment and the number of local start-ups have increased, while new cafés, restaurants, and entertainment venues have contributed to more social activity. The initiatives remain ongoing, and the assistant described the evidence as suggesting the city is becoming more attractive to younger people.",
+        "created_at": "2026-11-25T14:57:28.025561+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 106,
+        "score": 0.26604009,
+        "text": "User was additionally suggested five children's journal concepts to create in Procreate: a storybook journal for children to make illustrated stories, a positive affirmations journal with inspiring quotes and illustrations, a jokes and riddles journal, a famous quotes journal featuring quotes from favorite authors, historical figures, or celebrities, and a creative writing prompts journal.",
+        "created_at": "2026-11-25T13:17:54.711525+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 107,
+        "score": 0.266026474,
+        "text": "For the specialized SEO and content marketing program, the assistant estimated tuition at $1,000–$5,000 and materials at $500–$1,000, for a total of $1,500–$6,000. Suggested aid avenues included program scholarships, grants, early-registration/referral/group discounts, industry or employer partnerships, and external options such as the Digital Marketing Scholarship and HubSpot Scholarship.",
+        "created_at": "2026-11-25T12:49:38.476973+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 108,
+        "score": 0.264369184,
+        "text": "For a January or February charity event, the assistant suggested a Polar Bear Plunge, New Year, New You Charity Run/Walk, wine and cheese tasting, charity gala, Sweetheart Charity Auction, Winter Wonderland Gala, charity trivia night, and Soup-er Bowl Sunday.",
+        "created_at": "2026-11-25T12:45:45.246066+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 109,
+        "score": 0.263879472,
+        "text": "User is considering the HubSpot Inbound Marketing Certification, having heard positive things about it, and is evaluating whether it suits someone new to digital marketing or whether to start with a more foundational course.",
+        "created_at": "2026-11-25T13:24:27.257763+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 110,
+        "score": 0.26384093745454545,
+        "text": "User recently bought black leather boots from Zara and loves them. On January 22, 2026, User wore them with a grey sweater and dark jeans to brunch and received many compliments.",
+        "created_at": "2026-11-25T13:48:57.854081+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 111,
+        "score": 0.263586306,
+        "text": "User was additionally suggested five children's journal concepts to create in Procreate: a weather journal for daily weather records and illustrations, a science journal for observations and experiments, an art journal for creating and documenting artwork, a travel journal for trips and adventures, and a recipe journal for favorite recipes and illustrated instructions.",
+        "created_at": "2026-11-25T13:17:44.530097+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 112,
+        "score": 0.263331916,
+        "text": "User understands that both digital marketing certifications may create more opportunities and increase salary, and is leaning toward the Digital Marketing Certified Associate (DMCA) from the Digital Marketing Institute to strengthen their current role and possibly advance to a more senior position. Budget and time commitment remain factors in the decision.",
+        "created_at": "2026-11-25T14:11:08.768233+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 113,
+        "score": 0.262908132,
+        "text": "The assistant suggested broadening participation and encouraging fundraising for the January charity run or walk with a virtual option, fundraising incentives such as event gear or VIP packages, personalized bibs, charity champions’ stories, and pre-event training programs or workout plans.",
+        "created_at": "2026-11-25T12:46:05.435093+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 114,
+        "score": 0.262169892,
+        "text": "The assistant also suggested distinctive Quarter 1 charity-event ideas: a pajama party, a glow-in-the-dark charity event, and a themed Bingo Bash, and advised choosing an event aligned with the charity’s mission and goals and appealing to its target audience.",
+        "created_at": "2026-11-25T12:45:45.249744+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 115,
+        "score": 0.262043472,
+        "text": "User was recommended additional well-regarded digital marketing credentials: HubSpot Email Marketing, Sales Enablement, and Content Marketing Certifications; Google Digital Garage Certification; Facebook Marketing Science Certification; DMI’s Certified Digital & Social Media Marketing Professional (CDSMP) and Certified Search Marketing Professional (CSMP); Hootsuite Advanced Social Media Strategy Certification; Marketo Certified Associate, Expert, and Master; AMA Professional Certified Marketer (PCM) and Digital Marketing Certification (DMC); and Coursera specializations from the University of Illinois at Urbana-Champaign and the University of Southampton.",
+        "created_at": "2026-11-25T13:23:38.338283+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 116,
+        "score": 0.261991824,
+        "text": "The assistant estimated the Digital Marketing Institute’s DMCA program costs around $1,995–$2,495 depending on region and promotions, and said support includes course materials and video lectures, quizzes, downloadable resources and templates, student support, and access to a digital marketing community.",
+        "created_at": "2026-11-25T13:05:52.637660+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 117,
+        "score": 0.261915624063745,
+        "text": "User is interested in whether a future treaty or agreement could become as influential in shaping international relations as the Treaty of Westphalia.",
+        "created_at": "2026-11-25T13:14:45.410850+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 118,
+        "score": 0.26170127666409265,
+        "text": "User is skeptical that the Academy can bring about sufficient change through its diversity and inclusion efforts, noting Hollywood’s long history of marginalizing people and doubting that the Academy’s initiatives will undo the damage.",
+        "created_at": "2026-11-25T12:44:55.809412+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 119,
+        "score": 0.261424364975025,
+        "text": "User is considering visiting Montmartre during the September Paris trip with their girlfriend and is interested in its artistic history and charm.",
+        "created_at": "2026-11-25T13:54:20.545972+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 120,
+        "score": 0.261262,
+        "text": "User was encouraged to reach out to Rachel about running together, with a low-commitment first outing such as a 30-minute jog or a 5K walk and an invitation tailored to their shared connection at the Walk for a Cure event.",
+        "created_at": "2026-11-25T13:09:36.872921+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 121,
+        "score": 0.26017306938582674,
+        "text": "User completed a 10K trail run on April 3 (year unspecified), finishing in 1 hour 10 minutes; hilly terrain and muddy trails made it tougher than expected. For the next 10K, User wants a route with less elevation gain.",
+        "created_at": "2026-11-25T14:44:09.587177+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 122,
+        "score": 0.26004239345454544,
+        "text": "User likes the idea of holding a charity run or walk in January and wants to make it more engaging and attract more participants.",
+        "created_at": "2026-11-25T12:46:05.427857+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 123,
+        "score": 0.25963317999999996,
+        "text": "User has been doing morning stretches but is unsure whether they target the right areas for salsa flexibility and range of motion.",
+        "created_at": "2026-11-25T14:17:33.658582+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 124,
+        "score": 0.25927622,
+        "text": "User plans to incorporate salsa-related exercises and stretches into their daily routine; although User already does morning stretches, User thinks they need to focus more on the hips and legs.",
+        "created_at": "2026-11-25T14:18:06.147337+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 125,
+        "score": 0.2581687734545454,
+        "text": "User's Week 4 COPD program includes Testimonial Tile 2, “Success Stories and Responsibility,” featuring successful patients' video testimonials about taking responsibility for COPD care and management. The tile aims to inspire patients to take an active role in managing their health and learn from others' experiences.",
+        "created_at": "2026-11-25T13:11:57.105030+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 126,
+        "score": 0.2577598661673307,
+        "text": "User came up with a family history journal as a children's journal concept they are excited about and wants help structuring it.",
+        "created_at": "2026-11-25T13:18:28.345566+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 127,
+        "score": 0.25740976400000004,
+        "text": "To make the January charity run or walk more interactive, the assistant suggested course photo booths, hydration stations, warm-up areas with hot chocolate and snacks, and a scavenger hunt with challenges and rewards; it also recommended a branded social-media hashtag campaign with prizes for creative posts, shares, or likes.",
+        "created_at": "2026-11-25T12:46:05.438768+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 128,
+        "score": 0.25707384400000005,
+        "text": "For the January charity run or walk, the assistant suggested using a mission- or winter-themed event, such as a Winter Wonderland with festive decorations, hot chocolate, and snowflake-themed medals; adding a costume contest with prizes; and creating team challenges based on participation, fundraising totals, or finish times.",
+        "created_at": "2026-11-25T12:46:05.431866+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 129,
+        "score": 0.25692149343456544,
+        "text": "User wants {Shadebeasts} tagged as a proper noun in the fantasy-world framework, consistent with the convention that curly braces mark proper nouns for future use.",
+        "created_at": "2026-11-25T13:44:56.902810+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 130,
+        "score": 0.25680513400000005,
+        "text": "While User researches digital marketing certifications, the assistant listed Google Analytics Certification, HubSpot Inbound Marketing Certification, Facebook Blueprint Certification, Digital Marketing Institute’s Digital Marketing Certified Associate (DMCA) and Certified Digital Marketing Master (CDMM), American Marketing Association’s Certified Digital Marketing Professional (CDMP), Google Ads Certification, Hootsuite Social Media Marketing Certification, Content Marketing Institute’s Certified Content Marketer (CCM), Moz’s SEO Certification, MarketingProfs University’s Certified Email Marketing Professional (CEMP), and Microsoft’s Digital Media Solutions (DMS) Certification as industry-regarded options.",
+        "created_at": "2026-11-25T13:04:35.374316+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 131,
+        "score": 0.2566283134545454,
+        "text": "User's Week 4 COPD program includes Coaching Call 4, “Taking Control of Health,” in which the care manager uses images of patients taking control of their health and asks questions to encourage a more active role in COPD management. The call aims to help patients feel more confident and empowered to take responsibility for their care and health outcomes.",
+        "created_at": "2026-11-25T13:11:57.119100+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 132,
+        "score": 0.25623610548031495,
+        "text": "User plans to start with a themed run/walk and costume contest for the charity event, building on the idea of a January charity run or walk.",
+        "created_at": "2026-11-25T12:46:29.578721+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 133,
+        "score": 0.25592236,
+        "text": "User decided to pursue the Digital Marketing Certified Associate (DMCA) from the Digital Marketing Institute because the Institute has a good reputation and the program’s practical approach aligns with User’s goals.",
+        "created_at": "2026-11-25T13:07:03.335242+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 134,
+        "score": 0.25521447999999997,
+        "text": "Other options suggested for reducing the Digital Marketing Institute program’s cost included early-registration discounts, negotiating a bundle deal for multiple programs, and checking whether an employer has a corporate partnership with the institute that offers discounted tuition or sponsorship.",
+        "created_at": "2026-11-25T14:00:12.491518+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 135,
+        "score": 0.2546031,
+        "text": "User was given examples of history with lasting modern influence: the Industrial Revolution’s transformation of the global economy and work; the French Revolution’s role in democracy and human rights; World War I’s collapse of empires, redrawing of borders, and rise of nationalism and totalitarianism; the Civil Rights Movement’s impact on racial equality and human rights; and the Information Age’s transformation of communication, learning, and interaction.",
+        "created_at": "2026-11-25T13:15:11.556243+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 136,
+        "score": 0.25415766800000006,
+        "text": "In the assistant's continuation of the forest-moon storyline, a widely publicized photo of the Empress relaxing in hot springs with elderly retired alphas increased public support for conservation. Funding from individuals, corporations, and NGOs helped the Frontier Service expand operations and acquire resources, while heightened awareness inspired more volunteers to join the Kodian Frontier Rangers and other conservation organizations.",
+        "created_at": "2026-11-25T14:41:06.831198+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 137,
+        "score": 0.25402677433070864,
+        "text": "For beginner 5K preparation, the assistant suggested finding a running group or buddy through Meetup.com, Facebook Groups, local running stores, or gyms, and choosing a plan suited to User’s fitness level that mixes running, walking, and rest days.",
+        "created_at": "2026-11-25T13:09:00.561923+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 138,
+        "score": 0.254006872,
+        "text": "For User's beginner 5K goal, the assistant recommended Couch to 5K programs, typically 6–8 weeks long, and mentioned the Couch to 5K official app, Nike Training Club, Runkeeper, and JEFIT. Other suggested resources included Strava, MapMyRun, Runner’s World, Active.com, and Verywell Fit.",
+        "created_at": "2026-11-25T13:09:00.557957+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 139,
+        "score": 0.25348825,
+        "text": "The assistant tagged Week 4 Assessment Tile 4 as an English video-and-questionnaire assessment for patients and caregivers, with closed captions and moderate-health-literacy content. It tagged the Discharge Education Improvement Tile as an English questionnaire feedback tile for patients and caregivers, with closed captions and moderate-health-literacy content.",
+        "created_at": "2026-11-25T13:11:57.127446+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 140,
+        "score": 0.25343454145454547,
+        "text": "User's Week 4 COPD program includes a Community Services Tile, “Additional Support Options,” introducing community services that can further support patients and families in managing COPD. It aims to expand awareness of available resources and encourage seeking additional support when needed.",
+        "created_at": "2026-11-25T13:11:57.108333+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 141,
+        "score": 0.25312704799999997,
+        "text": "For the comprehensive digital marketing program, the assistant estimated tuition at $5,000–$15,000 or more and materials at $1,000–$2,000, for a total of $6,000–$17,000. Suggested financial support included payment plans, employer tuition reimbursement, government-funded programs, company partnerships, and external options such as the Google Analytics Scholarship and American Marketing Association (AMA) Scholarship.",
+        "created_at": "2026-11-25T12:49:38.481552+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 142,
+        "score": 0.25305872,
+        "text": "The assistant suggested checking the Musée d’Orsay’s website for temporary exhibitions, arriving early, using an audio guide, appreciating the Beaux-Arts building and its clock tower and grand atrium, or visiting Thursday evening when it stays open until 9:45 PM; the assistant stated regular hours are 9:30 AM to 6:00 PM.",
+        "created_at": "2026-11-25T13:52:47.254334+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 143,
+        "score": 0.25258932,
+        "text": "The assistant said the DMCA assessment is a three-hour online exam with 60 multiple-choice questions, divided into 40 standard questions and 20 case-study questions; a score of at least 60% is required, and certification is valid for two years.",
+        "created_at": "2026-11-25T13:05:52.634492+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 144,
+        "score": 0.2524982028064824,
+        "text": "User is still deciding between the Digital Marketing Certified Associate (DMCA) and another program, and specifically wants to compare the DMCA with the American Marketing Association’s Certified Digital Marketing Professional (CDMP).",
+        "created_at": "2026-11-25T13:06:42.955560+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 145,
+        "score": 0.252459932,
+        "text": "User was recommended ten modular brand-strategy workshops: Brand Identity Development; Customer Profiling and Segmentation; Competitive Analysis and Market Positioning; Logo and Visual Identity Design; Brand Voice and Messaging; Social Media and Content Strategy; Integrated Marketing Campaigns; Brand Partnerships and Collaborations; Reputation Management and Crisis Communications; and Brand Measurement and Analytics. The workshops can be tailored to clients and combined into a broader branding program.",
+        "created_at": "2026-11-25T12:52:56.768517+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 146,
+        "score": 0.25216082996233896,
+        "text": "User is planning a trip to Europe with their girlfriend in September, and they are deciding whether to visit the Louvre or the Musée d’Orsay in Paris.",
+        "created_at": "2026-11-25T13:52:22.584145+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 147,
+        "score": 0.252158412,
+        "text": "The assistant explained that Kibana PDF reports can be generated from a dashboard or visualization using Share → Generate PDF, with options for format, orientation, page size, title, description, cover page, and table of contents. The assistant noted that the UI feature is available in Kibana 7.1 and later; earlier versions may require a plugin or the Reporting API.",
+        "created_at": "2026-11-25T14:59:14.000624+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 148,
+        "score": 0.252155476,
+        "text": "User owns graphic tees and distressed denim jeans from H&M and is looking for outfit inspiration for a casual weekend brunch.",
+        "created_at": "2026-11-25T13:39:00.455735+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 149,
+        "score": 0.251794952,
+        "text": "To find local running groups, the assistant recommended the Road Runners Club of America (RRCA) club finder, Google searches, and local parks or recreation departments, in addition to Meetup, Facebook groups, and running stores. It advised checking a group's goals, pace, and expectations, trying a few group runs, and meeting the group leader or members to assess fit.",
+        "created_at": "2026-11-25T13:09:20.050183+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 150,
+        "score": 0.250943752,
+        "text": "In response to User’s comparison, the assistant clarified that the Washington Monument is in Washington, D.C., not New York City. The assistant described both it and the Arc de Triomphe as monumental tributes with neoclassical influences, contrasting the Arc’s triumphal-arch design and approximately 50-meter height with the Washington Monument’s obelisk shape and 169-meter height.",
+        "created_at": "2026-11-25T13:53:20.953237+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 151,
+        "score": 0.25044236595404595,
+        "text": "User loved the spicy pork bibimbap from the new Korean place downtown and recalls ordering it on Thursday, November 12, 2026, a rainy day when User was glad to stay indoors and enjoy the meal.",
+        "created_at": "2026-11-25T14:34:06.310672+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 152,
+        "score": 0.25031185999999994,
+        "text": "The assistant described cognitive-behavioral therapy (CBT), family therapy, and social skills training as therapies that may help people with schizophrenia manage psychological and social challenges.",
+        "created_at": "2026-11-25T12:42:57.726503+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 153,
+        "score": 0.2500479556843157,
+        "text": "User is considering the Digital Marketing Certified Associate (DMCA) from the Digital Marketing Institute and the Certified Digital Marketing Professional (CDMP) from the American Marketing Association to strengthen their current role and potentially move into a more senior position.",
+        "created_at": "2026-11-25T14:09:04.899149+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 154,
+        "score": 0.248736612,
+        "text": "The assistant advised checking brakes, suspension, steering, and safety equipment during vehicle tech preparation; wearing long pants, long-sleeved shirts, closed-toe shoes, and a helmet; reviewing track rules for flags, passing zones, and pit-lane procedures; and confirming event-specific requirements with organizers.",
+        "created_at": "2026-11-25T14:03:46.253715+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 155,
+        "score": 0.2486594726673327,
+        "text": "The assistant said the DMCA exam is 3 hours with 60 multiple-choice questions (40 standard and 20 case-study questions), while the CDMP exam is 4 hours with 120 multiple-choice questions. Neither has formal prerequisites; recommended experience is 1–2 years for the DMCA and 2–5 years in marketing or a related field for the CDMP.",
+        "created_at": "2026-11-25T13:06:42.963934+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 156,
+        "score": 0.24849975200000002,
+        "text": "For the winter-themed group costume contest at the charity run/walk, the assistant suggested Winter Wonderland Squad, Ice Hockey Team, Ski Patrol, Polar Expedition Team, Winter Sports Team, Snow Globe Scene, Frozen Characters, Winter Carnival, Snowy Village, and Winter Mythical Creatures. Additional award categories suggested were “Most Creative,” “Best Use of Props,” and “Best Team Spirit.”",
+        "created_at": "2026-11-25T12:46:40.481556+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 157,
+        "score": 0.24777465169721116,
+        "text": "User says their neighbor, who has a Weber grill, is a BBQ expert and expects the neighbor to give feedback on User’s ribs.",
+        "created_at": "2026-11-25T14:25:33.972764+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 158,
+        "score": 0.24775365200000002,
+        "text": "User was advised to look for a certified bike fitter, such as a Retül Certified Bike Fitter or another reputable certification; bike shops, cycling studios, and physical therapy clinics may offer fitting services. A professional fit may improve comfort, efficiency, power output, performance, and bike handling while reducing injury risk.",
+        "created_at": "2026-11-25T14:44:53.484505+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 159,
+        "score": 0.247622328,
+        "text": "The assistant said both the DMCA and CDMP offer online, self-paced learning, are recognized in the industry, and cover a broad range of digital marketing topics. It suggested choosing based on whether User prefers practical, hands-on digital marketing or broader strategic marketing education, along with budget and the importance of certification validity.",
+        "created_at": "2026-11-25T13:06:42.971432+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 160,
+        "score": 0.24656653200000003,
+        "text": "Hugging Face provides open-source tools and libraries for NLP, including tools for training and deploying models and libraries for accessing pre-trained models; its tools are widely used by researchers, data scientists, and machine-learning practitioners.",
+        "created_at": "2026-11-25T14:14:02.859423+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 161,
+        "score": 0.24577909199999998,
+        "text": "User was suggested five children's journal concepts to create in Procreate: a nature journal for observations and drawings, a gratitude journal for daily thanks and illustrations, an adventure journal documenting places and activities, a dream journal with dream illustrations and interpretations, and a creative-writing journal for stories and poems with illustrations.",
+        "created_at": "2026-11-25T13:17:10.798390+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 162,
+        "score": 0.24560017199999998,
+        "text": "User wants fantasy characters to be ordinary people with simple occupations and modest tasks for an adventuring party, rather than world-ending disasters; this is a shift toward grounded, everyday-scale character requests.",
+        "created_at": "2026-11-25T13:45:24.661198+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 163,
+        "score": 0.24516163266409263,
+        "text": "The assistant noted that Hollywood’s systemic discrimination against people of color, women, LGBTQ+ people, and other underrepresented communities will require sustained effort, accountability, and collective action by the Academy and other industry stakeholders to address.",
+        "created_at": "2026-11-25T12:44:55.812543+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 164,
+        "score": 0.244855,
+        "text": "For structuring the family history journal, the assistant recommended including a timeline of births, marriages, deaths, family milestones, and relevant historical events; photographs and memorabilia; prompts for children to interview relatives and research; sections organized by family branch or time period; and space for children's illustrations and artwork.",
+        "created_at": "2026-11-25T13:18:28.349527+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 165,
+        "score": 0.244086064975025,
+        "text": "User plans to visit the Eiffel Tower during the September Paris trip with their girlfriend and is interested in seeing the views from the top.",
+        "created_at": "2026-11-25T13:53:02.351621+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 166,
+        "score": 0.24401338,
+        "text": "For participants in the charity event, the assistant suggested fundraising ideas including sponsored challenges, virtual events, a themed walk/run, restaurant partnerships, creative sales, fitness classes, gaming marathons, karaoke contests, sponsored silence, scavenger hunts, cook-offs, wine and cheese nights, photobooths, sponsored hikes, and talent shows.",
+        "created_at": "2026-11-25T12:47:26.268515+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 167,
+        "score": 0.24360325749800796,
+        "text": "The assistant suggested Jira post-functions to update custom fields during workflow transitions, such as setting Estimated Time to the current timestamp when a task moves to In Progress. It also outlined an example Open → In Progress → Done workflow, with a condition requiring Estimated Time to be no later than the current timestamp before completion.",
+        "created_at": "2026-11-25T12:56:02.225859+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 168,
+        "score": 0.24337792399999997,
+        "text": "The passage contrasts Boethius (480–524/525), a politically influential consul familiar with Greek philosophers who translated Aristotle and Plato, with Augustine. Boethius’s De institutio arithmetica emphasized Pythagorean number theory, numerological interpretation, and an introduction to music theory; his practical rules for computus helped calculate Easter, set at the Council of Nicaea in 325 as the first Sunday after the first full moon in spring.",
+        "created_at": "2026-11-25T15:05:33.620699+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 169,
+        "score": 0.24242956,
+        "text": "While User considers a digital marketing certification, the assistant provided estimated post-certification salary increases of 15–20% for HubSpot Inbound Marketing, 10–15% for Google Analytics, 12–18% for Facebook Blueprint, and 10–20% for general certifications, plus an estimated first-year ROI of 300–400%. The assistant noted that outcomes vary with certification, industry, location, experience, skills, and performance.",
+        "created_at": "2026-11-25T13:23:07.819100+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 170,
+        "score": 0.24178402400000004,
+        "text": "For prioritizing business content formats, the assistant recommended weighing business goals, audience preferences, available team resources, and competitors’ content; examples included gated e-books, whitepapers, and webinars for lead generation, visual formats for visual learners, and blogs or social posts for limited resources. It also recommended experimenting with formats and tracking results.",
+        "created_at": "2026-11-25T14:22:24.035218+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 171,
+        "score": 0.2415425675121951,
+        "text": "For User’s possible Arc de Triomphe visit, the assistant suggested buying tickets online in advance or on-site, considering access to the top and a guided tour, visiting the Tomb of the Unknown Soldier beneath the arch, and strolling around Place Charles de Gaulle.",
+        "created_at": "2026-11-25T13:53:20.956793+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 172,
+        "score": 0.24139700800000002,
+        "text": "User is considering wearing the Chic and Easy brunch outfit with black ankle boots from Sam Edelman and layering an Everlane cashmere-blend cardigan over an H&M graphic tee for a more polished look.",
+        "created_at": "2026-11-25T13:39:32.532446+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 173,
+        "score": 0.24134301345454548,
+        "text": "The assistant supplied metadata tags for the Week 3 COPD Community Connections materials: the Social Support Tile is English, video and text, patient-focused, closed-captioned, and moderate-health-literacy; the Family Feedback Tile and Quality Check-In Tile are English questionnaires for patients and caregivers, with closed captions and moderate-health-literacy.",
+        "created_at": "2026-11-25T13:11:36.404686+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 174,
+        "score": 0.24113082000000002,
+        "text": "The assistant described Jira Free as allowing one Kanban or Scrum board and one sprint, with no roadmaps or custom fields; Standard was described as allowing multiple boards and sprints, advanced roadmaps, and custom fields.",
+        "created_at": "2026-11-25T12:54:50.373724+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 175,
+        "score": 0.24103491999999999,
+        "text": "The passage notes that Roman inheritance law preserved in the Pandectae included numerical verdicts, including a case in which a widow and her deceased husband’s children had to divide an inheritance after she gave birth to boy-girl twins; a solution using ratios was offered despite the problem seeming undecidable by modern standards.",
+        "created_at": "2026-11-25T15:05:33.625688+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 176,
+        "score": 0.24083982600000003,
+        "text": "User is also planning to visit the Champs-Élysées during the Paris trip with their girlfriend, an avenue they understand is famous for its shops and cafés.",
+        "created_at": "2026-11-25T13:53:59.945874+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 177,
+        "score": 0.24082736000000002,
+        "text": "For generating leads for a marketing agency, the assistant recommended building a professional website and active social media presence, networking at industry events and through local business organizations, publishing valuable content, using targeted Google AdWords or social media ads, collaborating with other businesses, offering free resources or consultations, and using email newsletters or promotional emails.",
+        "created_at": "2026-11-25T14:29:28.395726+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 178,
+        "score": 0.24004909345454545,
+        "text": "The assistant tagged Week 4 Coaching Call 4 as a COPD-related coaching call for patients, in English, with moderate-health-literacy content.",
+        "created_at": "2026-11-25T13:11:57.129833+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 179,
+        "score": 0.23991315666409269,
+        "text": "The assistant stated that the Academy established its Office of Equity, Diversity, and Inclusion in 2020 to oversee and implement strategies to increase diversity and inclusion within the Academy and the film industry.",
+        "created_at": "2026-11-25T12:44:11.396825+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 180,
+        "score": 0.23963924769721118,
+        "text": "The assistant described the Weber Genesis II E-310 as having three 13,000-BTU stainless-steel burners in Weber’s GS4 system, with a tube-in-tube design, removable tubes and burner caps, and an Infinity Ignition system. The assistant said the burners are intended to distribute heat evenly, resist corrosion, and be relatively easy to clean; it also claimed a self-cleaning mechanism helps limit debris buildup.",
+        "created_at": "2026-11-25T14:24:45.653050+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 181,
+        "score": 0.23910435999999996,
+        "text": "The assistant explained that Kibana CSV reports can be exported from Discover after running a search, with options for column headers and comma or semicolon delimiters; available options may vary by Kibana version.",
+        "created_at": "2026-11-25T14:59:14.004478+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 182,
+        "score": 0.238355388,
+        "text": "In the user's imagined system of government, the Empress's counselors may need to comfort her after she makes the difficult decision to overrule a process and exercise absolute power during an emergency.",
+        "created_at": "2026-11-25T14:39:23.853892+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 183,
+        "score": 0.238331364,
+        "text": "User was recommended five innovation-focused workshops for a brand-strategy offering: Innovation Mindset and Culture; Design Thinking for Brand Innovation; Trend Analysis and Future-Proofing; Idea Generation and Brainstorming Techniques using mind mapping, SCAMPER, and lateral thinking; and Innovation Metrics and Portfolio Management covering incremental, adjacent, and disruptive initiatives.",
+        "created_at": "2026-11-25T12:53:12.297680+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 184,
+        "score": 0.23773134,
+        "text": "The assistant characterized all six articles as official statements from Chinese government authorities condemning the July 1 Hong Kong Legislative Council storming, supporting the Hong Kong SAR government and police, and calling for the rule of law and social order to be upheld.",
+        "created_at": "2026-11-25T13:11:03.342767+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 185,
+        "score": 0.23605744399999998,
+        "text": "User plans to start with blog posts and social media content to build a following for a new business.",
+        "created_at": "2026-11-25T14:22:52.036470+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 186,
+        "score": 0.23470394538582678,
+        "text": "User is considering buying sandals for a wedding in April 2027. User tried on a pair at Nordstrom around November 21–22, 2026; they cost $90, which is somewhat above User’s desired budget.",
+        "created_at": "2026-11-25T13:51:05.887634+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 187,
+        "score": 0.234551504,
+        "text": "The assistant identified Cottbus's challenges in attracting businesses as competition from Berlin and Dresden, whose business environments, transport infrastructure, and skilled-labor pools are stronger; relatively high unemployment; lower investment appeal associated with Eastern Germany's slower economic growth and the legacy of East Germany's socialist planning system; and the departure of young professionals seeking better jobs and social opportunities elsewhere. The city is promoting its skilled workforce, infrastructure, and quality of life to investors.",
+        "created_at": "2026-11-25T14:56:17.539328+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 188,
+        "score": 0.23413448545454543,
+        "text": "The assistant tagged Week 4 Testimonial Tile 2 as a COPD-related, English-language, patient-focused video tile with closed captions and moderate-health-literacy content. It tagged the Community Services Tile as a COPD-related English video-and-text resource for patients and caregivers, also with closed captions and moderate-health-literacy content.",
+        "created_at": "2026-11-25T13:11:57.123758+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 189,
+        "score": 0.23389906441558442,
+        "text": "User ordered delivery from Bella Vita on November 20, 2026, and found its Spaghetti Bolognese just okay: the pasta was overcooked and the meat sauce was too sweet.",
+        "created_at": "2026-11-25T13:33:14.417793+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 190,
+        "score": 0.23389807986813188,
+        "text": "User is considering Jira custom fields to record the estimated time required for each task and dependencies between tasks, aiming to track more issue information and make project management more efficient.",
+        "created_at": "2026-11-25T12:55:46.026033+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 191,
+        "score": 0.23372696421407335,
+        "text": "The assistant estimated DMCA costs at $1,995–$2,495 and CDMP costs at $1,495–$2,295 for AMA members or $1,995–$2,695 for non-members. It said the DMCA certification is valid for 2 years and the CDMP for 3 years; the DMCA is offered by the Digital Marketing Institute and the CDMP by the American Marketing Association.",
+        "created_at": "2026-11-25T13:06:42.967742+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 192,
+        "score": 0.23330882000000003,
+        "text": "User was given job-prospect information for DMCA and AMA CDMP holders, including Digital Marketing Specialist, SEO Specialist, PPC Specialist, Social Media Manager, Content Marketing Specialist, Email Marketing Specialist, Digital Marketing Manager, and Marketing Automation Specialist roles. The assistant cited a 6% projected growth in marketing-manager employment from 2020 to 2030, attributed to the Bureau of Labor Statistics.",
+        "created_at": "2026-11-25T14:10:49.775908+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 193,
+        "score": 0.23326291336585364,
+        "text": "The article “Chief Executive of Hong Kong SAR, Carrie Lam, Strongly Condemns the Violent Attack and Destruction of the Legislative Council” reports that protesters stormed and occupied Hong Kong’s Legislative Council on July 1, smashing the glass façade with iron bars and shopping carts, damaging the chamber and Hong Kong SAR emblem, and attacking police with unknown liquids and toxic chemical powder. Police cleared the building after midnight.",
+        "created_at": "2026-11-25T13:11:03.335580+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 194,
+        "score": 0.233179436,
+        "text": "For the children's family history journal the User is developing, the assistant suggested the possible titles “Our Family Tree,” “Memories and Milestones,” “The Story of Us,” “Our Family Legacy,” and “The Roots of Our Family.”",
+        "created_at": "2026-11-25T13:21:35.008157+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 195,
+        "score": 0.23250035200000002,
+        "text": "The assistant said Digital Marketing Institute alumni work at Google, Facebook, Microsoft, IBM, Accenture, Deloitte, Ogilvy, and WPP, and listed industry partnerships with Google Analytics, Facebook Blueprint, HubSpot, Hootsuite, and Mailchimp.",
+        "created_at": "2026-11-25T14:01:20.897745+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 196,
+        "score": 0.23216044041558445,
+        "text": "User tried the Spaghetti Bolognese at the Italian restaurant Bella Vita on November 20, 2026, and thought it was just okay rather than impressive.",
+        "created_at": "2026-11-25T13:30:27.790124+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 197,
+        "score": 0.23205815999999996,
+        "text": "During a track session, User found the second turn especially challenging because it had a tight apex and substantial elevation change. User spun out there on the second lap, recovered, and continued without major issues; User thinks the spin resulted from still learning the track layout and finding the right pace.",
+        "created_at": "2026-11-25T15:04:35.172943+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 198,
+        "score": 0.23204591199999997,
+        "text": "At a media briefing around 4 a.m. on July 2, Hong Kong Chief Executive Carrie Lam expressed strong resentment and sadness and condemned the July 1 Legislative Council attack, saying the violence seriously disrupted Hong Kong’s rule of law. She said police had shown restraint and that the government would pursue illegal acts to the end.",
+        "created_at": "2026-11-25T13:11:03.339654+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 199,
+        "score": 0.23200408520679322,
+        "text": "User questioned whether the phrase “Baptism is an outward expression of an inward faith” is stated in the New Testament, noting that people in Acts were baptized immediately and asking whether baptism is required for salvation alongside confession and repentance.",
+        "created_at": "2026-11-25T14:08:08.127281+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 200,
+        "score": 0.231933728,
+        "text": "The assistant recommended the SCCA, Speed Ventures, and Hooked on Driving for California track-day events, driver education, coaching, and technical support; it also suggested finding reputable Honda performance shops around Los Angeles or consulting a mechanic experienced with track-prepared vehicles.",
+        "created_at": "2026-11-25T14:04:14.473842+00:00",
+        "is_evidence": false
+      }
+    ]
+  },
+  "answer_and_judge": {
+    "this_run_by_cutoff": {
+      "top_200": {
+        "verdict": "FAIL",
+        "answer": "0",
+        "reason": "Generated answer: 0"
+      },
+      "top_50": {
+        "verdict": "FAIL",
+        "answer": "0. None fall within April 21–July 21, 2023.",
+        "reason": "Generated answer: 0. None fall within April 21–July 21, 2023."
+      },
+      "top_20": {
+        "verdict": "FAIL",
+        "answer": "0",
+        "reason": "Generated answer: 0"
+      },
+      "top_10": {
+        "verdict": "FAIL",
+        "answer": "0",
+        "reason": "Generated answer: 0"
+      }
+    },
+    "mem0_pub_120b_top_200_answer": "3",
+    "mem0_pub_gpt5_top_200_answer": "3."
+  },
+  "cost": {
+    "recorded": false,
+    "reason": "answer+judge were refilled after the run for this question (its GPT-5 step failed mid-run on OpenAI credits); the refill was not captured in eval_trace, so answerer/judge tokens are not recorded. See metadata.repair_note in longmemeval_results_*.json.",
+    "answerer_tokens": "not recorded",
+    "judge_tokens": "not recorded",
+    "answer_ms": "not recorded",
+    "search_ms": "not recorded"
+  }
+}

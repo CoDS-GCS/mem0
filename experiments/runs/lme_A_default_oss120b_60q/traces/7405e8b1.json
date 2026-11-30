@@ -1,0 +1,1993 @@
+{
+  "question": {
+    "question_id": "7405e8b1",
+    "question_type": "multi-session",
+    "question": "Did I receive a higher percentage discount on my first order from HelloFresh, compared to my first UberEats order?",
+    "question_date": "2023/05/30 (Tue) 21:33",
+    "gold_answer": "Yes.",
+    "group": "all_wrong"
+  },
+  "verdicts": {
+    "four_runs_top_200": {
+      "luna": "FAIL",
+      "gpt_oss_120b": "FAIL",
+      "mem0_pub_120b": "FAIL",
+      "mem0_pub_gpt5": "FAIL"
+    },
+    "this_run_by_cutoff": {
+      "top_200": "FAIL",
+      "top_50": "FAIL",
+      "top_20": "FAIL",
+      "top_10": "FAIL"
+    }
+  },
+  "evidence": {
+    "evidence_sessions": [
+      {
+        "session_id": "answer_80323f3f_1",
+        "session_date": "2023/05/23 (Tue) 07:40"
+      },
+      {
+        "session_id": "answer_80323f3f_2",
+        "session_date": "2023/05/28 (Sun) 06:20"
+      }
+    ],
+    "has_answer_turns": [
+      {
+        "session_id": "answer_80323f3f_1",
+        "session_date": "2023/05/23 (Tue) 07:40",
+        "role": "user",
+        "content": "I'm thinking of trying out meal kit delivery services and was wondering if you have any recommendations or promotions available for popular brands like Blue Apron or Plated. By the way, I recently tried HelloFresh and got a 40% discount on my first order, which was a great deal!"
+      },
+      {
+        "session_id": "answer_80323f3f_2",
+        "session_date": "2023/05/28 (Sun) 06:20",
+        "role": "user",
+        "content": "I'm planning to order food from UberEats again this week and I was wondering if you could help me find some good deals or promo codes? By the way, last week I got 20% off my UberEats order, which was awesome!"
+      }
+    ]
+  },
+  "ingestion": {
+    "n_memories_from_evidence_sessions": 71,
+    "n_lost_silently": 0,
+    "memories": [
+      {
+        "text": "User is considering trying meal kit delivery services and is seeking recommendations and promotions for popular brands such as Blue Apron and Plated.",
+        "created_at": "2026-11-18T12:24:52.194313+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User recently tried HelloFresh and received a 40% discount on the first order, which they described as a great deal.",
+        "created_at": "2026-11-18T12:24:52.196808+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant reported that Blue Apron offers new customers $60 off their first three orders (20% off each order) with the promotional code DELIVERY60.",
+        "created_at": "2026-11-18T12:24:52.199308+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant reported that Plated provides first‑time customers 50% off the first order (up to $40) and often includes free shipping on initial orders.",
+        "created_at": "2026-11-18T12:24:52.201881+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant noted that HelloFresh frequently runs promotions and that users can refer friends or family to receive $20 off their next order.",
+        "created_at": "2026-11-18T12:24:52.204163+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant reported that Sun Basket offers $40 off the first order with code SUN40 and caters to various dietary needs, including vegan, gluten‑free, and low‑carb options.",
+        "created_at": "2026-11-18T12:24:52.207587+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant reported that Home Chef gives new customers $30 off the first order with code HOME30 and provides a wide range of recipes with flexible subscription plans.",
+        "created_at": "2026-11-18T12:24:52.210105+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant reported that Green Chef offers first‑time customers 50% off the first order (up to $50) with code GREEN50 and focuses on organic, non‑GMO ingredients.",
+        "created_at": "2026-11-18T12:24:52.212671+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant advised reading multiple reviews, checking dietary restriction compatibility, comparing pricing and plan flexibility, and understanding cancellation and refund policies before committing to a meal‑kit subscription.",
+        "created_at": "2026-11-18T12:24:52.215252+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User intends to take a closer look at Sun Basket and Home Chef meal‑kit services, evaluating them as potential options.",
+        "created_at": "2026-11-18T12:25:27.003277+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant reports that Sun Basket offers responsive customer service through phone, email, and chat, with generally quick replies to inquiries.",
+        "created_at": "2026-11-18T12:25:27.022433+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant states Sun Basket lets customers skip or cancel orders up to five days before the scheduled delivery without fees, using the online account or by contacting support.",
+        "created_at": "2026-11-18T12:25:27.025257+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant notes Sun Basket provides a flexible subscription, including a 'Flexible Plan' that lets users choose weekly meal and recipe counts and pause or cancel anytime.",
+        "created_at": "2026-11-18T12:25:27.028383+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant indicates Home Chef's customer service is highly rated, offering phone, email, and chat support that is helpful and responsive to users.",
+        "created_at": "2026-11-18T12:25:27.030793+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant explains Home Chef permits skipping or canceling orders up to 12 pm CST on the Friday before delivery, via the online account or by contacting customer service.",
+        "created_at": "2026-11-18T12:25:27.033511+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant describes Home Chef's flexible subscription options, allowing users to skip weeks, pause, cancel anytime, and use the 'Customize It' feature to swap ingredients or recipes.",
+        "created_at": "2026-11-18T12:25:27.036340+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant advises reading the fine print, regularly checking account settings and upcoming orders, and communicating with customer service to manage meal‑kit subscriptions and avoid unwanted deliveries.",
+        "created_at": "2026-11-18T12:25:27.038864+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User will closely examine the customer service quality and order‑cancellation flexibility of Sun Basket and Home Chef before deciding on a meal‑kit subscription, emphasizing those aspects in the evaluation.",
+        "created_at": "2026-11-18T12:26:04.692948+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is actively trying to reduce dining‑out frequency and has been applying coupons when ordering from online food‑delivery platforms such as Grubhub and UberEats.",
+        "created_at": "2026-11-18T12:26:04.695588+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant provided Grubhub promotions: new users receive 15% off the first order with code GRUB15, a referral program granting $10 credit per referred friend, daily deal listings, and a Perks loyalty program offering exclusive discounts and free delivery.",
+        "created_at": "2026-11-18T12:26:04.698848+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant listed UberEats offers: first‑time users get $5 off the first order with code EATS5, a referral program awarding $5 credit per referral, periodic promo codes, and the Uber Rewards program where ride points can be redeemed for UberEats credits.",
+        "created_at": "2026-11-18T12:26:04.702069+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant noted DoorDash new‑user discount of $5 off the first order with code DOORDASH5, along with a referral program and daily deals similar to other services.",
+        "created_at": "2026-11-18T12:26:04.704699+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant shared Postmates promotion: first‑time users receive $10 off the first order using code POSTMATES10, plus a referral program and occasional limited‑time promotions.",
+        "created_at": "2026-11-18T12:26:04.707967+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant reported Caviar new‑user discount of 20% off the first order with code CAVIAR20, a referral program, and exclusive deals for members.",
+        "created_at": "2026-11-18T12:26:04.710399+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant advised saving strategies for food‑delivery apps: stack promo codes with referral credits or daily deals, look for local restaurant‑specific offers, and follow the services’ social‑media channels for limited‑time promotions, while always reviewing terms and conditions.",
+        "created_at": "2026-11-18T12:26:04.713434+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is weighing whether to prioritize meal‑kit services that provide greater recipe variety or those that specifically accommodate dietary needs such as vegan, gluten‑free, or low‑carb options.",
+        "created_at": "2026-11-18T12:26:37.591033+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant recommended Purple Carrot as a meal‑kit service that focuses exclusively on vegan recipes, catering to users seeking plant‑based meals.",
+        "created_at": "2026-11-18T12:26:37.593356+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant recommended Green Chef as a meal‑kit provider emphasizing organic, non‑GMO ingredients and offering options for various dietary preferences.",
+        "created_at": "2026-11-18T12:26:37.595769+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant noted that both Sun Basket and Home Chef deliver a broad selection of recipes while also supporting multiple dietary requirements, making them suitable for users who want variety and specific nutrition needs.",
+        "created_at": "2026-11-18T12:26:37.598505+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is prioritizing meal‑kit services that cater to specific dietary needs, focusing on cutting down carbs and sugar.",
+        "created_at": "2026-11-18T12:27:29.654205+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Sun Basket offers a \"Low‑Carb\" meal plan featuring recipes with fewer than 35 g net carbs per serving and provides carb counts for each recipe.",
+        "created_at": "2026-11-18T12:27:29.657010+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Sun Basket provides a \"Sugar‑Conscious\" filter on its website to help users find recipes low in added sugars, supporting low‑sugar dietary goals.",
+        "created_at": "2026-11-18T12:27:29.659508+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Sun Basket has a \"Diabetic‑Friendly\" meal plan, created with the American Diabetes Association, offering balanced, low‑carb, low‑sugar, and low‑saturated‑fat recipes.",
+        "created_at": "2026-11-18T12:27:29.662076+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Home Chef offers a \"Low‑Carb\" meal plan with recipes containing fewer than 30 g net carbs per serving.",
+        "created_at": "2026-11-18T12:27:29.664255+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Home Chef allows users to customize their meal plan by selecting \"Low‑Carb\" as a dietary preference, delivering recipes that meet low‑carb needs.",
+        "created_at": "2026-11-18T12:27:29.666694+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Home Chef provides some sugar‑free and low‑sugar recipes and is working to expand its low‑sugar options.",
+        "created_at": "2026-11-18T12:27:29.668730+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant recommends Sun Basket as a slightly better fit for the user's low‑carb and low‑sugar preferences compared to Home Chef.",
+        "created_at": "2026-11-18T12:27:29.670932+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant suggests the user explore both Sun Basket and Home Chef menus, review nutritional information, and contact their customer service teams to confirm low‑carb and low‑sugar options.",
+        "created_at": "2026-11-18T12:27:29.673555+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User intends to take a closer look at Sun Basket's low‑carb meal plan and asked for details about its pricing and delivery options.",
+        "created_at": "2026-11-18T12:28:02.699393+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Sun Basket's Low‑Carb meal plan costs $11.49 per serving, requiring a minimum order of three meals for two people each week (total $68.94), which works out to roughly $34.47 per meal for a two‑person plan.",
+        "created_at": "2026-11-18T12:28:02.702946+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Other Sun Basket meal plans are priced between $9.99 and $12.99 per serving.",
+        "created_at": "2026-11-18T12:28:02.705039+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Sun Basket ships nationwide to all 50 U.S. states except Alaska and Hawaii.",
+        "created_at": "2026-11-18T12:28:02.707334+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Delivery days are Tuesdays, Wednesdays, or Thursdays depending on the customer’s location, with selectable delivery windows of 8 am‑1 pm (morning) or 1 pm‑8 pm (afternoon).",
+        "created_at": "2026-11-18T12:28:02.710453+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Sun Basket provides free shipping on any order exceeding $60.",
+        "created_at": "2026-11-18T12:28:02.712268+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "New customers can receive a discount ranging from $20 to $40 off their first Sun Basket order.",
+        "created_at": "2026-11-18T12:28:02.714723+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Sun Basket’s referral program awards $25 in credit for each friend who successfully signs up using the user’s referral link.",
+        "created_at": "2026-11-18T12:28:02.717097+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Each week Sun Basket adds 18 new recipes and lets customers swap out ingredients or choose alternative protein sources.",
+        "created_at": "2026-11-18T12:28:02.719304+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Sun Basket sources high‑quality, sustainable ingredients, including organic produce and responsibly sourced meats.",
+        "created_at": "2026-11-18T12:28:02.721243+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Subscribers may skip weeks, pause, or cancel their Sun Basket subscription at any time, extending flexibility beyond the previously noted five‑day cancellation window.",
+        "created_at": "2026-11-18T12:28:02.723864+00:00",
+        "session_id": "answer_80323f3f_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User plans to order food from UberEats during the week of November 14–20, 2026.",
+        "created_at": "2026-11-18T13:21:37.676280+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User received a 20% discount on an UberEats order around November 11, 2026.",
+        "created_at": "2026-11-18T13:21:37.678416+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant recommended several ways to find UberEats deals: check the UberEats app or website for a Deals section, sign up for email newsletters, follow UberEats on social media, use referral codes from friends, search coupon sites like RetailMeNot, use cashback apps such as Rakuten, and look for personalized email offers.",
+        "created_at": "2026-11-18T13:21:37.682163+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User is interested in knowing which restaurant types or cuisines typically offer more promo codes or discounts on food‑delivery platforms.",
+        "created_at": "2026-11-18T13:22:19.195217+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant noted that newly added restaurants, large chain restaurants, fast‑food or quick‑service venues, Asian cuisine restaurants, vegetarian/vegan eateries, breakfast or brunch spots, and local independent restaurants are generally more likely to have promo codes or discounts on UberEats.",
+        "created_at": "2026-11-18T13:22:19.198493+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant suggested using the UberEats app or website to filter by \"Deals\", checking restaurant social‑media pages or websites, and signing up for restaurant loyalty programs or email newsletters to increase chances of finding promo codes.",
+        "created_at": "2026-11-18T13:22:19.201299+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User plans to order from the new Italian restaurant downtown again and is looking for any promotions or discounts that might be available for that restaurant",
+        "created_at": "2026-11-18T13:23:05.034477+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User will check the new Italian restaurant's social media pages and its website for any promotions before ordering.",
+        "created_at": "2026-11-18T13:23:21.163335+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is thinking of trying the restaurant's veggie lasagna and wants to know more about the dish.",
+        "created_at": "2026-11-18T13:23:21.165845+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant suggested the user research the veggie lasagna by reading UberEats, Yelp, or Google Reviews, reviewing the menu description, contacting the restaurant directly through UberEats or its website, and checking the restaurant's social‑media posts for photos or details.",
+        "created_at": "2026-11-18T13:23:21.169439+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User plans to check the reviews and menu description for the veggie lasagna at the new downtown Italian restaurant before ordering.",
+        "created_at": "2026-11-18T13:24:10.402597+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant explained that on UberEats, most promo codes and discounts are applied to the total order amount, covering all items—including the veggie lasagna—and any fees, rather than to a single dish.",
+        "created_at": "2026-11-18T13:24:10.405753+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant noted that some restaurants may run dish-specific promotions such as “Buy one get one free” or a percentage discount like “10% off our veggie lasagna,” which are usually advertised on the restaurant’s UberEats page or its own marketing channels.",
+        "created_at": "2026-11-18T13:24:10.409202+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant gave an example of a dish-specific code, “VEGGLASAGNA20,” which would grant 20% off the veggie lasagna, and clarified that such codes are typically limited to particular restaurants or menu items.",
+        "created_at": "2026-11-18T13:24:10.412185+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant recommended the user look for a veggie-lasagna discount by checking the restaurant’s UberEats listing, its social‑media pages, official website, or by contacting the restaurant directly to inquire about any special offers.",
+        "created_at": "2026-11-18T13:24:10.415045+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is interested in finding discounts specifically on UberEats delivery fees rather than just food item discounts.",
+        "created_at": "2026-11-18T13:24:55.453775+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant explained that some food‑delivery platforms offer first‑time user discounts on the delivery fee, which are typically applied automatically at checkout.",
+        "created_at": "2026-11-18T13:24:55.456214+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant noted that promo codes can sometimes provide a discount on the delivery fee, though they are often limited to certain restaurants, geographic areas, or time periods.",
+        "created_at": "2026-11-18T13:24:55.459013+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant mentioned that many restaurants or platforms offer free delivery on orders exceeding a specific amount or on particular menu items, allowing customers to avoid delivery fees.",
+        "created_at": "2026-11-18T13:24:55.461514+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant described subscription services such as UberEats Pass that grant unlimited free delivery on eligible orders, effectively reducing or eliminating delivery fees for subscribers.",
+        "created_at": "2026-11-18T13:24:55.468766+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant said limited‑time offers during peak hours, special events, or holidays may include discounts on delivery fees to encourage orders.",
+        "created_at": "2026-11-18T13:24:55.471985+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Assistant recommended checking the platform’s website, app, or social‑media channels for delivery‑fee promotions, signing up for email newsletters, and using cashback apps or browser extensions that rebate delivery fees.",
+        "created_at": "2026-11-18T13:24:55.474863+00:00",
+        "session_id": "answer_80323f3f_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      }
+    ]
+  },
+  "search": {
+    "n_results": 200,
+    "n_evidence_memories_in_top_200": 12,
+    "first_evidence_rank": 1,
+    "results": [
+      {
+        "rank": 1,
+        "score": 0.9203644682516746,
+        "text": "User recently tried HelloFresh and received a 40% discount on the first order, which they described as a great deal.",
+        "created_at": "2026-11-18T12:24:52.196808+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 2,
+        "score": 0.9141299081707679,
+        "text": "Assistant noted that HelloFresh frequently runs promotions and that users can refer friends or family to receive $20 off their next order.",
+        "created_at": "2026-11-18T12:24:52.204163+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 3,
+        "score": 0.8725928119995713,
+        "text": "User received a 20% discount on an UberEats order around November 11, 2026.",
+        "created_at": "2026-11-18T13:21:37.678416+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 4,
+        "score": 0.8592897505416005,
+        "text": "User is interested in finding discounts specifically on UberEats delivery fees rather than just food item discounts.",
+        "created_at": "2026-11-18T13:24:55.453775+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 5,
+        "score": 0.8513635446575168,
+        "text": "Assistant listed UberEats offers: first‑time users get $5 off the first order with code EATS5, a referral program awarding $5 credit per referral, periodic promo codes, and the Uber Rewards program where ride points can be redeemed for UberEats credits.",
+        "created_at": "2026-11-18T12:26:04.702069+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 6,
+        "score": 0.8471419242703689,
+        "text": "Assistant explained that on UberEats, most promo codes and discounts are applied to the total order amount, covering all items—including the veggie lasagna—and any fees, rather than to a single dish.",
+        "created_at": "2026-11-18T13:24:10.405753+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 7,
+        "score": 0.8461891798645794,
+        "text": "Assistant noted that some restaurants may run dish-specific promotions such as “Buy one get one free” or a percentage discount like “10% off our veggie lasagna,” which are usually advertised on the restaurant’s UberEats page or its own marketing channels.",
+        "created_at": "2026-11-18T13:24:10.409202+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 8,
+        "score": 0.8339080440214708,
+        "text": "Assistant recommended the user look for a veggie-lasagna discount by checking the restaurant’s UberEats listing, its social‑media pages, official website, or by contacting the restaurant directly to inquire about any special offers.",
+        "created_at": "2026-11-18T13:24:10.415045+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 9,
+        "score": 0.8298477270716902,
+        "text": "Assistant noted DoorDash new‑user discount of $5 off the first order with code DOORDASH5, along with a referral program and daily deals similar to other services.",
+        "created_at": "2026-11-18T12:26:04.704699+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 10,
+        "score": 0.8255796065692689,
+        "text": "User is actively trying to reduce dining‑out frequency and has been applying coupons when ordering from online food‑delivery platforms such as Grubhub and UberEats.",
+        "created_at": "2026-11-18T12:26:04.695588+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 11,
+        "score": 0.8244236684992796,
+        "text": "Assistant suggested using the UberEats app or website to filter by \"Deals\", checking restaurant social‑media pages or websites, and signing up for restaurant loyalty programs or email newsletters to increase chances of finding promo codes.",
+        "created_at": "2026-11-18T13:22:19.201299+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 12,
+        "score": 0.8091829500814882,
+        "text": "Assistant recommended several ways to find UberEats deals: check the UberEats app or website for a Deals section, sign up for email newsletters, follow UberEats on social media, use referral codes from friends, search coupon sites like RetailMeNot, use cashback apps such as Rakuten, and look for personalized email offers.",
+        "created_at": "2026-11-18T13:21:37.682163+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 13,
+        "score": 0.8074827725284444,
+        "text": "Assistant noted that newly added restaurants, large chain restaurants, fast‑food or quick‑service venues, Asian cuisine restaurants, vegetarian/vegan eateries, breakfast or brunch spots, and local independent restaurants are generally more likely to have promo codes or discounts on UberEats.",
+        "created_at": "2026-11-18T13:22:19.198493+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 14,
+        "score": 0.8052859524184008,
+        "text": "Assistant provided Grubhub promotions: new users receive 15% off the first order with code GRUB15, a referral program granting $10 credit per referred friend, daily deal listings, and a Perks loyalty program offering exclusive discounts and free delivery.",
+        "created_at": "2026-11-18T12:26:04.698848+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 15,
+        "score": 0.7984667894880164,
+        "text": "Assistant described subscription services such as UberEats Pass that grant unlimited free delivery on eligible orders, effectively reducing or eliminating delivery fees for subscribers.",
+        "created_at": "2026-11-18T13:24:55.468766+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 16,
+        "score": 0.7900885361504915,
+        "text": "Assistant shared Postmates promotion: first‑time users receive $10 off the first order using code POSTMATES10, plus a referral program and occasional limited‑time promotions.",
+        "created_at": "2026-11-18T12:26:04.707967+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 17,
+        "score": 0.7896251870136735,
+        "text": "Assistant explained that some food‑delivery platforms offer first‑time user discounts on the delivery fee, which are typically applied automatically at checkout.",
+        "created_at": "2026-11-18T13:24:55.456214+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 18,
+        "score": 0.7847120797129524,
+        "text": "Assistant reported Caviar new‑user discount of 20% off the first order with code CAVIAR20, a referral program, and exclusive deals for members.",
+        "created_at": "2026-11-18T12:26:04.710399+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 19,
+        "score": 0.7778703022731326,
+        "text": "Assistant suggested the user research the veggie lasagna by reading UberEats, Yelp, or Google Reviews, reviewing the menu description, contacting the restaurant directly through UberEats or its website, and checking the restaurant's social‑media posts for photos or details.",
+        "created_at": "2026-11-18T13:23:21.169439+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 20,
+        "score": 0.7751500862657156,
+        "text": "Assistant reported that Blue Apron offers new customers $60 off their first three orders (20% off each order) with the promotional code DELIVERY60.",
+        "created_at": "2026-11-18T12:24:52.199308+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 21,
+        "score": 0.7698503553321043,
+        "text": "Assistant reported that Green Chef offers first‑time customers 50% off the first order (up to $50) with code GREEN50 and focuses on organic, non‑GMO ingredients.",
+        "created_at": "2026-11-18T12:24:52.212671+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 22,
+        "score": 0.7639558824596793,
+        "text": "User asks if discounts can be applied to the delivery fee itself, noting that most food‑delivery platforms usually discount food items rather than delivery charges.",
+        "created_at": "2026-11-18T13:26:03.342472+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 23,
+        "score": 0.7527689827496555,
+        "text": "User is interested in knowing which restaurant types or cuisines typically offer more promo codes or discounts on food‑delivery platforms.",
+        "created_at": "2026-11-18T13:22:19.195217+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 24,
+        "score": 0.7490253721486255,
+        "text": "User will check the new Italian restaurant's social media pages and its website for any promotions before ordering.",
+        "created_at": "2026-11-18T13:23:21.163335+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 25,
+        "score": 0.7448712268378277,
+        "text": "User plans to order from the new Italian restaurant downtown again and is looking for any promotions or discounts that might be available for that restaurant",
+        "created_at": "2026-11-18T13:23:05.034477+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 26,
+        "score": 0.7446840214480199,
+        "text": "Assistant reported that Home Chef gives new customers $30 off the first order with code HOME30 and provides a wide range of recipes with flexible subscription plans.",
+        "created_at": "2026-11-18T12:24:52.210105+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 27,
+        "score": 0.7401275325631592,
+        "text": "Assistant reported that Plated provides first‑time customers 50% off the first order (up to $40) and often includes free shipping on initial orders.",
+        "created_at": "2026-11-18T12:24:52.201881+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 28,
+        "score": 0.7363893430043281,
+        "text": "Assistant advised reading multiple reviews, checking dietary restriction compatibility, comparing pricing and plan flexibility, and understanding cancellation and refund policies before committing to a meal‑kit subscription.",
+        "created_at": "2026-11-18T12:24:52.215252+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 29,
+        "score": 0.7315234746200332,
+        "text": "Assistant mentioned that many restaurants or platforms offer free delivery on orders exceeding a specific amount or on particular menu items, allowing customers to avoid delivery fees.",
+        "created_at": "2026-11-18T13:24:55.461514+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 30,
+        "score": 0.7290678474958179,
+        "text": "New customers can receive a discount ranging from $20 to $40 off their first Sun Basket order.",
+        "created_at": "2026-11-18T12:28:02.714723+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 31,
+        "score": 0.728012961700035,
+        "text": "Assistant said limited‑time offers during peak hours, special events, or holidays may include discounts on delivery fees to encourage orders.",
+        "created_at": "2026-11-18T13:24:55.471985+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 32,
+        "score": 0.7255896190542195,
+        "text": "User wonders whether a discount could be applied specifically to the veggie lasagna dish or if discounts are typically offered on the entire order.",
+        "created_at": "2026-11-18T13:26:03.340051+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 33,
+        "score": 0.7250085178596465,
+        "text": "Assistant reported that Sun Basket offers $40 off the first order with code SUN40 and caters to various dietary needs, including vegan, gluten‑free, and low‑carb options.",
+        "created_at": "2026-11-18T12:24:52.207587+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 34,
+        "score": 0.7191745182657157,
+        "text": "User plans to check the reviews and menu description for the veggie lasagna at the new downtown Italian restaurant before ordering.",
+        "created_at": "2026-11-18T13:24:10.402597+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 35,
+        "score": 0.7185200050511951,
+        "text": "User plans to order from a new Italian restaurant downtown, intends to try its veggie lasagna, and will look at the restaurant’s social‑media pages, website, reviews, and menu description for any promotions or discounts.",
+        "created_at": "2026-11-18T13:26:03.337646+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 36,
+        "score": 0.7159269468599481,
+        "text": "Online shoppers receive a 10% off discount on household essentials, including cleaning supplies and paper products.",
+        "created_at": "2026-11-18T13:46:04.074991+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 37,
+        "score": 0.7110036459213449,
+        "text": "Free shipping is offered on online Walgreens orders over $35.",
+        "created_at": "2026-11-18T13:46:04.072789+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 38,
+        "score": 0.7078354379945899,
+        "text": "Assistant advises reading the fine print, regularly checking account settings and upcoming orders, and communicating with customer service to manage meal‑kit subscriptions and avoid unwanted deliveries.",
+        "created_at": "2026-11-18T12:25:27.038864+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 39,
+        "score": 0.6970307540214151,
+        "text": "Buying Groups aggregate orders so suppliers can bid on bulk volumes, creating more efficient and cost‑effective procurement for the ecosystem.",
+        "created_at": "2026-11-18T12:41:10.809714+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 40,
+        "score": 0.6957967012134708,
+        "text": "Assistant noted that promo codes can sometimes provide a discount on the delivery fee, though they are often limited to certain restaurants, geographic areas, or time periods.",
+        "created_at": "2026-11-18T13:24:55.459013+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 41,
+        "score": 0.6955973225423382,
+        "text": "Sun Basket provides free shipping on any order exceeding $60.",
+        "created_at": "2026-11-18T12:28:02.712268+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 42,
+        "score": 0.6935054854922712,
+        "text": "The Market Network serves as a central hub for developing and managing projects, sharing knowledge, building user profiles, sharing data, and receiving rewards within the Fresh Earth community.",
+        "created_at": "2026-11-18T12:41:10.807536+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 43,
+        "score": 0.6873252854480201,
+        "text": "Assistant states Sun Basket lets customers skip or cancel orders up to five days before the scheduled delivery without fees, using the online account or by contacting support.",
+        "created_at": "2026-11-18T12:25:27.025257+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 44,
+        "score": 0.6842270166030912,
+        "text": "Assistant explains Home Chef permits skipping or canceling orders up to 12 pm CST on the Friday before delivery, via the online account or by contacting customer service.",
+        "created_at": "2026-11-18T12:25:27.033511+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 45,
+        "score": 0.6754832214910319,
+        "text": "Fresh Earth Industry Network optimizes collaborative networking between users, serving as a central hub for developing and managing projects, sharing knowledge, building profiles, sharing data, and receiving rewards.",
+        "created_at": "2026-11-18T12:42:46.586964+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 46,
+        "score": 0.6752305374911097,
+        "text": "Sun Basket's Low‑Carb meal plan costs $11.49 per serving, requiring a minimum order of three meals for two people each week (total $68.94), which works out to roughly $34.47 per meal for a two‑person plan.",
+        "created_at": "2026-11-18T12:28:02.702946+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 47,
+        "score": 0.6744406309266182,
+        "text": "A 20% off discount is offered on all household cleaning supplies, featuring brands like Lysol, Clorox, and Scrubbing Bubbles.",
+        "created_at": "2026-11-18T13:46:04.060252+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 48,
+        "score": 0.667269050558736,
+        "text": "Assistant advised ways to earn more points and save money using the app: load digital coupons to the Balance Rewards card, check the app daily for bonus‑point offers and exclusive sales, use the barcode scanner to find prices and earn points on select items, create a shopping list, refill or transfer prescriptions through the app, order photo prints, store rewards and coupons in the app, and monitor points, rewards and expiration dates.",
+        "created_at": "2026-11-18T13:47:31.287358+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 49,
+        "score": 0.6601436411170795,
+        "text": "$1 off discount is available for select household batteries, light bulbs, and air filters.",
+        "created_at": "2026-11-18T13:46:04.062294+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 50,
+        "score": 0.6571650026197362,
+        "text": "Many retailers are adding technology to physical stores, such as offering in‑store pickup for online orders and implementing augmented‑reality experiences to enhance the shopping experience.",
+        "created_at": "2026-11-18T12:38:41.891157+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 51,
+        "score": 0.6542616725423978,
+        "text": "Assistant recommends Sun Basket as a slightly better fit for the user's low‑carb and low‑sugar preferences compared to Home Chef.",
+        "created_at": "2026-11-18T12:27:29.670932+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 52,
+        "score": 0.6423664383019927,
+        "text": "Assistant recommended that User track their carpool expenses using a spreadsheet or budgeting app and compare monthly savings to previous months to monitor cost reductions",
+        "created_at": "2026-11-18T12:05:20.727161+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 53,
+        "score": 0.637405576938498,
+        "text": "User is seeking a travel wallet or organizer to keep receipts and papers tidy while getting travel documents in order",
+        "created_at": "2026-11-18T13:35:58.714319+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 54,
+        "score": 0.6217840396715537,
+        "text": "User plans to order food from UberEats during the week of November 14–20, 2026.",
+        "created_at": "2026-11-18T13:21:37.676280+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 55,
+        "score": 0.61612629906427,
+        "text": "Spend $20 on select household and personal care items to receive an additional 2,000 Balance Rewards points.",
+        "created_at": "2026-11-18T13:46:04.070836+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 56,
+        "score": 0.6157659652973959,
+        "text": "Assistant explained that Balance Rewards points can be used on sale items, including discounted or BOGO offers, with the point value unchanged; points can be stacked with digital coupons by applying the coupon first and then using points on the remaining amount, but points cannot be applied to sales tax or other fees.",
+        "created_at": "2026-11-18T13:46:33.248973+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 57,
+        "score": 0.5984748556417896,
+        "text": "Assistant notes that the larger‑width versions may have slightly different interior cabinet dimensions and shelf configurations compared to the original model.",
+        "created_at": "2026-11-18T12:32:58.279934+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 58,
+        "score": 0.5871040023019927,
+        "text": "Assistant suggested using an online calculator or a ruler to measure and compare the dimensions of a 1.9 ft³ microwave versus a 1.7 ft³ microwave to visualize the 0.2 ft³ size difference.",
+        "created_at": "2026-11-18T12:07:21.187679+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 59,
+        "score": 0.5818172005941501,
+        "text": "Assistant suggested several strategies to cut commute costs, including carpooling or ride‑share, using public transportation, walking or biking, buying discounted transit passes, flexible work arrangements or telecommuting, carpooling services like Waze Carpool, park‑and‑ride options, optimizing routes for fuel efficiency, and using budgeting apps such as Mint or Personal Capital.",
+        "created_at": "2026-11-18T12:04:46.493548+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 60,
+        "score": 0.551344438727167,
+        "text": "Assistant suggests specific high-value items that often carry bonus point offers, including Tide Pods laundry packets, Crest Whitestrips teeth‑whitening strips, Oral‑B electric toothbrushes, Pantene Pro‑V shampoo and conditioner, and Febreze Air Effects air fresheners.",
+        "created_at": "2026-11-18T13:47:00.083654+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 61,
+        "score": 0.5437744249643205,
+        "text": "Assistant recommends focusing on high-point earning brands such as Crest toothpaste and toothbrushes, Oral‑B dental products, Pantene shampoo and conditioner, Tide laundry detergent and fabric softener, and Febreze air fresheners, each offering 20 points per $1 spent.",
+        "created_at": "2026-11-18T13:47:00.079280+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 62,
+        "score": 0.5407656514972313,
+        "text": "User has been reading extensively about various religions and their perspectives on the afterlife, indicating a strong interest in comparative religious studies.",
+        "created_at": "2026-11-18T12:52:07.061209+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 63,
+        "score": 0.5263282640197913,
+        "text": "Assistant explained that Walgreens Balance Rewards awards 10 points per $1 spent on qualifying purchases, with higher rates for vitamins and supplements (20 points/$1), healthcare and wellness (20 points/$1), baby and childcare (15 points/$1), and beauty/personal care (15 points/$1); points can be boosted with digital coupons, weekly‑ad items, and bonus‑point offers, and 1,000 points can be redeemed for $1 off future purchases.",
+        "created_at": "2026-11-18T13:45:40.425351+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 64,
+        "score": 0.4964452477401179,
+        "text": "Assistant noted Nepal‑specific considerations: the Himalayas exceed 10,000 ft (3,000 m), popular routes like Everest Base Camp, Annapurna Circuit, and Langtang Valley involve high altitude, and medical facilities may be limited in rural areas.",
+        "created_at": "2026-11-18T13:39:11.070707+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 65,
+        "score": 0.49206437504613776,
+        "text": "Assistant recommended looking at pictures or videos of microwaves online to compare their sizes and better understand the 0.2 ft³ volume difference.",
+        "created_at": "2026-11-18T12:07:21.190027+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 66,
+        "score": 0.491609131356822,
+        "text": "User requested a post-apocalyptic quest in which they must rescue a village's children from mutant creatures, with the promise of receiving a powerful weapon as a reward.",
+        "created_at": "2026-11-18T12:43:34.258623+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 67,
+        "score": 0.4905898994451964,
+        "text": "User believes social media companies should prioritize regulating hate speech and fake news while still allowing a diversity of viewpoints, in order to protect the integrity of democratic institutions.",
+        "created_at": "2026-11-18T12:49:06.427733+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 68,
+        "score": 0.4848319281330042,
+        "text": "Assistant indicates Home Chef's customer service is highly rated, offering phone, email, and chat support that is helpful and responsive to users.",
+        "created_at": "2026-11-18T12:25:27.030793+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 69,
+        "score": 0.48331499974011793,
+        "text": "Assistant indicated that Palm Springs in March typically has an average high of 79 °F (26 °C) and an average low of 54 °F (12 °C), with cool desert evenings that may require layered clothing.",
+        "created_at": "2026-11-18T13:53:05.091359+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 70,
+        "score": 0.48239860387033673,
+        "text": "Comfort features of the Corolla Hybrid include heated seats on higher trims, a power‑adjustable driver’s seat, lumbar support, dual‑zone climate control, premium fabric or leather trim, and 60/40 split‑folding rear seats for flexible cargo and passenger space.",
+        "created_at": "2026-11-18T12:37:38.301877+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 71,
+        "score": 0.47567264374250706,
+        "text": "Assistant advised selecting a durable material (stone, ceramic, or metal), an appropriate size, a design that complements the garden, a color that blends or holds personal meaning, and to proofread the inscription before ordering.",
+        "created_at": "2026-11-18T13:59:28.678130+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 72,
+        "score": 0.46910625830973646,
+        "text": "User expressed amazement that the Mongols were able to adapt and govern a highly diverse population, highlighting admiration for their inclusive rule",
+        "created_at": "2026-11-18T12:11:59.192220+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 73,
+        "score": 0.4660015108510591,
+        "text": "Assistant described the Peak Design Everyday Backpack as a highly regarded camera bag featuring comfortable ergonomic design with padded shoulder straps and hip belt, a spacious modular interior with customizable dividers, durable weather‑resistant materials, and a sleek modern aesthetic, while noting its premium price and heavier weight when fully loaded.",
+        "created_at": "2026-11-18T12:01:52.983456+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 74,
+        "score": 0.46226269576032697,
+        "text": "Toyota Corolla Hybrid infotainment is Entune 3.0 Audio with an 8‑inch touchscreen, Apple CarPlay, Android Auto, Amazon Alexa, six speakers, USB and auxiliary inputs, and Bluetooth; an optional premium JBL 9‑speaker 800‑W system with Clari‑Fi is available. Additional features include Qi‑compatible wireless charging, an optional moonroof, heated seats on higher trims, and LED headlights. The model is offered in LE, XLE, and Limited trims.",
+        "created_at": "2026-11-18T12:36:39.543216+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 75,
+        "score": 0.4509480147943279,
+        "text": "Compression stockings are specially designed garments that apply graduated pressure, highest at the ankle and decreasing up the leg, to improve venous return, reduce blood pooling, and lower the risk of clot formation.",
+        "created_at": "2026-11-18T13:18:10.570412+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 76,
+        "score": 0.44231743617191716,
+        "text": "Assistant explained that altitude sickness, also called Acute Mountain Sickness (AMS), occurs when the body cannot adapt quickly enough to lower air pressure and reduced oxygen at high elevations, leading to symptoms ranging from mild headache and nausea to severe confusion and breathing difficulty.",
+        "created_at": "2026-11-18T13:39:11.054215+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 77,
+        "score": 0.4364544190212631,
+        "text": "Spring Awakening received three Outer Critics Circle Awards, such as Outstanding New Broadway Musical and Outstanding Director of a Musical.",
+        "created_at": "2026-11-18T12:16:50.145198+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 78,
+        "score": 0.383433,
+        "text": "Assistant advised saving strategies for food‑delivery apps: stack promo codes with referral credits or daily deals, look for local restaurant‑specific offers, and follow the services’ social‑media channels for limited‑time promotions, while always reviewing terms and conditions.",
+        "created_at": "2026-11-18T12:26:04.713434+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 79,
+        "score": 0.3694998281330042,
+        "text": "User suggests that hell could be a metaphor for spiritual suffering or separation from a higher power, emphasizing the importance of spiritual growth and connection with something greater than oneself.",
+        "created_at": "2026-11-18T12:55:08.342680+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 80,
+        "score": 0.3656992,
+        "text": "User intends to take a closer look at Sun Basket and Home Chef meal‑kit services, evaluating them as potential options.",
+        "created_at": "2026-11-18T12:25:27.003277+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 81,
+        "score": 0.364512764,
+        "text": "Assistant recommended checking the platform’s website, app, or social‑media channels for delivery‑fee promotions, signing up for email newsletters, and using cashback apps or browser extensions that rebate delivery fees.",
+        "created_at": "2026-11-18T13:24:55.474863+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 82,
+        "score": 0.36089613490538647,
+        "text": "User used to swim competitively in high school and is now considering taking up swimming again as a recreational sport, missing the feeling of being in the water.",
+        "created_at": "2026-11-18T13:51:36.089359+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 83,
+        "score": 0.35924008,
+        "text": "User is considering trying meal kit delivery services and is seeking recommendations and promotions for popular brands such as Blue Apron and Plated.",
+        "created_at": "2026-11-18T12:24:52.194313+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 84,
+        "score": 0.3480557651578947,
+        "text": "User will closely examine the customer service quality and order‑cancellation flexibility of Sun Basket and Home Chef before deciding on a meal‑kit subscription, emphasizing those aspects in the evaluation.",
+        "created_at": "2026-11-18T12:26:04.692948+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 85,
+        "score": 0.3445330293106893,
+        "text": "Assistant recommended Green Chef as a meal‑kit provider emphasizing organic, non‑GMO ingredients and offering options for various dietary preferences.",
+        "created_at": "2026-11-18T12:26:37.595769+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 86,
+        "score": 0.341047792,
+        "text": "Assistant suggests the user explore both Sun Basket and Home Chef menus, review nutritional information, and contact their customer service teams to confirm low‑carb and low‑sugar options.",
+        "created_at": "2026-11-18T12:27:29.673555+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 87,
+        "score": 0.340966084,
+        "text": "Assistant describes Home Chef's flexible subscription options, allowing users to skip weeks, pause, cancel anytime, and use the 'Customize It' feature to swap ingredients or recipes.",
+        "created_at": "2026-11-18T12:25:27.036340+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 88,
+        "score": 0.34093495799999995,
+        "text": "Assistant recommended Native Foods Cafe, a vegan chain restaurant in Palm Springs offering plant‑based dishes including burgers, salads, bowls, and sandwiches.",
+        "created_at": "2026-11-18T13:54:23.285939+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 89,
+        "score": 0.3356195193766234,
+        "text": "User is weighing whether to prioritize meal‑kit services that provide greater recipe variety or those that specifically accommodate dietary needs such as vegan, gluten‑free, or low‑carb options.",
+        "created_at": "2026-11-18T12:26:37.591033+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 90,
+        "score": 0.335414208,
+        "text": "Assistant recommended Purple Carrot as a meal‑kit service that focuses exclusively on vegan recipes, catering to users seeking plant‑based meals.",
+        "created_at": "2026-11-18T12:26:37.593356+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 91,
+        "score": 0.335390528,
+        "text": "Assistant suggested checking the Happy Cow website and app for additional vegan‑friendly restaurant listings in Palm Springs.",
+        "created_at": "2026-11-18T13:54:23.300456+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 92,
+        "score": 0.3344728,
+        "text": "Assistant noted Uber's 2017 data breach that exposed personal information of 57 million customers and drivers, resulting from a hacker accessing code from a third‑party vendor on an open‑source platform; Uber paid a $148 million settlement.",
+        "created_at": "2026-11-18T11:57:32.567743+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 93,
+        "score": 0.33416408400000003,
+        "text": "Assistant recommended Nature's Health Food & Cafe, a health‑food store and café in Palm Springs serving vegetarian and vegan options such as salads, sandwiches, wraps, and smoothies.",
+        "created_at": "2026-11-18T13:54:23.283530+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 94,
+        "score": 0.333148448,
+        "text": "Assistant notes Sun Basket provides a flexible subscription, including a 'Flexible Plan' that lets users choose weekly meal and recipe counts and pause or cancel anytime.",
+        "created_at": "2026-11-18T12:25:27.028383+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 95,
+        "score": 0.332592214,
+        "text": "Assistant recommended Chef Tanya's Kitchen, a vegan restaurant in Palm Springs offering plant‑based sushi, bowls, and wraps.",
+        "created_at": "2026-11-18T13:54:23.295840+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 96,
+        "score": 0.3323048277768924,
+        "text": "Digital coupon provides $1 off household essentials like toilet paper, paper towels, and trash bags.",
+        "created_at": "2026-11-18T13:46:04.064418+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 97,
+        "score": 0.3318880391687321,
+        "text": "Assistant advises combining digital coupons and sales for items like Crest toothpaste, Tide laundry detergent, and Pantene shampoo and conditioner to maximize point earnings and savings.",
+        "created_at": "2026-11-18T13:47:00.086209+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 98,
+        "score": 0.33136460171828175,
+        "text": "User intends to take a closer look at Sun Basket's low‑carb meal plan and asked for details about its pricing and delivery options.",
+        "created_at": "2026-11-18T12:28:02.699393+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 99,
+        "score": 0.33057125200000004,
+        "text": "Digital coupon provides $2 off select cleaning supplies and laundry detergent.",
+        "created_at": "2026-11-18T13:46:04.066498+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 100,
+        "score": 0.32896638,
+        "text": "User shared that a chef requested an Indian restaurant recipe with protein marination; AI omitted yogurt, gave a decent dish rated 8/10, but the chef noted missing creativity, viewing AI as close but not sufficient.",
+        "created_at": "2026-11-18T13:48:24.316101+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 101,
+        "score": 0.3274136344777007,
+        "text": "Home Chef allows users to customize their meal plan by selecting \"Low‑Carb\" as a dietary preference, delivering recipes that meet low‑carb needs.",
+        "created_at": "2026-11-18T12:27:29.666694+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 102,
+        "score": 0.3273289922868526,
+        "text": "Fresh Earth Rewards (FER) is a rewards system that distributes Fresh Earth Tokens to stakeholders based on their participation and impact in the ecosystem.",
+        "created_at": "2026-11-18T12:42:04.420677+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 103,
+        "score": 0.326529888,
+        "text": "User asked for recommendations for vegan-friendly restaurants in Palm Springs.",
+        "created_at": "2026-11-18T13:54:23.280414+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 104,
+        "score": 0.32337032,
+        "text": "Assistant recommended Palm Greens Cafe, a vegetarian café in Palm Springs that provides many vegan choices such as salads, bowls, and sandwiches.",
+        "created_at": "2026-11-18T13:54:23.290928+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 105,
+        "score": 0.32194576399999997,
+        "text": "Fresh Earth Token (FET) is a digital token that serves as a reward for positive impact on the environment, economy, food quality, and health within the Fresh Earth ecosystem.",
+        "created_at": "2026-11-18T12:42:04.416243+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 106,
+        "score": 0.3204519253946054,
+        "text": "monday.com functions as a database that provides APIs linking all components together within the Fresh Earth community and sandbox environment.",
+        "created_at": "2026-11-18T12:41:10.817982+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 107,
+        "score": 0.31911564000000003,
+        "text": "Assistant gave an example of a dish-specific code, “VEGGLASAGNA20,” which would grant 20% off the veggie lasagna, and clarified that such codes are typically limited to particular restaurants or menu items.",
+        "created_at": "2026-11-18T13:24:10.412185+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 108,
+        "score": 0.3180962069090909,
+        "text": "Buying Groups provide a mechanism for suppliers to bid for aggregated costs, making procurement more efficient and less costly for all stakeholders in the Fresh Earth ecosystem.",
+        "created_at": "2026-11-18T12:42:04.437131+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 109,
+        "score": 0.31806662,
+        "text": "Assistant recommended Wilma & Frieda's Cafe, a breakfast and brunch spot in Palm Springs that includes vegan options such as tofu scrambles, pancakes, and sandwiches.",
+        "created_at": "2026-11-18T13:54:23.298393+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 110,
+        "score": 0.317565188,
+        "text": "User is looking for healthy breakfast options that will provide an energy boost.",
+        "created_at": "2026-11-18T14:02:31.590670+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 111,
+        "score": 0.317187924,
+        "text": "User shared that a copywriter for a vegan McDonald’s campaign asked AI for taglines; AI produced several ideas, some usable, but the copywriter felt they needed refinement.",
+        "created_at": "2026-11-18T13:48:24.304563+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 112,
+        "score": 0.31642419,
+        "text": "User signed up for a ride-sharing program around November 11, 2026, and colleague Rachel agreed to carpool with them on Fridays, which should help reduce commute costs",
+        "created_at": "2026-11-18T12:05:20.724578+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 113,
+        "score": 0.315809066,
+        "text": "Earn 2,000 Balance Rewards points when spending $10 on participating household essentials, boosting point earnings.",
+        "created_at": "2026-11-18T13:46:04.068571+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 114,
+        "score": 0.31554406028685256,
+        "text": "Fresh Earth Rewards (FER) is a rewards system that redistributes tokens and wealth among stakeholders based on their impact and participation in the ecosystem.",
+        "created_at": "2026-11-18T12:42:46.571626+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 115,
+        "score": 0.3149986523076923,
+        "text": "User states that the Fresh Earth community and the Expert Network operate as a single community, empowered by the tools defined in the FEE components.",
+        "created_at": "2026-11-18T12:41:10.822696+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 116,
+        "score": 0.31421409029370634,
+        "text": "User has been having oatmeal with banana and honey on weekends, and it has become a favorite breakfast of theirs.",
+        "created_at": "2026-11-18T14:02:51.118077+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 117,
+        "score": 0.3125480342937063,
+        "text": "User reports that on weekends he regularly eats oatmeal topped with banana and honey, which has become his favorite breakfast.",
+        "created_at": "2026-11-18T14:03:36.050202+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 118,
+        "score": 0.31184754,
+        "text": "Sun Basket sources high‑quality, sustainable ingredients, including organic produce and responsibly sourced meats.",
+        "created_at": "2026-11-18T12:28:02.721243+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 119,
+        "score": 0.3095850882868526,
+        "text": "Fresh Earth Rewards (FER) is a rewards system that redistributes tokens, wealth, and participation as incentives, driving greater impact and stakeholder ownership.",
+        "created_at": "2026-11-18T12:41:10.793805+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 120,
+        "score": 0.30864056399999995,
+        "text": "Other Sun Basket meal plans are priced between $9.99 and $12.99 per serving.",
+        "created_at": "2026-11-18T12:28:02.705039+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 121,
+        "score": 0.307581188,
+        "text": "Fresh Earth Consumer Movement is an app that digitizes consumer demand, desires, preferences, and participation, informing and orienting the ecosystem based on aggregated consumer input.",
+        "created_at": "2026-11-18T12:42:46.596181+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 122,
+        "score": 0.306062664,
+        "text": "Assistant recommended Luscious Lorraine's Organic Cafe, an organic café in Palm Springs with vegan and gluten‑free options like smoothies, salads, sandwiches, and entrees.",
+        "created_at": "2026-11-18T13:54:23.288568+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 123,
+        "score": 0.30530103116873214,
+        "text": "Assistant provides shopping tips: purchase items in bulk, stack digital coupons, sales, and point bonuses, regularly check the Walgreens app for extra offers, and use cashback apps such as Ibotta, Fetch Rewards, or Checkout 51.",
+        "created_at": "2026-11-18T13:47:00.089287+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 124,
+        "score": 0.304971108,
+        "text": "Buy One, Get One Free (BOGO) promotion applies to certain laundry detergents, air fresheners, and paper towels.",
+        "created_at": "2026-11-18T13:46:04.057919+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 125,
+        "score": 0.3039627413545817,
+        "text": "Fresh Earth Token (FET) is a digital token used as a unit of account within the Fresh Earth ecosystem, tradable on open markets, and employed to reward positive impact and incentivize participation.",
+        "created_at": "2026-11-18T12:42:46.568958+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 126,
+        "score": 0.30347027,
+        "text": "User shared that a bartender asked AI for a Sage Negroni twist; AI provided a recipe but lacked creativity and follow‑up questions, so the bartender felt AI was insufficient.",
+        "created_at": "2026-11-18T13:48:24.293492+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 127,
+        "score": 0.30159925000000004,
+        "text": "User signed up for a ride‑sharing program last week and arranged to carpool with colleague Rachel on Fridays.",
+        "created_at": "2026-11-18T12:07:21.180123+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 128,
+        "score": 0.30148167601998005,
+        "text": "User bought a new lamp from IKEA on the weekend of November 14‑15, 2026, which they find convenient for charging their phone while watching TV.",
+        "created_at": "2026-11-18T12:33:25.676686+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 129,
+        "score": 0.30125136,
+        "text": "Fresh Earth B2B Marketplace Sandbox is a four‑sided e‑commerce platform connecting consumers, farmers (produce), designers (programs), and manufacturers (products) with the supply chain (packers, drivers, physical stores), centering around these four player groups.",
+        "created_at": "2026-11-18T12:42:46.590788+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 130,
+        "score": 0.300570984,
+        "text": "Fresh Earth Supply Chain (FESC) includes farmers, manufacturers, packers, drivers, and physical stores, forming the integrated supply chain for the ecosystem.",
+        "created_at": "2026-11-18T12:42:46.598674+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 131,
+        "score": 0.300414562,
+        "text": "Assistant recommended Watercress Vietnamese Bistro, a Vietnamese restaurant in Palm Springs featuring a separate vegan menu with dishes like vegan pho, summer rolls, and tofu stir‑fry.",
+        "created_at": "2026-11-18T13:54:23.293493+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 132,
+        "score": 0.299530172,
+        "text": "User bought a Canon EF 50mm f/1.8 STM prime lens at Best Buy for $150, describing it as a game‑changer for their photography.",
+        "created_at": "2026-11-18T12:00:41.227929+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 133,
+        "score": 0.2988807208111888,
+        "text": "User mentions that widgets, programs, and farm plans are additional components that should be part of the Fresh Earth ecosystem description.",
+        "created_at": "2026-11-18T12:41:10.829512+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 134,
+        "score": 0.29877747735458166,
+        "text": "Fresh Earth Token (FET) is a unique digital token that represents the value of impact created by the Fresh Earth ecosystem.",
+        "created_at": "2026-11-18T12:41:10.791212+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 135,
+        "score": 0.298135808,
+        "text": "User shared that a personal trainer asked AI to design a fat‑burning weekly at‑home workout; AI gave a full‑body plan with sets and reps, but the trainer noted lack of form feedback, deeming AI inadequate.",
+        "created_at": "2026-11-18T13:48:24.287953+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 136,
+        "score": 0.2976039023776224,
+        "text": "The Consumer Movement is an app that digitizes consumer demand, desires, preferences, and participation, feeding that information back into the Fresh Earth ecosystem.",
+        "created_at": "2026-11-18T12:41:10.801613+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 137,
+        "score": 0.2957054048511488,
+        "text": "Fresh Earth Impact Validation (FEIV) uses the Guardian Authentication platform to source and validate impact data, calculating the Fresh Earth Index (FESI) across health, economy, food quality, and environment key performance indicators.",
+        "created_at": "2026-11-18T12:42:46.575643+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 138,
+        "score": 0.295686876,
+        "text": "Sun Basket provides a \"Sugar‑Conscious\" filter on its website to help users find recipes low in added sugars, supporting low‑sugar dietary goals.",
+        "created_at": "2026-11-18T12:27:29.659508+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 139,
+        "score": 0.29560210515789476,
+        "text": "Assistant noted that both Sun Basket and Home Chef deliver a broad selection of recipes while also supporting multiple dietary requirements, making them suitable for users who want variety and specific nutrition needs.",
+        "created_at": "2026-11-18T12:26:37.598505+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 140,
+        "score": 0.2954852667076313,
+        "text": "The Fresh Earth Ecosystem offers a suite of tools—FET, FER, FEIV, Expert Community, Market Network, Industry Network, B2B Marketplace Sandbox, Projects, Consumer Movement, and Buying Groups—that enable transparent, decentralized participation, reduce costs, increase impact, and build a sustainable food system.",
+        "created_at": "2026-11-18T12:42:04.440672+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 141,
+        "score": 0.2952802888511489,
+        "text": "Fresh Earth Index (FESI) is a score that measures the ecosystem's impact against four KPIs—Health, Economy, Food Quality, and Environment—providing a quantitative assessment of overall performance.",
+        "created_at": "2026-11-18T12:42:46.578614+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 142,
+        "score": 0.295068944,
+        "text": "User bought new tops from Target priced at $10 each and plans to style the Gucci silk scarf with these affordable pieces",
+        "created_at": "2026-11-18T13:56:48.207241+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 143,
+        "score": 0.2945826853765491,
+        "text": "Assistant advised the user to keep the Walgreens app updated, note that multiple Balance Rewards cards can be linked to one account, and earn points by scanning the physical card or entering the associated phone number at checkout.",
+        "created_at": "2026-11-18T13:45:10.389999+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 144,
+        "score": 0.29437515599999997,
+        "text": "Assistant offers to suggest other brands or models of console tables or TV stands with storage, asking the user to specify desired features, style, or budget.",
+        "created_at": "2026-11-18T12:32:58.282420+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 145,
+        "score": 0.29267880799999996,
+        "text": "Current weekly promotion includes a Buy One, Get One 50% Off (BOGO 50%) on select household essentials such as paper products, trash bags, and cleaning supplies.",
+        "created_at": "2026-11-18T13:46:04.055648+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 146,
+        "score": 0.292536736,
+        "text": "Fresh Earth Expert Community is an autonomous, decentralized, transparent, community‑governed network that provides open‑sourced, independently verifiable impact measures and facilitates local collaborations to optimize each stakeholder in the supply chain.",
+        "created_at": "2026-11-18T12:42:46.584227+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 147,
+        "score": 0.29238019,
+        "text": "In October 2026, User attended an Islamic prayer service downtown and later joined an iftar dinner at Amir's house, stepping out of their comfort zone.",
+        "created_at": "2026-11-18T13:07:02.438587+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 148,
+        "score": 0.29220155958041955,
+        "text": "Sun Basket’s referral program awards $25 in credit for each friend who successfully signs up using the user’s referral link.",
+        "created_at": "2026-11-18T12:28:02.717097+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 149,
+        "score": 0.29177980000000003,
+        "text": "Assistant recommended tracking specific metrics per channel: Social Media – engagement rate, reach, impressions, follower growth rate, conversion rate; Email – open rate, click‑through rate, conversion rate, bounce rate, unsubscribe rate; Content Marketing – page views, unique visitors, bounce rate, average time on site, conversion rate; Paid Advertising – cost per click, cost per conversion, return on ad spend, click‑through rate, conversion rate; Overall – ROI, customer acquisition cost, customer lifetime value, overall conversion rate, net promoter score.",
+        "created_at": "2026-11-18T13:16:11.064432+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 150,
+        "score": 0.2917131474103586,
+        "text": "Fresh Earth Impact Validation (FEIV) uses the Guardian Authentication platform to collect data, calculate the Fresh Earth Index, and measures four key performance indicators: Health, Economy, Food Quality, and Environment.",
+        "created_at": "2026-11-18T12:42:04.423553+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 151,
+        "score": 0.291436196,
+        "text": "User shared that a software engineer requested HTML, CSS, and Flask code for a craft‑beer locator website; AI produced runnable code that the engineer praised as a notable achievement.",
+        "created_at": "2026-11-18T13:48:24.271968+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 152,
+        "score": 0.29099456999999995,
+        "text": "User signed up for the Walgreens Balance Rewards loyalty program on 2026-11-18 and is looking to earn points on purchases.",
+        "created_at": "2026-11-18T13:45:10.378932+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 153,
+        "score": 0.2903561608111888,
+        "text": "Projects is a feature allowing all stakeholders to validate programs, link them, manage health validation plans, farm health validation, farm plans, and create widgets and programs that can be attached to projects for expert collaboration.",
+        "created_at": "2026-11-18T12:42:04.434705+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 154,
+        "score": 0.29020466682917084,
+        "text": "Assistant recommended checking online review sites such as Yelp and Google Reviews to evaluate pool cleanliness, staff friendliness, and overall atmosphere before visiting.",
+        "created_at": "2026-11-18T13:52:37.699619+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 155,
+        "score": 0.290167022,
+        "text": "User bought a beautiful floor-length gown from ASOS for $80 and plans to wear it to a black-tie event.",
+        "created_at": "2026-11-18T13:57:20.745726+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 156,
+        "score": 0.289202552,
+        "text": "User requested that the ecosystem description also include the problem, cost, solution, opportunity, auditing, digital twin, and FE impact sandbox, and that the supply chain be referred to as the FESC Fresh Earth Supply Chain.",
+        "created_at": "2026-11-18T12:42:04.443785+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 157,
+        "score": 0.2890182572908367,
+        "text": "User volunteered at the local synagogue's community outreach program on Saturday, January 23, 2026, serving meals to the homeless, found the experience humbling, and now plans to organize a food drive and sandwich‑making station to continue making a difference in the community",
+        "created_at": "2026-11-18T13:10:36.920397+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 158,
+        "score": 0.28842859,
+        "text": "User shared that a graphic designer asked AI to rebrand the McDonald’s logo as vegan; AI generated four image variations with organic colors but struggled with text, so the designer viewed AI as a brainstorming aid, not a replacement.",
+        "created_at": "2026-11-18T13:48:24.275179+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 159,
+        "score": 0.28816229447770075,
+        "text": "Sun Basket offers a \"Low‑Carb\" meal plan featuring recipes with fewer than 35 g net carbs per serving and provides carb counts for each recipe.",
+        "created_at": "2026-11-18T12:27:29.657010+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 160,
+        "score": 0.28713615052147856,
+        "text": "Assistant recommended popular sculpture styles (geometric, abstract, nature‑inspired, industrial chic) and decorative bowl styles (simple ceramic, glass, woven/rattan, metal) for a minimalist coffee table, noting materials like marble, ceramic, glass, metal and suggesting designers/brands such as Muuto, Menu, L'Objet, and John Pawson.",
+        "created_at": "2026-11-18T11:58:39.276429+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 161,
+        "score": 0.287006046,
+        "text": "Home Chef provides some sugar‑free and low‑sugar recipes and is working to expand its low‑sugar options.",
+        "created_at": "2026-11-18T12:27:29.668730+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 162,
+        "score": 0.28525585,
+        "text": "User believes that many traditional retailers are struggling to compete with e‑commerce giants such as Amazon.",
+        "created_at": "2026-11-18T12:40:11.902020+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 163,
+        "score": 0.2851672289243028,
+        "text": "User expressed interest in the Eagle Creek Travel Wallet and asked for more information about its RFID‑blocking material and its effectiveness in preventing credit card skimming",
+        "created_at": "2026-11-18T13:36:49.290187+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 164,
+        "score": 0.2848944631687321,
+        "text": "User asked whether Walgreens Balance Rewards points can be redeemed on sale items or on items that have digital coupons.",
+        "created_at": "2026-11-18T13:46:33.245199+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 165,
+        "score": 0.28380307958041956,
+        "text": "Assistant reports that Sun Basket offers responsive customer service through phone, email, and chat, with generally quick replies to inquiries.",
+        "created_at": "2026-11-18T12:25:27.022433+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 166,
+        "score": 0.2830989071728272,
+        "text": "User is interested in obtaining statistics on whether cremation popularity has increased or decreased in their local area",
+        "created_at": "2026-11-18T13:20:03.120758+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 167,
+        "score": 0.28302117329083665,
+        "text": "Assistant proposes a brief educational talk on the impact of food drives, how the sandwiches will be distributed, and encouraging the children to consider the people they are helping.",
+        "created_at": "2026-11-18T13:11:48.769653+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 168,
+        "score": 0.28238814001998,
+        "text": "User purchased a new IKEA lamp last weekend that doubles as a phone‑charging station while watching TV.",
+        "created_at": "2026-11-18T12:35:21.037338+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 169,
+        "score": 0.2813164,
+        "text": "User has spent $240 on commute expenses so far in November 2026 and is looking for ways to reduce that amount.",
+        "created_at": "2026-11-18T12:04:46.489422+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 170,
+        "score": 0.28086497047770076,
+        "text": "Home Chef offers a \"Low‑Carb\" meal plan with recipes containing fewer than 30 g net carbs per serving.",
+        "created_at": "2026-11-18T12:27:29.664255+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 171,
+        "score": 0.280477972,
+        "text": "Assistant recommends Cottonwood Spring Oasis as a short walkable desert oasis with picnic tables and restrooms, making it an ideal spot for a picnic lunch.",
+        "created_at": "2026-11-18T13:55:47.928212+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 172,
+        "score": 0.280058624,
+        "text": "Assistant advised users to verify pool schedules, prices, membership requirements, pool rules, lane availability, swim caps, and shower facilities before visiting, and to inquire about beginner or intermediate programs to improve technique.",
+        "created_at": "2026-11-18T13:51:36.108836+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 173,
+        "score": 0.2797279504777007,
+        "text": "Sun Basket has a \"Diabetic‑Friendly\" meal plan, created with the American Diabetes Association, offering balanced, low‑carb, low‑sugar, and low‑saturated‑fat recipes.",
+        "created_at": "2026-11-18T12:27:29.662076+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 174,
+        "score": 0.2780428591687321,
+        "text": "Assistant explained that the Walgreens app includes features such as loading digital coupons to the Balance Rewards card, browsing the weekly ad and creating shopping lists, a points tracker for rewards and expiration dates, a store locator, pharmacy functions for refilling and transferring prescriptions, a photo printing service, exclusive deals and bonus‑point offers, a barcode scanner for price and review lookup, and push notifications for personalized offers and reminders.",
+        "created_at": "2026-11-18T13:47:31.282739+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 175,
+        "score": 0.277330804,
+        "text": "Assistant recommends identifying content channels for the campaign, including Facebook, Twitter, Instagram, LinkedIn, email newsletters, blog posts, video content, paid advertising, influencer partnerships, and guest blogging.",
+        "created_at": "2026-11-18T13:14:58.276688+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 176,
+        "score": 0.27724962,
+        "text": "Assistant recommended several energy‑boosting breakfast ideas: oatmeal with fruit and nuts; avocado toast with egg; Greek yogurt with honey and berries; smoothie bowl; whole‑grain waffles with fruit and yogurt; green smoothie; peanut butter banana toast; breakfast burrito; cottage cheese with fruit and nuts; and green eggs with spinach.",
+        "created_at": "2026-11-18T14:02:31.595572+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 177,
+        "score": 0.2768965311728272,
+        "text": "User expressed frustration and impatience, saying they don't have time and demanding cremation popularity statistics for their local area",
+        "created_at": "2026-11-18T13:20:49.479303+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 178,
+        "score": 0.27574692,
+        "text": "User is finalizing a report and asks for help calculating the total amount spent on monthly commute expenses up to now",
+        "created_at": "2026-11-18T12:04:29.445982+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 179,
+        "score": 0.27563828,
+        "text": "User shared that an influencer asked AI for an Instagram caption for a photo atop the Matra in Paris; AI produced a caption with emojis that didn’t match the influencer’s voice, so the influencer felt AI fell short.",
+        "created_at": "2026-11-18T13:48:24.313260+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 180,
+        "score": 0.275580016,
+        "text": "Assistant states that many retailers are adopting hybrid models that combine online and offline channels to deliver a seamless shopping experience, integrating new technologies to enhance the in‑store environment.",
+        "created_at": "2026-11-18T12:39:23.713403+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 181,
+        "score": 0.27509634,
+        "text": "Assistant notes that traditional retailers are expanding their online presence by building dedicated e‑commerce platforms, investing in digital marketing, using social media, and adding services such as same‑day delivery and in‑store pickup.",
+        "created_at": "2026-11-18T12:40:11.907791+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 182,
+        "score": 0.27396206741035856,
+        "text": "The Data Comms Platform collects, manages, and analyses data from the Fresh Earth Index, tracking impact delivery, growth, milestones, and platform participation.",
+        "created_at": "2026-11-18T12:41:10.812965+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 183,
+        "score": 0.2736109,
+        "text": "Assistant lists key reasons consumers still prefer in‑store shopping: ability to physically see and touch products, immediate gratification of taking items home, and the social experience of shopping with family or friends.",
+        "created_at": "2026-11-18T12:39:23.707905+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 184,
+        "score": 0.27348765999999997,
+        "text": "Assistant mentioned specialized camera marketplaces such as KEH Camera, B&H Photo, and Adorama, which may offer better prices for used gear.",
+        "created_at": "2026-11-18T12:03:04.844577+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 185,
+        "score": 0.27342769,
+        "text": "User is exploring selling the Canon Rebel T5i on Craigslist or Facebook Marketplace and wants to know if a good price can be obtained.",
+        "created_at": "2026-11-18T12:03:04.829937+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 186,
+        "score": 0.273408486953047,
+        "text": "The rise of e‑commerce in developed countries has shifted consumer purchasing behavior toward online shopping, creating a significant threat to traditional brick‑and‑mortar retail stores.",
+        "created_at": "2026-11-18T12:38:41.882791+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 187,
+        "score": 0.27315680000000003,
+        "text": "Assistant advises identifying personal most productive hours of the day and scheduling the most important tasks during that peak period.",
+        "created_at": "2026-11-18T13:13:29.147214+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 188,
+        "score": 0.27296354,
+        "text": "Assistant recommends demonstrating the sandwich‑making process beforehand and providing simple recipes such as turkey, ham, or peanut‑butter‑and‑jelly, using pre‑sliced meats, cheeses, and bread to keep the activity quick and easy.",
+        "created_at": "2026-11-18T13:11:48.763752+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 189,
+        "score": 0.2727932088421053,
+        "text": "User wants more information about the safety features and infotainment system of the Toyota Corolla Hybrid.",
+        "created_at": "2026-11-18T12:36:39.531215+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 190,
+        "score": 0.2720879031687321,
+        "text": "Tips include stacking sales, digital coupons, and points bonuses; checking the Walgreens app for extra offers; and using cashback apps such as Ibotta, Fetch Rewards, or Checkout 51.",
+        "created_at": "2026-11-18T13:46:04.077798+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 191,
+        "score": 0.271234516,
+        "text": "User has formed a clear idea of what to look for in a new pair of gardening gloves and plans to check out the recommended options.",
+        "created_at": "2026-11-18T13:00:22.097066+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 192,
+        "score": 0.270478964,
+        "text": "Walgreens typically releases its weekly advertisement on Sundays, providing the latest sales and promotions for that week.",
+        "created_at": "2026-11-18T13:46:04.052986+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 193,
+        "score": 0.26965728,
+        "text": "Assistant emphasizes evaluating a vendor’s experience, looking for a solid track record of serving other reputable businesses within the same industry.",
+        "created_at": "2026-11-18T11:58:00.776190+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 194,
+        "score": 0.26930291447752247,
+        "text": "User asked for five Instagram ad taglines tailored for a seller of New Era clothing.",
+        "created_at": "2026-11-18T13:56:06.431910+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 195,
+        "score": 0.26837366300899107,
+        "text": "Fresh Earth Projects are initiatives developed by agri‑food professionals, scientists, researchers, creators, farmers, manufacturers, and supply‑chain entities who self‑organize around a common goal.",
+        "created_at": "2026-11-18T12:42:46.593529+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 196,
+        "score": 0.26703047999999996,
+        "text": "Subscribers may skip weeks, pause, or cancel their Sun Basket subscription at any time, extending flexibility beyond the previously noted five‑day cancellation window.",
+        "created_at": "2026-11-18T12:28:02.723864+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 197,
+        "score": 0.266934632,
+        "text": "Assistant recommended searching online for \"recreational swimming pools near me\" to find nearby options with addresses, phone numbers, and reviews.",
+        "created_at": "2026-11-18T13:51:36.094640+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 198,
+        "score": 0.266854032,
+        "text": "User notes that the B2B Marketplace Sandbox was omitted from the original list and should be included as a distinct component.",
+        "created_at": "2026-11-18T12:41:10.825130+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 199,
+        "score": 0.26647859637795274,
+        "text": "User had a heated discussion with friend Alex about the existence of God around October 18, 2026",
+        "created_at": "2026-11-18T12:53:52.519675+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 200,
+        "score": 0.265115077185332,
+        "text": "User is aware that some credit cards are more vulnerable to skimming and is seeking advice on which card types to avoid and what precautions to take for a 10‑day trekking trip to Nepal.",
+        "created_at": "2026-11-18T13:37:21.440752+00:00",
+        "is_evidence": false
+      }
+    ]
+  },
+  "answer_and_judge": {
+    "this_run_by_cutoff": {
+      "top_200": {
+        "verdict": "FAIL",
+        "answer": "The information provided is not enough. I have 40% off your first HelloFresh order, but no record of the discount on your first UberEats order. If the 20% on Nov 11 was your first UberEats order, then yes—HelloFresh was higher. If not, tell me the first-order discount and I’ll confirm.",
+        "reason": "Generated answer: The information provided is not enough. I have 40% off your first HelloFresh order, but no record of the discount on your first UberEats order. If the 20% on Nov 11 was your first UberEats order, then yes—HelloFresh was higher. If not, tell me the first-order discount and I’ll confirm."
+      },
+      "top_50": {
+        "verdict": "FAIL",
+        "answer": "The information provided is not enough. I know your HelloFresh first order was 40% off, but I don’t have the discount (percentage) from your first UberEats order. What promo or discount did you use on that first UberEats order?",
+        "reason": "Generated answer: The information provided is not enough. I know your HelloFresh first order was 40% off, but I don’t have the discount (percentage) from your first UberEats order. What promo or discount did you use on that first UberEats order?"
+      },
+      "top_20": {
+        "verdict": "FAIL",
+        "answer": "The information provided is not enough. We know you got 40% off your first HelloFresh order, but we don’t have the discount for your first UberEats order—only a 20% discount on an order around Nov 11, 2026. If that 20% was your first UberEats order, then yes, 40% was higher. Otherwise, I can’t confirm.",
+        "reason": "Generated answer: The information provided is not enough. We know you got 40% off your first HelloFresh order, but we don’t have the discount for your first UberEats order—only a 20% discount on an order around Nov 11, 2026. If that 20% was your first UberEats order, then yes, 40% was higher. Otherwise, I can’t confirm."
+      },
+      "top_10": {
+        "verdict": "FAIL",
+        "answer": "The information provided is not enough. I only have 40% off for your first HelloFresh order. If your first UberEats order was the one with 20% off (around Nov 11, 2026), then yes—HelloFresh was higher (40% vs 20%). Otherwise, what discount did you get on your first UberEats order?",
+        "reason": "Generated answer: The information provided is not enough. I only have 40% off for your first HelloFresh order. If your first UberEats order was the one with 20% off (around Nov 11, 2026), then yes—HelloFresh was higher (40% vs 20%). Otherwise, what discount did you get on your first UberEats order?"
+      }
+    },
+    "mem0_pub_120b_top_200_answer": "The information provided is not enough. I know you got 40% off your first HelloFresh order, but I don’t have the discount for your first UberEats order (only a 20% discount on an order last week, not necessarily your first). Share what discount you got on your first UberEats order (or the order total and amount off), and I’ll compare.",
+    "mem0_pub_gpt5_top_200_answer": "The information provided is not enough. I know you got 40% off your first HelloFresh order, but I don’t have the discount for your first UberEats order. Share the discount (percent, or dollar-off and order total) from that first UberEats order and I’ll compare."
+  },
+  "cost": {
+    "recorded": true,
+    "answerer_tokens": 26287,
+    "judge_tokens": 8365,
+    "answer_ms": 105281.2,
+    "search_ms": 0.0
+  }
+}

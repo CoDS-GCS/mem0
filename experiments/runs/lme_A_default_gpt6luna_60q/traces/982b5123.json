@@ -1,0 +1,1693 @@
+{
+  "question": {
+    "question_id": "982b5123",
+    "question_type": "temporal-reasoning",
+    "question": "How many months ago did I book the Airbnb in San Francisco?",
+    "question_date": "2023/05/21 (Sun) 10:30",
+    "gold_answer": "Five months ago",
+    "group": "ours_wrong_mem0_right"
+  },
+  "verdicts": {
+    "four_runs_top_200": {
+      "luna": "FAIL",
+      "gpt_oss_120b": "FAIL",
+      "mem0_pub_120b": "PASS",
+      "mem0_pub_gpt5": "PASS"
+    },
+    "this_run_by_cutoff": {
+      "top_200": "FAIL",
+      "top_50": "FAIL",
+      "top_20": "FAIL",
+      "top_10": "FAIL"
+    }
+  },
+  "evidence": {
+    "evidence_sessions": [
+      {
+        "session_id": "answer_ab603dd5_1",
+        "session_date": "2023/05/21 (Sun) 18:59"
+      },
+      {
+        "session_id": "answer_ab603dd5_2",
+        "session_date": "2023/05/21 (Sun) 17:13"
+      }
+    ],
+    "has_answer_turns": [
+      {
+        "session_id": "answer_ab603dd5_1",
+        "session_date": "2023/05/21 (Sun) 18:59",
+        "role": "user",
+        "content": "I'm planning a trip to San Francisco and was wondering if you could recommend some good neighborhoods to stay in. By the way, I've had a great experience with Airbnb in the past, like when I stayed in Haight-Ashbury for my best friend's wedding and had to book three months in advance."
+      },
+      {
+        "session_id": "answer_ab603dd5_2",
+        "session_date": "2023/05/21 (Sun) 17:13",
+        "role": "user",
+        "content": "I'm planning a trip to San Francisco for next month and I was wondering if you could recommend some good restaurants in the Haight-Ashbury neighborhood. By the way, I've been to SF before, exactly two months ago, for my best friend's wedding - it was a 5-day trip and I had an amazing time."
+      }
+    ]
+  },
+  "ingestion": {
+    "n_memories_from_evidence_sessions": 28,
+    "n_lost_silently": 0,
+    "memories": [
+      {
+        "text": "User had a great experience using Airbnb in Haight-Ashbury when visiting San Francisco for their best friend's wedding and booked the stay three months in advance.",
+        "created_at": "2026-11-25T15:13:36.427438+00:00",
+        "session_id": "answer_ab603dd5_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "For User's San Francisco stay, the assistant recommended Fisherman's Wharf, North Beach, the Mission District, Pacific Heights, Hayes Valley, the Castro, and Russian Hill, describing their different atmospheres and attractions. It also advised checking transit access and guest reviews when booking an Airbnb and booking early, especially during the June–August peak season.",
+        "created_at": "2026-11-25T15:13:36.431696+00:00",
+        "session_id": "answer_ab603dd5_1",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User is considering having a suit made in San Francisco for an upcoming occasion. The assistant recommended Bespoke by Curtis Eliot in the Financial District, Martin Greenfield, Suitsupply in SoMa, The Tailor's Keep in the Mission District, and Al's Attire in Haight-Ashbury.",
+        "created_at": "2026-11-25T15:14:05.624184+00:00",
+        "session_id": "answer_ab603dd5_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "For the San Francisco custom-suit search, the assistant advised booking well in advance, allowing around 2–3 fittings, and considering suit rentals from The Black Tux or Menguin as alternatives.",
+        "created_at": "2026-11-25T15:14:05.627143+00:00",
+        "session_id": "answer_ab603dd5_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User does not plan to rent a car for the San Francisco trip and wants transportation from the airport to the Airbnb in the city.",
+        "created_at": "2026-11-25T15:14:24.468993+00:00",
+        "session_id": "answer_ab603dd5_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "For getting from SFO to a San Francisco Airbnb without a car, the assistant outlined BART to Civic Center followed by a short taxi or ride-hail (about 30–40 minutes total, approximately $9.65); SuperShuttle (about $17–20 per person and 30–40 minutes depending on traffic); taxi ($40–50); Uber or Lyft (about $30–40); and private car services (starting around $60–70). The assistant also noted that buses, trains, cable cars, walking, and ride-hailing can be used around the city, and suggested asking the Airbnb host for local transportation tips.",
+        "created_at": "2026-11-25T15:14:24.475245+00:00",
+        "session_id": "answer_ab603dd5_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "For the planned San Francisco stay in Haight-Ashbury, User expects to take BART from the airport and then a short taxi ride to the Airbnb rather than rent a car.",
+        "created_at": "2026-11-25T15:14:47.429941+00:00",
+        "session_id": "answer_ab603dd5_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "For User's Haight-Ashbury stay, the assistant recommended Zoe's Cafe and Foreign Cinema for breakfast or brunch; Coffee to the People, The Haight Street Coffee Shop, and Ritual Coffee Roasters for coffee; Amoeba Music; the Red Victorian Bed & Breakfast and its gardens; and Golden Gate Park, including the de Young Museum and California Academy of Sciences.",
+        "created_at": "2026-11-25T15:14:47.434196+00:00",
+        "session_id": "answer_ab603dd5_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is considering a unique or San Francisco-specific wedding gift for the couple whose wedding User will attend during the San Francisco stay.",
+        "created_at": "2026-11-25T15:16:08.156819+00:00",
+        "session_id": "answer_ab603dd5_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "For the couple's wedding gift, the assistant suggested a personalized cable car bell; a Napa or Sonoma wine basket; Golden Gate Bridge art; San Francisco-themed home decor; an experience such as a Bay sunset sail, Alcatraz tour, or cooking class; a local food basket with sourdough, Ghirardelli chocolate, or Cowgirl Creamery cheese; a customized photo album; or San Francisco-made jewelry.",
+        "created_at": "2026-11-25T15:16:08.161750+00:00",
+        "session_id": "answer_ab603dd5_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User chose a wine-country gift basket for the couple getting married, because both love wine and User sees it as a unique gift they can enjoy together.",
+        "created_at": "2026-11-25T15:16:50.780302+00:00",
+        "session_id": "answer_ab603dd5_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "For the wedding wine-country gift basket, User was recommended San Francisco vendors: The Wine Thief, K&L Wine Merchants, Bi-Rite Wine & Spirits, Wine.com, and The SF Wine School. Suggested basket additions included cheeses from Cowgirl Creamery or Mt. Tamalpais, cured meats from Bi-Rite or Fatted Calf, chocolates from Ghirardelli or Recchiuti, fruit or nuts from the Ferry Building Marketplace, wine-infused foods, and a personalized note or card.",
+        "created_at": "2026-11-25T15:16:50.785962+00:00",
+        "session_id": "answer_ab603dd5_1",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is planning a trip to San Francisco in December 2026 and asked for restaurant recommendations in the Haight-Ashbury neighborhood.",
+        "created_at": "2026-11-25T15:04:12.195130+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User visited San Francisco for a five-day trip around September 25, 2026, to attend their best friend's wedding and had an amazing time.",
+        "created_at": "2026-11-25T15:04:12.197770+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "For User's planned Haight-Ashbury visit, the assistant recommended Zuni Cafe for brick-oven roasted chicken and Mediterranean-inspired food; The Pork Store Cafe for breakfast and brunch; Nopalito for Mexican food; The Alembic and Magnolia Gastropub for gastropub fare and drinks; The Pork Store BBQ for smoked meats; and Cafe Cole for coffee, sandwiches, salads, and baked goods.",
+        "created_at": "2026-11-25T15:04:12.202164+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": true,
+        "lost_silently": false
+      },
+      {
+        "text": "User is considering The Pork Store Cafe for breakfast during the planned San Francisco visit and said it sounds like a great choice.",
+        "created_at": "2026-11-25T15:04:59.407686+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "The assistant stated that The Pork Store Cafe serves breakfast all day during its business hours: Monday–Friday, 8:00 AM–3:00 PM, and Saturday–Sunday, 8:00 AM–4:00 PM. The assistant also listed omelets, pancakes, waffles, breakfast burritos, and the “Pork Store Sandwich” among its breakfast offerings, along with coffee drinks, juices, and teas.",
+        "created_at": "2026-11-25T15:04:59.412108+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User wore a new navy blue suit to a friend's wedding and had bought it specifically for the occasion from a local tailor in their hometown.",
+        "created_at": "2026-11-25T15:05:48.069860+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "For finding a similar navy blue suit in San Francisco, the assistant suggested searching for tailors in Haight-Ashbury or nearby, exploring menswear shops and tailors in Union Square or Downtown, checking vintage or thrift stores, and asking locals, hotel staff, or a concierge for recommendations.",
+        "created_at": "2026-11-25T15:05:48.074962+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User took a 3-day road trip with family to nearby mountains about a week after returning from San Francisco, around early October 2026. They drove about 4 hours to a campsite, pitched a tent, and spent the evening roasting marshmallows and telling ghost stories.",
+        "created_at": "2026-11-25T15:06:14.097585+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User plans to keep vintage and thrift stores in mind as possible places to find a suit similar to the navy blue suit bought from a local tailor for a friend's wedding.",
+        "created_at": "2026-11-25T15:06:14.100522+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "For a comfortable family camping trip, the assistant recommended a waterproof, sturdy tent with a rain fly and good ventilation; suitable sleeping bags and pads; a portable stove and cooking supplies; and a flashlight, lantern, or headlamp. The assistant also suggested choosing level, shaded campsites, packing layers, planning meals, bringing water and first-aid and navigation supplies, following Leave No Trace principles, checking weather and campsite rules, and testing gear beforehand.",
+        "created_at": "2026-11-25T15:06:14.105712+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User plans to rent a car for the upcoming San Francisco trip and is looking for scenic drives around the Bay Area.",
+        "created_at": "2026-11-25T15:06:45.828534+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "For User's Bay Area trip, the assistant recommended Pacific Coast Highway (Hwy 1) from San Francisco to Santa Cruz, with stops such as Half Moon Bay, Pescadero State Beach, and Santa Cruz Beach Boardwalk; 17-Mile Drive through Pebble Beach; and a route over the Golden Gate Bridge to Muir Woods and Sausalito.",
+        "created_at": "2026-11-25T15:06:45.832709+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "For User's Bay Area trip, the assistant also recommended driving to Napa Valley and towns including St. Helena and Calistoga; Skyline Boulevard (Hwy 35) through the Santa Cruz Mountains, with possible stops at Wunderlich County Park or Thomas Fogarty Winery; and Mount Tamalpais State Park. The assistant advised checking road conditions, traffic, and parking before driving.",
+        "created_at": "2026-11-25T15:06:45.836805+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "User is excited to explore the Bay Area on the upcoming San Francisco trip.",
+        "created_at": "2026-11-25T15:07:11.776521+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "Around mid-October 2026, User drove about two hours from their hometown to help their sister move into a new apartment. They spent the day packing and unpacking, then ordered pizza and watched a movie; on the drive home, User had to detour because a landslide caused a road closure.",
+        "created_at": "2026-11-25T15:07:11.780352+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      },
+      {
+        "text": "For preparing for road closures or unexpected detours, User was advised to check transportation and traffic updates before leaving, plan alternate routes, and use Waze or Google Maps for real-time rerouting. Other suggestions included keeping a phone or radio available, staying flexible and calm, carrying an emergency kit with snacks, water, a first-aid kit, and a flashlight, keeping the gas tank at least half full, and taking breaks to check traffic updates.",
+        "created_at": "2026-11-25T15:07:11.785057+00:00",
+        "session_id": "answer_ab603dd5_2",
+        "has_answer_add": false,
+        "lost_silently": false
+      }
+    ]
+  },
+  "search": {
+    "n_results": 200,
+    "n_evidence_memories_in_top_200": 5,
+    "first_evidence_rank": 1,
+    "results": [
+      {
+        "rank": 1,
+        "score": 0.9088887266929128,
+        "text": "User had a great experience using Airbnb in Haight-Ashbury when visiting San Francisco for their best friend's wedding and booked the stay three months in advance.",
+        "created_at": "2026-11-25T15:13:36.427438+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 2,
+        "score": 0.8651273266327669,
+        "text": "User does not plan to rent a car for the San Francisco trip and wants transportation from the airport to the Airbnb in the city.",
+        "created_at": "2026-11-25T15:14:24.468993+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 3,
+        "score": 0.85505862269237,
+        "text": "For User's San Francisco stay, the assistant recommended Fisherman's Wharf, North Beach, the Mission District, Pacific Heights, Hayes Valley, the Castro, and Russian Hill, describing their different atmospheres and attractions. It also advised checking transit access and guest reviews when booking an Airbnb and booking early, especially during the June–August peak season.",
+        "created_at": "2026-11-25T15:13:36.431696+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 4,
+        "score": 0.8395101666134852,
+        "text": "For the planned San Francisco stay in Haight-Ashbury, User expects to take BART from the airport and then a short taxi ride to the Airbnb rather than rent a car.",
+        "created_at": "2026-11-25T15:14:47.429941+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 5,
+        "score": 0.8266533385550696,
+        "text": "For getting from SFO to a San Francisco Airbnb without a car, the assistant outlined BART to Civic Center followed by a short taxi or ride-hail (about 30–40 minutes total, approximately $9.65); SuperShuttle (about $17–20 per person and 30–40 minutes depending on traffic); taxi ($40–50); Uber or Lyft (about $30–40); and private car services (starting around $60–70). The assistant also noted that buses, trains, cable cars, walking, and ride-hailing can be used around the city, and suggested asking the Airbnb host for local transportation tips.",
+        "created_at": "2026-11-25T15:14:24.475245+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 6,
+        "score": 0.8235840020780361,
+        "text": "User is excited to explore the Bay Area on the upcoming San Francisco trip.",
+        "created_at": "2026-11-25T15:07:11.776521+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 7,
+        "score": 0.8059922498318922,
+        "text": "User is planning a trip to San Francisco in December 2026 and asked for restaurant recommendations in the Haight-Ashbury neighborhood.",
+        "created_at": "2026-11-25T15:04:12.195130+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 8,
+        "score": 0.7929336676360881,
+        "text": "User plans to rent a car for the upcoming San Francisco trip and is looking for scenic drives around the Bay Area.",
+        "created_at": "2026-11-25T15:06:45.828534+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 9,
+        "score": 0.7861603332466418,
+        "text": "User returned from a solo trip to New York City in early March 2026, had a great experience booking a hotel in Midtown, and hopes to find a similar accommodation experience in Waikiki.",
+        "created_at": "2026-11-25T14:09:19.145474+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 10,
+        "score": 0.7813043343832454,
+        "text": "User visited San Francisco for a five-day trip around September 25, 2026, to attend their best friend's wedding and had an amazing time.",
+        "created_at": "2026-11-25T15:04:12.197770+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 11,
+        "score": 0.7802564759389817,
+        "text": "User plans to pack nuts, dried fruits, and possibly energy bars for the Seattle trip. Snacks were a lifesaver on a San Francisco flight around November 11, 2026, when a delay left User stuck at the airport for hours.",
+        "created_at": "2026-11-25T14:41:24.372730+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 12,
+        "score": 0.7783554464861518,
+        "text": "User is considering a unique or San Francisco-specific wedding gift for the couple whose wedding User will attend during the San Francisco stay.",
+        "created_at": "2026-11-25T15:16:08.156819+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 13,
+        "score": 0.7758768348834469,
+        "text": "For finding a beach-house rental, the assistant recommended searching VRBO, Airbnb, HomeAway, RedAwning, BeachHouse.com, TripAdvisor Rentals, RentByOwner, Vacasa, BeachHouse Rentals, and VacationRentals. It also advised filtering by location, price, and amenities; reading reviews; contacting the owner or manager; booking early; and watching for scams such as unusually low prices or wire-transfer requests.",
+        "created_at": "2026-11-25T13:27:54.101450+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 14,
+        "score": 0.7756400145755029,
+        "text": "On November 25, 2026, User's flight to San Francisco was delayed, leaving User stuck at the airport for hours; having snacks on hand was a lifesaver.",
+        "created_at": "2026-11-25T14:38:48.852073+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 15,
+        "score": 0.7649458263665098,
+        "text": "User took a 3-day road trip with family to nearby mountains about a week after returning from San Francisco, around early October 2026. They drove about 4 hours to a campsite, pitched a tent, and spent the evening roasting marshmallows and telling ghost stories.",
+        "created_at": "2026-11-25T15:06:14.097585+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 16,
+        "score": 0.7633908473487028,
+        "text": "For the San Francisco custom-suit search, the assistant advised booking well in advance, allowing around 2–3 fittings, and considering suit rentals from The Black Tux or Menguin as alternatives.",
+        "created_at": "2026-11-25T15:14:05.627143+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 17,
+        "score": 0.7512147370035104,
+        "text": "For User's Bay Area trip, the assistant recommended Pacific Coast Highway (Hwy 1) from San Francisco to Santa Cruz, with stops such as Half Moon Bay, Pescadero State Beach, and Santa Cruz Beach Boardwalk; 17-Mile Drive through Pebble Beach; and a route over the Golden Gate Bridge to Muir Woods and Sausalito.",
+        "created_at": "2026-11-25T15:06:45.832709+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 18,
+        "score": 0.7484645440770332,
+        "text": "For finding a similar navy blue suit in San Francisco, the assistant suggested searching for tailors in Haight-Ashbury or nearby, exploring menswear shops and tailors in Union Square or Downtown, checking vintage or thrift stores, and asking locals, hotel staff, or a concierge for recommendations.",
+        "created_at": "2026-11-25T15:05:48.074962+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 19,
+        "score": 0.7450374839395286,
+        "text": "The assistant shared that during its own trip to San Francisco, it wished it had brought a hat to keep its ears warm on chilly mornings and evenings.",
+        "created_at": "2026-11-25T14:41:55.713022+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 20,
+        "score": 0.7419111952309679,
+        "text": "User is considering The Pork Store Cafe for breakfast during the planned San Francisco visit and said it sounds like a great choice.",
+        "created_at": "2026-11-25T15:04:59.407686+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 21,
+        "score": 0.7412255106902632,
+        "text": "User is considering having a suit made in San Francisco for an upcoming occasion. The assistant recommended Bespoke by Curtis Eliot in the Financial District, Martin Greenfield, Suitsupply in SoMa, The Tailor's Keep in the Mission District, and Al's Attire in Haight-Ashbury.",
+        "created_at": "2026-11-25T15:14:05.624184+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 22,
+        "score": 0.7305891690677047,
+        "text": "For the couple's wedding gift, the assistant suggested a personalized cable car bell; a Napa or Sonoma wine basket; Golden Gate Bridge art; San Francisco-themed home decor; an experience such as a Bay sunset sail, Alcatraz tour, or cooking class; a local food basket with sourdough, Ghirardelli chocolate, or Cowgirl Creamery cheese; a customized photo album; or San Francisco-made jewelry.",
+        "created_at": "2026-11-25T15:16:08.161750+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 23,
+        "score": 0.7278410225504917,
+        "text": "User is considering scheduling a video call with their cousins in California after not catching up with them for months; User wants to hear about their cousins’ new baby boy.",
+        "created_at": "2026-11-25T13:30:14.949162+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 24,
+        "score": 0.706058963970281,
+        "text": "For finding Waikiki hotel deals, the assistant recommended Booking.com, Expedia, Hotels.com, TripAdvisor, booking directly through hotel websites, Trivago, Kayak, Skyscanner, Groupon Getaways, GoHawaii.com, Hawaii.com, Hotel Tonight, Last Minute Travel, Reddit's r/travel, and TripAdvisor forums. The assistant also suggested flexible dates, considering free-breakfast hotels and package deals, and checking reviews and cancellation policies.",
+        "created_at": "2026-11-25T14:09:19.149841+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 25,
+        "score": 0.693516227478608,
+        "text": "The assistant clarified that there is no single touring “Street Photography Festival”; several independent festivals have their own schedules. It described the annual London Street Photography Festival and Miami Street Photography Festival, annual StreetFoto San Francisco, and biennial Paris Street Photography Festival as featuring exhibitions, talks or lectures, workshops, and photowalks.",
+        "created_at": "2026-11-25T13:43:03.610661+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 26,
+        "score": 0.685595966967055,
+        "text": "For the wedding wine-country gift basket, User was recommended San Francisco vendors: The Wine Thief, K&L Wine Merchants, Bi-Rite Wine & Spirits, Wine.com, and The SF Wine School. Suggested basket additions included cheeses from Cowgirl Creamery or Mt. Tamalpais, cured meats from Bi-Rite or Fatted Calf, chocolates from Ghirardelli or Recchiuti, fruit or nuts from the Ferry Building Marketplace, wine-infused foods, and a personalized note or card.",
+        "created_at": "2026-11-25T15:16:50.785962+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 27,
+        "score": 0.6755071105752687,
+        "text": "While sharing spending data for the past month, User said they had been shopping a lot but tried to take advantage of sales and discounts; an H&M email received about three weeks before November 25, 2026, kicked off the shopping spree.",
+        "created_at": "2026-11-25T13:21:48.811733+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 28,
+        "score": 0.672860156888194,
+        "text": "User is trying to get a better handle on their spending habits and wants help tracking expenses from the month before November 25, 2026.",
+        "created_at": "2026-11-25T13:21:19.002866+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 29,
+        "score": 0.6726301660293811,
+        "text": "During the month before November 25, 2026, User spent $70 at H&M on distressed denim jeans and a white linen shirt about three weeks earlier, then $120 at Sephora on skincare products a few days later; the next weekend, User spent $80 on Adidas sneakers and $20 on kitchen gadgets at an outlet mall; last week, User spent $220 on clothing at ASOS; this past weekend, User spent $50 on candles and soaps at a farmer's market; and last month, User spent $15 on a vintage denim jacket at a garage sale.",
+        "created_at": "2026-11-25T13:22:05.402025+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 30,
+        "score": 0.6684267332509763,
+        "text": "User wants to see more street-photography exhibitions and events and is looking for upcoming opportunities in the few months after November 25, 2026.",
+        "created_at": "2026-11-25T13:42:25.494562+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 31,
+        "score": 0.655349740749468,
+        "text": "The assistant clarified that the earlier reference to spending around $120 on gifts last month was a fictional, relatable scenario—not a real personal expense by the assistant or a confirmed expense by the user.",
+        "created_at": "2026-11-25T14:59:39.457887+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 32,
+        "score": 0.6532746765752686,
+        "text": "The assistant recommended that User review and adjust their budget monthly or quarterly, be honest about spending rather than hiding or altering expenses, and use one consistent tracking system instead of switching among spreadsheets, apps, and notebooks.",
+        "created_at": "2026-11-25T13:22:20.703382+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 33,
+        "score": 0.6411150918637637,
+        "text": "User has a six-month-old baby boy who gets restless during road trips when he is not entertained; User asked for ways to keep him occupied on the drive to the beach house.",
+        "created_at": "2026-11-25T13:28:06.970756+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 34,
+        "score": 0.6233974754674272,
+        "text": "The assistant advised including irregular expenses, such as car maintenance and property taxes, in User's budget by setting reminders and reserving part of monthly income; it also recommended tracking cash purchases, for example with cash envelopes allocated to categories like dining out or entertainment.",
+        "created_at": "2026-11-25T13:22:20.700490+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 35,
+        "score": 0.616619998829705,
+        "text": "For experience gifts for User's nieces and nephews, the assistant suggested amusement parks or local attractions, activity classes, outdoor adventures, concerts or shows, sporting events, laser tag, bowling, escape rooms, cooking or baking classes, and zoo, aquarium, or petting-zoo visits. The assistant recommended matching the experience to each child's interests and age, adding a personal touch, and booking ahead.",
+        "created_at": "2026-11-25T14:59:01.855250+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 36,
+        "score": 0.6153654325032144,
+        "text": "User reorganized the living-room bookshelf around November 4, 2026, moving fiction books to the top shelf and nonfiction books to the bottom shelf; User thinks it looks much better. Around the same time, User also swapped out the throw pillows on the couch.",
+        "created_at": "2026-11-25T14:06:23.365970+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 37,
+        "score": 0.6089737264530003,
+        "text": "User was advised that Botox temporarily relaxes facial muscles to reduce lines, including crow’s feet, and its effects typically last 3–4 months; possible temporary side effects include bruising, swelling, or a mild headache.",
+        "created_at": "2026-11-25T15:17:18.345723+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 38,
+        "score": 0.6050541157287286,
+        "text": "User was given an overview of other wrinkle-treatment options: hyaluronic acid fillers such as Juvederm, Restylane, or Belotero (typically 6–12 months), microdermabrasion, chemical peels, laser skin resurfacing, and microneedling.",
+        "created_at": "2026-11-25T15:17:18.349370+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 39,
+        "score": 0.5995649550073854,
+        "text": "User was told LaCie, G-Technology, Western Digital, and Seagate offer similar support options: 24/7 online support, phone support Monday–Friday 9 a.m.–5 p.m. PST, email support, and online knowledge bases and FAQs. The assistant also stated that LaCie includes 2 years of data recovery covering up to 2TB, G-Technology 3 years up to 2TB, and Western Digital My Book and Seagate Backup Plus 1 year up to 1TB; My Book and Backup Plus were described as having 2-year limited warranties.",
+        "created_at": "2026-11-25T14:27:31.992734+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 40,
+        "score": 0.5984230383166785,
+        "text": "User wrote a blog post about their favorite books and shared it on LinkedIn, where it received 15 views and 2 comments. User is considering creating a YouTube video about the books, focusing on lessons learned and their professional applications to make it relevant to LinkedIn audiences.",
+        "created_at": "2026-11-25T14:53:47.558105+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 41,
+        "score": 0.5834990676064231,
+        "text": "For keeping User's six-month-old baby occupied on the beach-house road trip, the assistant suggested soft, teething, sensory, and rattling toys; stuffed animals attached to the car seat; mirrors; soothing music, nursery rhymes, white noise, and children's audiobooks; baby-safe window shades, mobiles, black-and-white cards; interactive games such as peek-a-boo and pat-a-cake; feeding as needed; and regular stops, diaper supplies, comfortable layered clothing, and spare clothes, bibs, and burp cloths.",
+        "created_at": "2026-11-25T13:28:06.976753+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 42,
+        "score": 0.5832498789679177,
+        "text": "For holiday gifts, the assistant suggested bookworm options including a bestselling novel or nonfiction book ($15–$30), book light or illuminated bookmark ($15–$25), or bookstore or online retailer gift card ($20–$50); homebody ideas included a scented candle or essential oil diffuser ($20–$35), throw blanket or plush socks ($20–$30), or unique mug ($15–$25).",
+        "created_at": "2026-11-25T14:57:08.452567+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 43,
+        "score": 0.5812602796838987,
+        "text": "User plans to write a concise, engaging script for a YouTube video about lessons learned from favorite books and how those lessons helped professionally, tailored to a LinkedIn audience; user may also share the video on LinkedIn to reach a broader audience.",
+        "created_at": "2026-11-25T14:54:25.251731+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 44,
+        "score": 0.5777973013989761,
+        "text": "In comparing the LaCie Rugged SSD and G-Technology G-Drive with the Western Digital My Book and Seagate Backup Plus, the assistant characterized the LaCie SSD and G-Drive as faster and generally more expensive, the LaCie as the most suitable for rugged outdoor use, and the My Book as offering higher capacity options, up to 16TB. The assistant noted the G-Drive’s Thunderbolt 3 interface versus the My Book and Backup Plus’s USB 3.0.",
+        "created_at": "2026-11-25T14:27:11.855048+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 45,
+        "score": 0.5772915784463037,
+        "text": "The assistant said “Illuminated Odyssey” was scheduled to run March 12–April 15, with extended weekend hours; tickets could be bought online or at the door, and advance booking was recommended. Luminarium Studio was described as wheelchair accessible with accessible restrooms and nearby parking; non-flash personal photography was allowed, while tripods and commercial photography required permission.",
+        "created_at": "2026-11-25T13:40:44.662454+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 46,
+        "score": 0.5718633783708317,
+        "text": "User is considering creating a YouTube video about their favorite books and sharing it on LinkedIn.",
+        "created_at": "2026-11-25T14:53:17.776831+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 47,
+        "score": 0.5710423640544428,
+        "text": "User is considering rearranging the bookshelf in the living room again, although they realized they reorganized it not too long ago.",
+        "created_at": "2026-11-25T14:05:49.601753+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 48,
+        "score": 0.5585543105690537,
+        "text": "User is still deciding between the Western Digital My Book and Seagate Backup Plus for backing up photography files and wants to compare the two drives.",
+        "created_at": "2026-11-25T14:26:46.800928+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 49,
+        "score": 0.5571661578855219,
+        "text": "User is looking for gifts for their nieces and nephews; suggested options included washable markers, coloring books, paint-by-numbers kits, board games, puzzles, cards, children's book series such as 'Diary of a Wimpy Kid' or 'Harry Potter,' craft kits, outdoor toys, kid-friendly tech, and subscription boxes such as Kiwi Crate or Cricket Crate.",
+        "created_at": "2026-11-25T14:57:49.172543+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 50,
+        "score": 0.5550056127634828,
+        "text": "The assistant compared the Western Digital My Book as a book-style drive available from 2TB to 16TB, with two USB 3.0 ports, speeds up to 5 Gb/s, 256-bit AES hardware encryption, password protection, and WD backup software. Seagate Backup Plus was described as a sleeker metal-enclosure drive available from 1TB to 5TB, with one USB 3.0 port, speeds up to 5 Gb/s, similar encryption and password protection, Seagate Dashboard software, and a generally lower price at smaller capacities; both were described as compatible with Windows and macOS.",
+        "created_at": "2026-11-25T14:26:46.807276+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 51,
+        "score": 0.5439525084404813,
+        "text": "For User's mostly beginner photographer friends, the assistant suggested photography basics books or online courses, creative starburst or heart-shaped filters, phone-camera lenses or phone tripods, photography-themed mugs, T-shirts, or tote bags, gift cards to B&H Photo or Amazon, and practice kits with props and backdrops.",
+        "created_at": "2026-11-25T14:58:40.826617+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 52,
+        "score": 0.542606369435614,
+        "text": "User was given gift ideas for friends who enjoy photography, including a lens-cleaning kit, remote shutter release, camera strap, polarizing or neutral-density filters, photography books, portable photo printer, camera-phone case, camera power bank, online photography courses, themed merchandise, and gift cards to B&H Photo or Amazon.",
+        "created_at": "2026-11-25T14:57:49.176870+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 53,
+        "score": 0.5344304953552558,
+        "text": "User is still considering the Western Digital My Book and Seagate Backup Plus for photo backups and is also exploring the LaCie Rugged SSD and G-Technology G-Drive as alternatives.",
+        "created_at": "2026-11-25T14:27:11.841094+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 54,
+        "score": 0.5257788168221756,
+        "text": "For User's nieces and nephews aged 5–12, the assistant suggested washable markers, colored pencils, or paint-by-numbers kits; costumes such as superhero capes or princess tiaras; 'Diary of a Wimpy Kid' or 'Captain Underpants' books; LEGO, Magna-Tiles, or bird-feeder kits; balls, sidewalk chalk, or scooters; kid-friendly tech; and Kiwi Crate or Cricket Crate subscriptions.",
+        "created_at": "2026-11-25T14:58:40.822738+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 55,
+        "score": 0.5055499206076568,
+        "text": "The assistant advised that a favorite-books video may be less effective on LinkedIn unless it connects to the user's profession, industry, skills, or professional development. Suggested focusing on lessons learned, using a LinkedIn article or post instead, and sharing the video on YouTube, a personal blog, Twitter, Instagram, or Facebook.",
+        "created_at": "2026-11-25T14:53:17.780863+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 56,
+        "score": 0.47243936375190654,
+        "text": "User was advised that reorganizing a bookshelf or other areas every 3–6 months can help maintain order, while more substantial redecorating—such as painting, changing furniture, or updating a color scheme—might be done every 1–2 years. The assistant also recommended making changes when the space no longer meets the user's needs or feels uninspiring, rather than following a fixed schedule.",
+        "created_at": "2026-11-25T14:05:49.606257+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 57,
+        "score": 0.4694680667527006,
+        "text": "User was advised that dermal fillers may need repeat treatments as they break down, with maintenance timing depending on the filler, treated area, and individual factors. The assistant stated that calcium-based Radiesse may last 12–18 months and Sculptra may last 2 years or more.",
+        "created_at": "2026-11-25T15:18:36.958540+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 58,
+        "score": 0.4680542529848043,
+        "text": "For selecting an external photo-backup drive, the assistant recommended assessing capacity (ideally 2–3 times current storage needs), HDD versus SSD, compatible interface, transfer speed, portability, durability, power, operating-system compatibility, warranty, and budget. Suggested brands and models included Western Digital My Passport and My Book, Seagate Backup Plus and its 8TB desktop drive, LaCie Rugged SSD and 2big Dock, G-Technology G-Drive and G-RAID, and Samsung Portable SSD T5 and 860 EVO.",
+        "created_at": "2026-11-25T14:26:09.865622+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 59,
+        "score": 0.40916134600000004,
+        "text": "User is planning a family trip to Hawaii in June 2027 and is comparing hotel accommodation options in Waikiki while looking for good deals.",
+        "created_at": "2026-11-25T14:09:19.142289+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 60,
+        "score": 0.39917026070866146,
+        "text": "User is considering Waikiki hotel rooms with separate living areas for the family trip with children, motivated in part by a Midtown hotel stay in New York City in early March 2026 where a small living area made it convenient to relax and catch up on work.",
+        "created_at": "2026-11-25T14:11:29.715954+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 61,
+        "score": 0.37306964799200804,
+        "text": "User is planning a family summer vacation and is looking for a beach-house rental; this continues the previously noted plan for a family beach-house trip.",
+        "created_at": "2026-11-25T13:27:54.096365+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 62,
+        "score": 0.3718456690943756,
+        "text": "User is planning a trip to Seattle in December 2026 and wants to pack efficiently with essential travel accessories.",
+        "created_at": "2026-11-25T14:38:48.849305+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 63,
+        "score": 0.34671809152428146,
+        "text": "For the Waikiki family hotel search, the assistant suggested that a separate living area may be worthwhile for young children, stays longer than 5–7 days, or special space needs; a standard room with two queen beds may suffice for older children, short stays, or budget-conscious travel. Suggested suite options included Waikiki Beach Marriott Resort & Spa, Hyatt Regency Waikiki Beach Resort & Spa, and The Modern Honolulu.",
+        "created_at": "2026-11-25T14:10:23.389841+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 64,
+        "score": 0.34262829712687315,
+        "text": "For User's Bay Area trip, the assistant also recommended driving to Napa Valley and towns including St. Helena and Calistoga; Skyline Boulevard (Hwy 35) through the Santa Cruz Mountains, with possible stops at Wunderlich County Park or Thomas Fogarty Winery; and Mount Tamalpais State Park. The assistant advised checking road conditions, traffic, and parking before driving.",
+        "created_at": "2026-11-25T15:06:45.836805+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 65,
+        "score": 0.3374226395242815,
+        "text": "For the family's Waikiki hotel search, the assistant additionally suggested Outrigger Reef on the Beach, which offers rooms with separate living areas, sofa beds, and private balconies; the assistant also advised checking the specific room category to confirm its layout and amenities.",
+        "created_at": "2026-11-25T14:11:29.719236+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 66,
+        "score": 0.33517931595219125,
+        "text": "User brought a laptop, tablet, portable charger, and camera on a trip to Chicago in October 2026, and realized afterward that the tablet could probably have been left behind. This reflects User's effort to pack more lightly and avoid bringing unnecessary electronics.",
+        "created_at": "2026-11-25T14:39:45.014552+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 67,
+        "score": 0.3342127116363637,
+        "text": "For the family’s planned Waikiki trip, User is considering whether to pay extra for a hotel room with a separate living area or choose a standard room with two queen beds for the family and children.",
+        "created_at": "2026-11-25T14:10:23.385263+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 68,
+        "score": 0.33346431,
+        "text": "To track User's expenses, the assistant recommended gathering receipts, bank and credit-card statements, and remembered transactions; recording each transaction's date, category, description, and amount; and grouping spending into housing, food, transportation, insurance, debt repayment, entertainment, clothing, health and wellness, gifts, and miscellaneous.",
+        "created_at": "2026-11-25T13:21:19.006861+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 69,
+        "score": 0.32693821963636366,
+        "text": "User is considering inviting their sister on the planned family beach trip; they had a rough patch a few weeks before November 25, 2026, but have since reconciled. User is unsure whether to invite her now or wait until the relationship feels more settled.",
+        "created_at": "2026-11-25T13:28:43.179743+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 70,
+        "score": 0.32553740780876494,
+        "text": "For finding family-friendly restaurants or cafes near the beach house, the assistant suggested checking Yelp, TripAdvisor, or Google Reviews; local social media groups and food or travel blogs; asking the beach-house owners or neighbors; and contacting the local tourism board or visitor's center.",
+        "created_at": "2026-11-25T13:13:51.200762+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 71,
+        "score": 0.3238421203861004,
+        "text": "User is planning a family trip to a beach house for the summer and is looking for fun activities to do there.",
+        "created_at": "2026-11-25T13:12:46.405032+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 72,
+        "score": 0.32252348691308697,
+        "text": "User was advised to use Zoom, Skype, or FaceTime for the video call with their cousins, account for the time difference with California, choose a time that works for everyone and send reminders, and test the internet connection and video platform beforehand.",
+        "created_at": "2026-11-25T13:30:14.952483+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 73,
+        "score": 0.3213662690943756,
+        "text": "User enjoyed exploring Millennium Park in Chicago, taking in the city's vibrant atmosphere and architecture, and trying local food such as deep-dish pizza. Lugging multiple electronics on the trip was a hassle, so User plans to be more mindful about what to pack for Seattle.",
+        "created_at": "2026-11-25T14:40:02.936981+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 74,
+        "score": 0.3213483330943756,
+        "text": "For User's planned Seattle trip, the assistant suggested leaving the laptop behind if it is not needed for work or other essential tasks and traveling with just a phone and portable charger to reduce luggage and avoid carrying multiple devices.",
+        "created_at": "2026-11-25T14:39:45.017549+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 75,
+        "score": 0.31990080363636364,
+        "text": "User thinks their niece would especially enjoy beach games and building sandcastles during the planned family beach-house trip.",
+        "created_at": "2026-11-25T13:13:02.096740+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 76,
+        "score": 0.31858890000000006,
+        "text": "Around mid-October 2026, User drove about two hours from their hometown to help their sister move into a new apartment. They spent the day packing and unpacking, then ordered pizza and watched a movie; on the drive home, User had to detour because a landslide caused a road closure.",
+        "created_at": "2026-11-25T15:07:11.780352+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 77,
+        "score": 0.3168358290943756,
+        "text": "For Seattle’s rainy weather, User suggested adding a waterproof or water-resistant backpack or daypack, a compact umbrella that can withstand strong winds, a warm beanie or hat, and waterproof or water-resistant gloves to the packing list.",
+        "created_at": "2026-11-25T14:41:55.710527+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 78,
+        "score": 0.3157147013146854,
+        "text": "While comparing Waikiki hotels for the family’s Hawaii trip, User has been reading reviews on TripAdvisor and narrowed the options to a few hotels. User is considering whether free hotel breakfast would be beneficial while traveling with children.",
+        "created_at": "2026-11-25T14:09:55.637382+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 79,
+        "score": 0.315595808,
+        "text": "User requests that the assistant ask clarifying questions before giving advice, to better understand the request.",
+        "created_at": "2026-11-25T14:32:00.012762+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 80,
+        "score": 0.31371955324675327,
+        "text": "User enjoyed the “Street Photography” exhibition at the Photography Museum and spent about 2 hours there on March 14; the user clarified that this visit was not in February.",
+        "created_at": "2026-11-25T13:41:25.179844+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 81,
+        "score": 0.3131326,
+        "text": "User has decided to invite their sister on the planned beach trip because they have reconciled after an argument on a Sunday morning around November 1, 2026, and User sees the trip as an opportunity to spend quality time together.",
+        "created_at": "2026-11-25T13:29:22.559391+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 82,
+        "score": 0.309111668,
+        "text": "The assistant advised User to review bank statements and credit-card bills for subscriptions and recurring payments, include those costs in the budget, and consider canceling unnecessary subscriptions; it named Mint, You Need a Budget (YNAB), and Personal Capital as possible budgeting apps.",
+        "created_at": "2026-11-25T13:22:20.706815+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 83,
+        "score": 0.3084766690943756,
+        "text": "For User's Seattle trip, the assistant recommended a reusable water bottle; an umbrella or rain jacket; a power bank; comfortable, waterproof walking shoes; a travel adapter or converter if needed; a lightweight, water-resistant bag; travel-sized toiletries and medications; earplugs and an eye mask if User is a light sleeper; a camera and charger; and travel documents with digital copies. The assistant also suggested checking the forecast before departure.",
+        "created_at": "2026-11-25T14:38:48.857098+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 84,
+        "score": 0.3057091003861004,
+        "text": "User's family usually has a 2-hour drive to the beach house, and User wants to keep their niece entertained and prevent her from getting bored during the ride.",
+        "created_at": "2026-11-25T13:13:02.099981+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 85,
+        "score": 0.3042812083861004,
+        "text": "User's family usually likes to eat breakfast or lunch out at least once during their summer beach-house trip and is interested in family-friendly restaurants or cafes near the beach house.",
+        "created_at": "2026-11-25T13:13:51.197088+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 86,
+        "score": 0.30427400000000004,
+        "text": "User ordered a new Manfrotto BeFree tripod online on February 1, 2026, and is excited to try it with a Canon EF 24-70mm f/2.8L II USM lens.",
+        "created_at": "2026-11-25T14:24:32.415168+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 87,
+        "score": 0.30246499152047956,
+        "text": "User decided to start a business on January 15 (year not specified) and described the following weeks as a whirlwind of planning and research. User is setting up an online store called GreenEarth Co. and working on a business plan.",
+        "created_at": "2026-11-25T14:35:32.954123+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 88,
+        "score": 0.30206541600000003,
+        "text": "User is seeking preparation tips for a multi-day backpacking trip in the mountains, suggesting they are considering or planning this kind of trip.",
+        "created_at": "2026-11-25T13:17:23.507018+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 89,
+        "score": 0.302046826,
+        "text": "User wants an email aimed at an executive buyer that is designed to secure a meeting, with an engaging subject-line hook and Tomorrow.io’s value for weather-related operational decisions in mind. The user wants to trigger the writing by sending Target (name), Position (role), Company, and Industry, with optional Tone and Specific Focus details.",
+        "created_at": "2026-11-25T15:27:01.964229+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 90,
+        "score": 0.3014266,
+        "text": "The assistant suggested IHOP, Denny's, Panera Bread, Jason's Deli, and The Breakfast Club as family-friendly restaurant chains that may have locations near beach towns, and advised checking menus and hours before visiting.",
+        "created_at": "2026-11-25T13:13:51.203918+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 91,
+        "score": 0.30138643200000004,
+        "text": "User plans to name the university alumni Slack group “The [University Name] Community” because it is simple and conveys community and connection among alumni; User will check username availability before finalizing the name.",
+        "created_at": "2026-11-25T15:03:41.723771+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 92,
+        "score": 0.3013336738226883,
+        "text": "User plans to check Walmart’s website and app for deals on household essentials bundles.",
+        "created_at": "2026-11-25T13:36:31.602009+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 93,
+        "score": 0.3006672525984252,
+        "text": "For User's planned Haight-Ashbury visit, the assistant recommended Zuni Cafe for brick-oven roasted chicken and Mediterranean-inspired food; The Pork Store Cafe for breakfast and brunch; Nopalito for Mexican food; The Alembic and Magnolia Gastropub for gastropub fare and drinks; The Pork Store BBQ for smoked meats; and Cafe Cole for coffee, sandwiches, salads, and baked goods.",
+        "created_at": "2026-11-25T15:04:12.202164+00:00",
+        "is_evidence": true
+      },
+      {
+        "rank": 94,
+        "score": 0.2962955063464567,
+        "text": "User has been trying to increase engagement on Facebook and posted 8 updates in the two weeks before November 25, 2026: 3 photos, 2 videos, and 3 links. The most popular post was a picture of User’s cat, which received 52 likes and 4 comments.",
+        "created_at": "2026-11-25T14:52:38.647526+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 95,
+        "score": 0.293879612,
+        "text": "User plans to try the one-pot pasta recipe during the week of November 23–29, 2026, and has been trying to cook at home most nights while ordering takeout or eating out on Fridays.",
+        "created_at": "2026-11-25T14:19:29.733002+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 96,
+        "score": 0.29333607952428153,
+        "text": "For the Waikiki hotel search, the assistant named Outrigger Reef on the Beach and Aston Waikiki Beach Hotel as having rooms with kitchenettes, and Waikiki Beachside Hostel as offering kitchenettes; Ilikai Hotel & Luxury Suites was described as having suites with full kitchens. The assistant advised confirming amenities for the specific room category directly with the hotel.",
+        "created_at": "2026-11-25T14:11:49.327552+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 97,
+        "score": 0.29287947000000003,
+        "text": "User is considering joining a local model-building club or an online community to connect with other enthusiasts, share tips, and learn from their experiences.",
+        "created_at": "2026-11-25T13:19:52.732404+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 98,
+        "score": 0.292422052,
+        "text": "For User's Haight-Ashbury stay, the assistant recommended Zoe's Cafe and Foreign Cinema for breakfast or brunch; Coffee to the People, The Haight Street Coffee Shop, and Ritual Coffee Roasters for coffee; Amoeba Music; the Red Victorian Bed & Breakfast and its gardens; and Golden Gate Park, including the de Young Museum and California Academy of Sciences.",
+        "created_at": "2026-11-25T15:14:47.434196+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 99,
+        "score": 0.2916540795242815,
+        "text": "For the family’s Waikiki hotel search, the assistant recommended considering free breakfast for convenience, cost savings, and kid-friendly options, while checking food variety, breakfast hours, crowding, and family amenities. Specific suggested hotels were Aston Waikiki Beach Hotel, Hyatt Place Waikiki, and Embassy Suites by Hilton Waikiki Beach Walk.",
+        "created_at": "2026-11-25T14:09:55.641201+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 100,
+        "score": 0.2915367123861004,
+        "text": "For entertaining User's niece on the 2-hour drive to the beach house, the assistant suggested audiobooks or kid-friendly podcasts, music and sing-alongs, games such as I Spy and road-trip bingo, travel-sized toys and puzzles, snacks, movies with headphones, regular rest stops, collaborative storytelling, and a few surprise activities.",
+        "created_at": "2026-11-25T13:13:02.104370+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 101,
+        "score": 0.2908506770943756,
+        "text": "For User's Seattle trip, the assistant recommended non-perishable, low-mess snacks: nuts and seeds (including almonds, cashews, pumpkin seeds, or trail mix), dried apricots, cranberries or raisins, Clif Bars, granola or protein bars, beef, turkey or chicken jerky, crackers with individual peanut-butter packets, instant oatmeal, dark chocolate, and individual tea or instant-coffee packets. The assistant also suggested airtight containers or zip-top bags and mentioned dried cranberries or smoked-salmon jerky as Pacific Northwest options.",
+        "created_at": "2026-11-25T14:40:02.942647+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 102,
+        "score": 0.29039799563636365,
+        "text": "For the family’s planned Waikiki trip with children, the assistant advised that a hotel kitchen or kitchenette may save money and make meals and snacks more flexible and convenient, particularly for long stays, young children, or dietary needs. The assistant noted possible drawbacks including limited cooking facilities and storage, plus cleanup responsibilities.",
+        "created_at": "2026-11-25T14:11:49.322976+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 103,
+        "score": 0.28950959200000004,
+        "text": "User bought an Olympus OM-10 SLR camera at an estate sale on November 25, 2026, for $50 and considers it a steal.",
+        "created_at": "2026-11-25T13:31:16.849513+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 104,
+        "score": 0.28933488799999996,
+        "text": "User likes the idea of using a zone system to organize their office and has been meaning to get a new desk lamp.",
+        "created_at": "2026-11-25T14:05:29.382793+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 105,
+        "score": 0.2890533698226883,
+        "text": "On Sunday, November 22, 2026, User used a 20% off coupon on a $60 Walmart bill and saved $12.",
+        "created_at": "2026-11-25T13:33:04.993806+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 106,
+        "score": 0.2890380138226883,
+        "text": "The assistant suggested checking whether sales tax discounts or cashback rewards are available locally when shopping for Walmart household essentials.",
+        "created_at": "2026-11-25T13:37:11.438319+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 107,
+        "score": 0.28800334000000005,
+        "text": "For customizable closet storage that can be paired with bins, the assistant suggested shelving systems from ClosetMaid, Seville Classics, and Rubbermaid, and advised measuring the closet and considering specific storage needs before choosing.",
+        "created_at": "2026-11-25T13:55:41.270319+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 108,
+        "score": 0.2878274,
+        "text": "User finds the speed and volume of news on Twitter overwhelming at times, despite how quickly news travels there.",
+        "created_at": "2026-11-25T15:31:11.324848+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 109,
+        "score": 0.28742067382268827,
+        "text": "User is considering buying shampoo and conditioner during a Walmart trip and wants to find good deals on them.",
+        "created_at": "2026-11-25T13:37:24.332283+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 110,
+        "score": 0.28687577382268825,
+        "text": "Because the assistant could not check Walmart's current sales, it recommended checking Walmart.com’s Weekly Ad or Rollback section, searching for household essentials bundles, using the Walmart app, or asking a store associate about toilet paper and paper towel promotions.",
+        "created_at": "2026-11-25T13:35:07.139155+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 111,
+        "score": 0.286312092,
+        "text": "User attended the “Art After Dark” event at the Modern Art Museum downtown on November 25, 2026, and was really impressed by a new interactive light sculpture installation.",
+        "created_at": "2026-11-25T13:37:38.068493+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 112,
+        "score": 0.28620008688511495,
+        "text": "The assistant stated that the Modern Art Museum of Fort Worth offers a mobile app called “Modern Art Museum of Fort Worth,” with interactive gallery maps, audio and video artwork commentary, artist interviews, behind-the-scenes stories, and information about the permanent collection and special exhibitions. The assistant also said exhibition-specific audio guides are available through the app or a separate device at the museum.",
+        "created_at": "2026-11-25T15:11:15.532177+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 113,
+        "score": 0.286022424,
+        "text": "The assistant provided biographical information about Maya Angelou: she was born April 4, 1928, in St. Louis, Missouri, grew up mainly in Stamps, Arkansas, and was sent there with her brother to live with their grandmother after her parents divorced. The assistant described her childhood sexual abuse and subsequent years without speaking, her work as a dancer, singer, actor, writer, and activist, her autobiography 'I Know Why the Caged Bird Sings,' and her death in Winston-Salem on May 28, 2014, at age 86.",
+        "created_at": "2026-11-25T14:50:29.887421+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 114,
+        "score": 0.285183484,
+        "text": "User was advised that an 18–55mm kit lens may have broad appeal but is common, so resale prices can be low; an approximate resale range is 20%–50% of its original retail price depending on condition and age. Suggested selling through eBay, Craigslist, Facebook Marketplace, photography forums, local camera stores, or trade-in programs, after checking comparable listings and documenting the lens’s condition.",
+        "created_at": "2026-11-25T13:23:58.502994+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 115,
+        "score": 0.2842985138226883,
+        "text": "For shampoo and conditioner deals at Walmart, the assistant recommended checking Walmart’s website and app for sales, filtering by brand, price, and customer reviews, checking the personal-care aisle in store, or asking a store associate; the assistant noted it cannot access real-time promotions.",
+        "created_at": "2026-11-25T13:37:24.336076+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 116,
+        "score": 0.28417509,
+        "text": "User is setting up a business and wants help creating a content calendar to plan and schedule posts in advance for their social media profiles.",
+        "created_at": "2026-11-25T14:35:14.009950+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 117,
+        "score": 0.2833986858226883,
+        "text": "User hopes to find a good deal on a Walmart household essentials bundle and stack it with a digital coupon or loyalty reward, aiming to save more than the $12 saved with a 20% coupon on the previous Sunday.",
+        "created_at": "2026-11-25T13:37:11.436045+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 118,
+        "score": 0.28337306782817184,
+        "text": "User finds Brunel's impact on engineering and transportation impressive and wonders what innovations may emerge in the future.",
+        "created_at": "2026-11-25T15:08:20.810638+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 119,
+        "score": 0.2829398428451549,
+        "text": "To identify the Berlin artists from the tour, the assistant suggested contacting the Modern Art Museum’s education department or visitor services, checking the museum website for past tour information, or reaching out to Rachel directly if User has her contact details.",
+        "created_at": "2026-11-25T15:10:45.814821+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 120,
+        "score": 0.2824328278121878,
+        "text": "User is interested in visiting a Natural History Museum soon and wants to learn more about its dinosaur exhibit, but has not specified which museum.",
+        "created_at": "2026-11-25T15:12:07.591780+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 121,
+        "score": 0.2821435982577423,
+        "text": "User is interested in whether Michigan Ross Consulting Club (MRCC) projects are primarily local to Ann Arbor and Detroit or also serve companies nationally and internationally, and in which industries the club focuses.",
+        "created_at": "2026-11-25T14:30:03.473109+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 122,
+        "score": 0.282044348,
+        "text": "User is planning gifts for the upcoming holidays and wants ideas in the $20–$50 range to be more budget-friendly after spending around $120 on gifts in October 2026.",
+        "created_at": "2026-11-25T14:57:08.443642+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 123,
+        "score": 0.28199058800000004,
+        "text": "To identify the artists and works featured in the user's Modern Art Museum guided tour, the assistant asked for the tour title or theme, approximate date, remembered artists or works, or distinctive artwork features; it also suggested contacting the museum directly for details.",
+        "created_at": "2026-11-25T15:10:05.958338+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 124,
+        "score": 0.28117362,
+        "text": "While helping User review spending, the assistant suggested watching for marketing emails that may trigger impulse purchases and making intentional purchasing decisions rather than buying things only because they are on sale.",
+        "created_at": "2026-11-25T13:21:48.814538+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 125,
+        "score": 0.2810220733864542,
+        "text": "User is a salesperson at Tomorrow.io, an innovative weather company that helps businesses make better-informed decisions about weather and its effects on operations.",
+        "created_at": "2026-11-25T15:27:01.960082+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 126,
+        "score": 0.28092518,
+        "text": "User is setting up a product photography studio in their home office for their store and is unsure whether the setup is right.",
+        "created_at": "2026-11-25T14:35:53.700326+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 127,
+        "score": 0.280487611187251,
+        "text": "User thinks their niece would especially enjoy Goldfish crackers and trail mix as easy-to-pack road-trip snacks.",
+        "created_at": "2026-11-25T13:13:51.194212+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 128,
+        "score": 0.2790808830916335,
+        "text": "User became an admin of the “Foodie Friends” WhatsApp group on November 25, 2026, and is excited to share new recipes with the group.",
+        "created_at": "2026-11-25T15:00:33.028334+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 129,
+        "score": 0.27795315351394423,
+        "text": "User set up a new email address on February 12, 2026, and wants to transfer email subscriptions and contacts from the old address but is unsure where to begin.",
+        "created_at": "2026-11-25T15:22:58.251083+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 130,
+        "score": 0.2777158610943756,
+        "text": "For packing clothes efficiently for Seattle’s rainy weather, the assistant recommended layering, water-repellent fabrics, and a lightweight waterproof or water-resistant hooded jacket; choosing multipurpose items; rolling clothes; packing only essentials; and using packing cubes. The suggested list included 3–4 tops, 2–3 bottoms, optional dresses or skirts, a jacket, a scarf, undergarments and socks, comfortable walking shoes, optional slippers, and a quick-drying towel.",
+        "created_at": "2026-11-25T14:41:24.377626+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 131,
+        "score": 0.2765808614585415,
+        "text": "User purchased a 50mm prime lens on June 15, 2026, and has been enjoying it. User is considering selling the old 18–55mm kit lens, whose autofocus has been acting up.",
+        "created_at": "2026-11-25T13:24:19.327556+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 132,
+        "score": 0.275469812,
+        "text": "Because The Dreams’ touring schedule could not be verified in real time, the assistant suggested checking the group’s official website and social media, as well as ticketing sites and music-event blogs, for upcoming performances and tour dates.",
+        "created_at": "2026-11-25T13:58:49.693713+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 133,
+        "score": 0.27490759484515487,
+        "text": "User’s guided tour at the Modern Art Museum was led by Rachel and focused on the contemporary section of the collection. Rachel mentioned some new artists from Berlin, but User cannot remember their names.",
+        "created_at": "2026-11-25T15:10:45.811538+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 134,
+        "score": 0.2746781426932271,
+        "text": "User is planning to visit the Modern Art Museum again soon and recently attended a guided tour there focused on a specific section of the museum’s collection, which they found interesting.",
+        "created_at": "2026-11-25T15:09:28.818729+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 135,
+        "score": 0.27462826768031967,
+        "text": "For the beach trip with User's sister, the assistant suggested planning the itinerary together, respecting each other's need for space, staying flexible, and focusing on enjoying each other's company and making positive memories.",
+        "created_at": "2026-11-25T13:29:22.562280+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 136,
+        "score": 0.27361498781218785,
+        "text": "User visited the Natural History Museum with their family on Sunday, November 1, 2026, spent around four hours there, and saw the new dinosaur exhibit, which they found amazing.",
+        "created_at": "2026-11-25T15:13:10.918413+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 137,
+        "score": 0.2727275213676908,
+        "text": "User turned 32 in October 2026 and has been bothered by recently noticing wrinkles around their eyes. User is exploring Botox and other non-invasive procedures to reduce wrinkles.",
+        "created_at": "2026-11-25T15:17:18.342265+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 138,
+        "score": 0.272386488,
+        "text": "To manage the email-address transition, User was advised to work through subscriptions and contacts gradually, keep a record of services updated, and update the email address in any password manager so password-reset messages and notifications reach the right account.",
+        "created_at": "2026-11-25T15:22:58.257312+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 139,
+        "score": 0.27126954799999997,
+        "text": "For tracking online purchases, the assistant recommended saving digital receipts and order confirmations, using email filters or screenshots to organize them, and requesting a receipt from the retailer if needed. The assistant also suggested purchase notifications, receipt apps such as Shoeboxed, Expensify, and Neat, and price-history extensions such as PriceZombie and CamelCamelCamel.",
+        "created_at": "2026-11-25T13:22:52.450615+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 140,
+        "score": 0.271177112,
+        "text": "User plans to check the IPMS website for a nearby local chapter to meet other modelers and learn from their experiences. User is considering entering a model contest and sees contest eligibility through IPMS as a bonus.",
+        "created_at": "2026-11-25T13:20:43.535474+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 141,
+        "score": 0.271000098,
+        "text": "User was told that the University of [City] Art and Technology Department may host “Tech Noir,” a student showcase featuring interactive installations, including light sculptures, April 28–30. The assistant advised verifying event dates and details with the organizers.",
+        "created_at": "2026-11-25T13:39:12.315266+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 142,
+        "score": 0.2705289591328671,
+        "text": "For Sean Horman at CVS, the assistant drafted a Tomorrow.io sales email with the subject “[Urgent]: Protect Your Business from Unpredictable Weather Impacts.” It positioned real-time weather intelligence and predictions as a way to prepare for operational disruptions and support enterprise resiliency, and asked to schedule a demo the following week.",
+        "created_at": "2026-11-25T15:27:20.330289+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 143,
+        "score": 0.269188402,
+        "text": "User asked about the parts of an e-commerce business, specifically mentioning marketing and analytics, indicating interest in understanding its business functions.",
+        "created_at": "2026-11-25T14:20:54.090626+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 144,
+        "score": 0.26918491600000005,
+        "text": "User plans to track online expenses using a combination of digital receipts, bank statements, and a budgeting app.",
+        "created_at": "2026-11-25T13:23:01.557651+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 145,
+        "score": 0.26913647152047954,
+        "text": "User asked what components make up an e-commerce technology stack, indicating interest in understanding the technologies used to build and operate online stores.",
+        "created_at": "2026-11-25T14:20:06.886989+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 146,
+        "score": 0.26878758,
+        "text": "For User's niece to enjoy during the car ride to the beach house, the assistant recommended the podcasts 'Sesame Street Podcast,' 'Wow in the World,' 'Brains On!,' 'Story Pirates,' 'Tumble Science Podcast for Kids,' 'But Why: A Podcast for Curious Kids,' and 'Circle Round'; audiobook options included 'The Magic Tree House,' 'The Mouse and the Motorcycle,' 'Charlotte’s Web,' 'The Lion, the Witch, and the Wardrobe,' 'Zoey and Sassafras,' 'The Boxcar Children,' and 'The Little House in the Big Woods.' Suggested sources included Apple Podcasts, Spotify, Audible, Libro.fm, and local library digital collections.",
+        "created_at": "2026-11-25T13:13:18.825154+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 147,
+        "score": 0.268201352,
+        "text": "User feels Twitter makes breaking news so easy to access that they always know what is happening in the world.",
+        "created_at": "2026-11-25T15:30:45.663776+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 148,
+        "score": 0.2678897196803197,
+        "text": "User was advised to assess whether the relationship with their sister feels stable, consider unresolved tensions and expectations for the beach trip, and discuss expectations and boundaries openly before inviting her; waiting may be preferable if they are still rebuilding trust.",
+        "created_at": "2026-11-25T13:28:43.182878+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 149,
+        "score": 0.26726052524675326,
+        "text": "User is especially interested in street photography and found the “Street Photography” exhibition at the Photography Museum inspiring.",
+        "created_at": "2026-11-25T13:41:55.455134+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 150,
+        "score": 0.2669875822577423,
+        "text": "The assistant described MRCC as working with organizations ranging from startups to Fortune 500 companies, locally in Ann Arbor and Detroit as well as nationally and internationally. Examples provided included Ford, General Motors, Fiat Chrysler Automobiles, Google, Amazon, Microsoft, IBM, Henry Ford Health System, Michigan Medicine, Pfizer, Procter & Gamble, Kellogg's, Meijer, Bank of America, JPMorgan Chase, Charles Schwab, and startups connected with the University of Michigan's TechArb accelerator.",
+        "created_at": "2026-11-25T14:30:03.478348+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 151,
+        "score": 0.2663171317066403,
+        "text": "User has a Manfrotto BeFree tripod that has served them well, but its leg locks are showing wear and tear; User is considering upgrading to a Gitzo or Really Right Stuff (RRS) tripod.",
+        "created_at": "2026-11-25T13:25:00.449625+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 152,
+        "score": 0.26618288,
+        "text": "User was advised to update the email address individually with each subscription service and confirm changes through any verification email; export contacts from the old account as a CSV and import them into the new account, then update contacts as needed.",
+        "created_at": "2026-11-25T15:22:58.254179+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 153,
+        "score": 0.2652905388851149,
+        "text": "The assistant described the Modern Art Museum of Fort Worth’s contemporary collection as spanning works from the 1970s to the present and including painting, sculpture, photography, video, and installation art; named artists represented include Gerhard Richter, Ellsworth Kelly, Cy Twombly, Anselm Kiefer, and Yayoi Kusama.",
+        "created_at": "2026-11-25T15:09:28.822460+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 154,
+        "score": 0.26503975199999996,
+        "text": "For finding current museum exhibitions and events, the assistant recommended checking museum websites, signing up for newsletters, following museums on social media, consulting Eventbrite, Meetup, or local arts calendars, and asking locals or museum staff.",
+        "created_at": "2026-11-25T13:41:25.185171+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 155,
+        "score": 0.2645157633366634,
+        "text": "The assistant described Michigan Ross experiential opportunities as including the student-run Michigan Ross Consulting Club (MRCC), which partners with companies on projects; the 7-week Multidisciplinary Action Projects (MAP) consulting program; and the semester-long Ross Marketing Consulting Program (RMCP), where teams develop marketing strategies, conduct market research, and present recommendations to clients.",
+        "created_at": "2026-11-25T14:29:14.286756+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 156,
+        "score": 0.264445424,
+        "text": "The assistant noted that the Modern Art Museum’s contemporary exhibitions rotate regularly and recommended checking the museum’s website or information desk for what will be on display during the user’s visit.",
+        "created_at": "2026-11-25T15:09:28.825199+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 157,
+        "score": 0.26417114,
+        "text": "The assistant developed Ranger Captain Milo Alvarez as Superintendent Tara Singh’s assistant, responsible for commanding the current ranger shift and coordinating field operations. A mid-thirties former ranger from other colonies with an ecology and environmental-protection background, Milo is a competent, detail-oriented team player who works closely with the protagonists and mentors them with tactical and field-operation expertise.",
+        "created_at": "2026-11-25T14:46:21.166401+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 158,
+        "score": 0.2637356873339941,
+        "text": "User plans to try the previously suggested ways of promoting artwork and connecting with artists on Tumblr to see how they work out.",
+        "created_at": "2026-11-25T15:28:52.298712+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 159,
+        "score": 0.263012808,
+        "text": "User is considering part-time MBA programs at the University of Michigan Ross School of Business, Northwestern University Kellogg School of Management, and UC Berkeley Haas School of Business. User has worked at ABC Corporation for 5 years and is wondering whether that experience is sufficient.",
+        "created_at": "2026-11-25T14:28:18.265806+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 160,
+        "score": 0.262791218374502,
+        "text": "User plans to contact Rachel or the Modern Art Museum directly to learn more about the guided tour they attended.",
+        "created_at": "2026-11-25T15:11:15.527476+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 161,
+        "score": 0.2627451541992032,
+        "text": "User is thinking about organizing their closet further and recently got storage bins from Target, which have been very helpful for keeping clothes organized.",
+        "created_at": "2026-11-25T13:53:45.262421+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 162,
+        "score": 0.262217496,
+        "text": "User was told that Walmart digital coupons may be loaded through a Walmart account or app, and that Ibotta and Fetch Rewards offer cashback or points on Walmart purchases. The assistant also mentioned Walmart+ membership benefits and app Deals or Savings offers, advising the user to check terms for eligibility on household essentials bundles.",
+        "created_at": "2026-11-25T13:36:31.606039+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 163,
+        "score": 0.2620079807086614,
+        "text": "The assistant recommended street-photography-focused venues and events: Museum of Contemporary Photography (MoCP) in Chicago; Leica Gallery locations; The Photographers’ Gallery in London; Fotografiska in Stockholm and New York City; Les Rencontres d’Arles in Arles, France; Observe Collective online; the touring exhibition “Street Photography Now”; LensCulture’s Street Photography Awards; and the Miami Street Photography Festival.",
+        "created_at": "2026-11-25T13:41:55.461113+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 164,
+        "score": 0.261129928,
+        "text": "User is considering creating a blog for the GreenEarth Co. website to share tips and news about sustainable living.",
+        "created_at": "2026-11-25T14:37:07.654535+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 165,
+        "score": 0.261084432,
+        "text": "User sometimes has difficulty tracking online shopping expenses because they do not receive physical receipts and wants a reliable way to keep records.",
+        "created_at": "2026-11-25T13:22:52.446366+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 166,
+        "score": 0.26045966,
+        "text": "User is thinking about reorganizing their office area and wants suggestions for decluttering and optimizing the space.",
+        "created_at": "2026-11-25T14:04:46.446824+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 167,
+        "score": 0.26038410791208794,
+        "text": "User likes the idea of a customizable closet storage system and is evaluating whether Elfa can accommodate long, heavy items such as winter coats or luggage.",
+        "created_at": "2026-11-25T13:55:06.478191+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 168,
+        "score": 0.26030750199999997,
+        "text": "User was told that Maker’s Asylum may have an ongoing community project to create a large-scale interactive light installation for a local festival, with regular meetups where members can participate and learn.",
+        "created_at": "2026-11-25T13:39:12.312130+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 169,
+        "score": 0.260097476,
+        "text": "User is considering The Container Store’s Elfa closet system and is unsure whether its cost is worth the investment.",
+        "created_at": "2026-11-25T13:54:43.839840+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 170,
+        "score": 0.2598238786932271,
+        "text": "User is more interested in the guided tour they attended at the Modern Art Museum than the museum’s contemporary collection and wants to learn which artists and works were featured in the specific section covered by the tour.",
+        "created_at": "2026-11-25T15:10:05.954931+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 171,
+        "score": 0.2592761007086614,
+        "text": "The assistant provided biographical information about Langston Hughes: he was born February 1, 1902, in Joplin, Missouri, grew up mainly in Lawrence, Kansas, attended Columbia University but left before graduating, and became a leading Harlem Renaissance figure known for poetry, prose, and plays. The assistant also stated that Hughes was openly gay and died in New York City on May 22, 1967, at age 65, from complications after abdominal surgery.",
+        "created_at": "2026-11-25T14:50:29.881417+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 172,
+        "score": 0.25921436,
+        "text": "User plans to keep vintage and thrift stores in mind as possible places to find a suit similar to the navy blue suit bought from a local tailor for a friend's wedding.",
+        "created_at": "2026-11-25T15:06:14.100522+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 173,
+        "score": 0.2588403621347709,
+        "text": "User bought a new duvet cover around November 11, 2026, with a subtle floral pattern that they love; it has brightened the bedroom and made it feel calmer and more serene.",
+        "created_at": "2026-11-25T14:07:12.793257+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 174,
+        "score": 0.25877056400000004,
+        "text": "User pointed out that the previous explanation of nats did not use the Kullback–Leibler divergence equation, correcting the assistant’s earlier explanation.",
+        "created_at": "2026-11-25T13:16:48.001146+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 175,
+        "score": 0.258621488,
+        "text": "For photography-focused museums, the assistant recommended MoMA and the International Center of Photography in New York; the National Gallery of Art in Washington, D.C.; the Getty Museum in Los Angeles; the Victoria and Albert Museum in London; Musée d'Orsay in Paris; Deichtorhallen in Hamburg; Fotomuseum Winterthur in Switzerland; the Canadian Photography Institute in Ottawa; and the National Media Museum in Bradford, UK.",
+        "created_at": "2026-11-25T13:41:37.946943+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 176,
+        "score": 0.25848140387710605,
+        "text": "User plans to look more closely at Gitzo tripod heads to determine which best fits their needs, continuing their consideration of a Gitzo Systematic tripod.",
+        "created_at": "2026-11-25T13:26:46.297895+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 177,
+        "score": 0.25835792399999996,
+        "text": "User was recommended Reddit's r/ModelBuilding, Scalemates, Hyperscale, Model Mayhem, and Facebook groups such as Model Building Enthusiasts, Scale Modeling, and Model Cars as online model-building communities.",
+        "created_at": "2026-11-25T13:19:52.739357+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 178,
+        "score": 0.25833082038512867,
+        "text": "User likes mushrooms and is especially interested in the grilled Portobello mushroom and Oaxaca cheese filling for homemade tortillas, which User expects to be flavorful.",
+        "created_at": "2026-11-25T14:13:57.779085+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 179,
+        "score": 0.25657974713286713,
+        "text": "User is preparing an outreach email to Sean Horman, Enterprise Resiliency Manager at CVS, targeting CVS’s retail, logistics, and pharmaceutical operations.",
+        "created_at": "2026-11-25T15:27:20.326380+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 180,
+        "score": 0.2543664820539461,
+        "text": "To find upcoming street-photography events, the assistant suggested following institutions such as MoCP, Leica Gallery, The Photographers’ Gallery, and Fotografiska; joining street-photography communities; checking Photography Festival Directory, FestivalPHOTO, and PhotoFestivals; setting location-specific Google Alerts; and looking at local photography clubs, meetups, and workshops.",
+        "created_at": "2026-11-25T13:42:25.499436+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 181,
+        "score": 0.2543222683346613,
+        "text": "The assistant mentioned the Street Photography Festival, London Street Photography Festival, Miami Street Photography Festival, and Observe Collective’s online Street Photography Exhibition as possible events to watch for, while noting it could not verify current schedules in real time.",
+        "created_at": "2026-11-25T13:42:25.502770+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 182,
+        "score": 0.2541636981347709,
+        "text": "User is planning to visit art museums in the few weeks after November 25, 2026, and is looking for exhibitions or events worth attending.",
+        "created_at": "2026-11-25T13:41:25.182209+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 183,
+        "score": 0.25403311658536587,
+        "text": "User is considering creating a lead magnet for GreenEarth Co. to encourage people interested in sustainable living to sign up for the email newsletter.",
+        "created_at": "2026-11-25T14:38:21.122150+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 184,
+        "score": 0.253589976,
+        "text": "User was especially impressed that the new interactive light sculpture installation at the Modern Art Museum’s “Art After Dark” event responded to sound and movement.",
+        "created_at": "2026-11-25T13:37:58.152398+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 185,
+        "score": 0.2527473273339941,
+        "text": "User wants to use Tumblr to promote their artwork and connect with fellow artists.",
+        "created_at": "2026-11-25T15:27:36.669325+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 186,
+        "score": 0.2518785885853659,
+        "text": "User is experimenting with different lighting setups and backdrops for GreenEarth Co. product photography and feels they are getting the hang of it; they are also photographing products from different angles, following earlier suggestions.",
+        "created_at": "2026-11-25T14:36:24.412921+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 187,
+        "score": 0.25170565199999995,
+        "text": "To accompany an experience gift for User's nieces and nephews, the assistant suggested an inexpensive small item, with a possible budget of $5–$10. Ideas included a theme-related item, personalized keychain or magnet, puzzle or deck of cards, favorite treat or ice-cream-shop gift card, or a journal or scrapbook; examples included a stuffed animal or candy for an amusement park, washable markers for an art class, and a team sticker or foam finger for a sporting event.",
+        "created_at": "2026-11-25T14:59:28.461643+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 188,
+        "score": 0.251477192,
+        "text": "For keeping User’s living room tidy, the assistant recommended giving items designated homes, grouping similar objects, using a one-in-one-out rule, scheduling weekly 10–15-minute tidying sessions, using baskets or containers for small items, keeping surfaces clear, and designating a tray or dish as a landing spot for items to handle.",
+        "created_at": "2026-11-25T14:06:23.371129+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 189,
+        "score": 0.24940742370664024,
+        "text": "User is taking a closer look at Gitzo’s Systematic tripod series because they have heard it has a modular design and is durable, continuing their consideration of replacing the worn Manfrotto BeFree.",
+        "created_at": "2026-11-25T13:26:06.107848+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 190,
+        "score": 0.249096912,
+        "text": "User was given La Riojana Cooperative, a cooperative of small-scale grape growers in Argentina, as an example of transition to organic and Fairtrade practices. The transition was described as improving soil health, biodiversity, and water conservation while opening access to Fairtrade markets that increased incomes and improved living standards.",
+        "created_at": "2026-11-25T13:52:55.975264+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 191,
+        "score": 0.2488264873339941,
+        "text": "User is excited to begin promoting their artwork on Tumblr and other social media platforms and wants advice on handling negative feedback or criticism they may receive online.",
+        "created_at": "2026-11-25T15:29:52.018402+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 192,
+        "score": 0.2480168207804878,
+        "text": "The assistant said the Ross alumni network includes over 47,000 alumni worldwide and can provide marketing mentorship, job and internship leads, career connections, and access to industry events such as conferences, seminars, and workshops.",
+        "created_at": "2026-11-25T14:29:14.294758+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 193,
+        "score": 0.24769735762140738,
+        "text": "User is excited to try multiple exposures on the Olympus OM-10 for the first time and thinks the technique sounds fun; User asked how in-camera multiple exposures differ from double exposures.",
+        "created_at": "2026-11-25T13:32:24.958293+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 194,
+        "score": 0.24734749638247014,
+        "text": "User was advised to rely on trustworthy, verified news outlets rather than every tweet or sensational claim, and to consider context, history, and impact when interpreting stories.",
+        "created_at": "2026-11-25T15:31:24.193777+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 195,
+        "score": 0.24673335999999998,
+        "text": "User was advised to schedule social media posts with tools such as Hootsuite, Buffer, Sprout Social, Facebook's built-in scheduler, or TweetDeck; use analytics to find audience peak times; vary post formats; and leave room for timely content and audience engagement.",
+        "created_at": "2026-11-25T14:35:14.017178+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 196,
+        "score": 0.2464442905094905,
+        "text": "For User’s Walmart grocery list, the assistant suggested produce; milk, yogurt, cheese, and eggs; meat or fish; bread, pasta, rice, and oatmeal or cereal; pantry staples; beverages; snacks; personal-care items; and household essentials such as detergent, dish soap, trash bags, and cleaning supplies.",
+        "created_at": "2026-11-25T13:33:04.997730+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 197,
+        "score": 0.24608973560975608,
+        "text": "User is interested in what Langston Hughes’s and Maya Angelou’s poetry can reveal about the human condition.",
+        "created_at": "2026-11-25T14:46:37.599264+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 198,
+        "score": 0.245875894,
+        "text": "User was also encouraged to look for local meetups, Facebook groups, and online forums focused on interactive art, electronics, or maker communities, and was pointed to Instructables, Adafruit, and GitHub for DIY electronics, programming, and interactive-art resources.",
+        "created_at": "2026-11-25T13:37:58.162328+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 199,
+        "score": 0.24520780433166833,
+        "text": "For User’s 18–55mm kit lens with autofocus problems, the assistant estimated a resale price of 10%–20% of original retail if the issue is minor and the lens is otherwise in good condition, or 5%–10% if the issue is severe or there are other problems. The assistant recommended disclosing the fault, comparing similar listings, and considering repair, bundling, or donation.",
+        "created_at": "2026-11-25T13:24:19.332248+00:00",
+        "is_evidence": false
+      },
+      {
+        "rank": 200,
+        "score": 0.2442816556097561,
+        "text": "User said the assistant’s recitation of Maya Angelou’s “Still I Rise” was incredible and gave them chills; they asked to hear another poem, this time by Langston Hughes.",
+        "created_at": "2026-11-25T14:47:51.041478+00:00",
+        "is_evidence": false
+      }
+    ]
+  },
+  "answer_and_judge": {
+    "this_run_by_cutoff": {
+      "top_200": {
+        "verdict": "FAIL",
+        "answer": "You haven’t booked it yet as of May 21, 2023. You later book it about three months before your late-September 2026 stay—around June 2026 (roughly 37 months from now).",
+        "reason": "Generated answer: You haven’t booked it yet as of May 21, 2023. You later book it about three months before your late-September 2026 stay—around June 2026 (roughly 37 months from now)."
+      },
+      "top_50": {
+        "verdict": "FAIL",
+        "answer": "You haven’t booked it yet as of today (May 21, 2023). For that 2026 trip, you booked about three months before the late-September stay—around late June 2026, roughly 37 months from now.",
+        "reason": "Generated answer: You haven’t booked it yet as of today (May 21, 2023). For that 2026 trip, you booked about three months before the late-September stay—around late June 2026, roughly 37 months from now."
+      },
+      "top_20": {
+        "verdict": "FAIL",
+        "answer": "You haven’t booked it yet as of today (May 21, 2023).",
+        "reason": "Generated answer: You haven’t booked it yet as of today (May 21, 2023)."
+      },
+      "top_10": {
+        "verdict": "FAIL",
+        "answer": "You haven’t booked it yet. It’s about 37 months from now (around late June 2026).",
+        "reason": "Generated answer: You haven’t booked it yet. It’s about 37 months from now (around late June 2026)."
+      }
+    },
+    "mem0_pub_120b_top_200_answer": "About 5 months ago.",
+    "mem0_pub_gpt5_top_200_answer": "About 5 months ago."
+  },
+  "cost": {
+    "recorded": false,
+    "reason": "answer+judge were refilled after the run for this question (its GPT-5 step failed mid-run on OpenAI credits); the refill was not captured in eval_trace, so answerer/judge tokens are not recorded. See metadata.repair_note in longmemeval_results_*.json.",
+    "answerer_tokens": "not recorded",
+    "judge_tokens": "not recorded",
+    "answer_ms": "not recorded",
+    "search_ms": "not recorded"
+  }
+}
