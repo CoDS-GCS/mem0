@@ -1021,6 +1021,12 @@ def parse_args() -> argparse.Namespace:
         help="Comma-separated question types to include (default: all 6)",
     )
     parser.add_argument(
+        "--question-ids-file", default=None,
+        help="Path to a file of explicit question_ids (one per line, '#' comments "
+             "and blank lines ignored). When set, processes exactly those questions "
+             "and ignores --all-questions/--per-type/--seed (sampling).",
+    )
+    parser.add_argument(
         "--user-profile", action="store_true",
         help="Fetch user profiles for use in prompts",
     )
@@ -1084,7 +1090,37 @@ async def async_main() -> None:
     print(f"  Dataset: {len(all_questions)} questions loaded")
 
     # Sample / filter questions
-    if args.all_questions:
+    if args.question_ids_file:
+        # Explicit question_ids win over sampling: process exactly the listed ids
+        # (one per line; '#' comments and blank lines ignored). Fail loudly on any
+        # id not present in the dataset so a typo never silently drops a question.
+        with open(args.question_ids_file) as f:
+            wanted_ids = [
+                line.strip() for line in f
+                if line.strip() and not line.strip().startswith("#")
+            ]
+        by_id = {q["question_id"]: q for q in all_questions}
+        missing = [qid for qid in wanted_ids if qid not in by_id]
+        if missing:
+            raise SystemExit(
+                f"--question-ids-file {args.question_ids_file}: "
+                f"{len(missing)} id(s) not in dataset: {missing}"
+            )
+        # De-dup while preserving first occurrence, then sort by id for a stable,
+        # sampling-independent processing order.
+        seen: set[str] = set()
+        ordered = [qid for qid in wanted_ids if not (qid in seen or seen.add(qid))]
+        questions_to_process = [by_id[qid] for qid in sorted(ordered)]
+        if selected_types:
+            questions_to_process = [
+                q for q in questions_to_process
+                if q["question_type"] in set(selected_types)
+            ]
+        print(
+            f"  Selected {len(questions_to_process)} question(s) from "
+            f"{args.question_ids_file}"
+        )
+    elif args.all_questions:
         if selected_types:
             questions_to_process = [
                 q for q in all_questions

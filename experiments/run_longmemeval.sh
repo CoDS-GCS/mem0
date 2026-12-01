@@ -273,9 +273,43 @@ ensure_monitor() {
     || echo "  (monitor not up yet; see $EXP/monitor/monitor.out)"
 }
 
+# Extract the value of --question-ids-file from the runner args (supports both
+# "--question-ids-file X" and "--question-ids-file=X"). Prints the path, returns 1 if absent.
+qids_file_from_args() {
+  local i n="${#RUNNER_ARGS[@]}"
+  for ((i=0; i<n; i++)); do
+    case "${RUNNER_ARGS[$i]}" in
+      --question-ids-file) [ $((i+1)) -lt "$n" ] && { printf '%s' "${RUNNER_ARGS[$((i+1))]}"; return 0; } ;;
+      --question-ids-file=*) printf '%s' "${RUNNER_ARGS[$i]#*=}"; return 0 ;;
+    esac
+  done
+  return 1
+}
+
 # Show which questions the sampler will pick (deterministic: same seed/per-type/types as the
 # runner) and how many turn-pairs each has. Replicates sample_questions_stratified exactly.
+# When --question-ids-file is given, that explicit set wins — print it instead of sampling.
 show_selected_questions() {
+  local qf
+  if qf=$(qids_file_from_args); then
+    "$PY" - "$DATASET" "$qf" <<'PYEOF'
+import json, sys
+dataset, qf = sys.argv[1], sys.argv[2]
+qs = json.load(open(dataset)); by = {q["question_id"]: q for q in qs}
+with open(qf) as f:
+    ids = [l.strip() for l in f if l.strip() and not l.strip().startswith("#")]
+missing = [i for i in ids if i not in by]
+print(f"--question-ids-file={qf} -> {len(ids)} explicit question_id(s)"
+      + (f"  [MISSING {len(missing)}: {missing}]" if missing else ""))
+for i in sorted(set(ids)):
+    q = by.get(i)
+    if not q:
+        print(f"  {i}  (NOT IN DATASET)"); continue
+    pairs = sum((len(s) + 1) // 2 for s in q["haystack_sessions"])
+    print(f"  {i}  type={q['question_type']}  sessions={len(q['haystack_sessions'])}  turn_pairs={pairs}")
+PYEOF
+    return 0
+  fi
   "$PY" - "$DATASET" "${RUNNER_ARGS[@]}" <<'PYEOF'
 import argparse, json, random, sys
 dataset = sys.argv[1]
@@ -311,6 +345,27 @@ PYEOF
 # Confirm this run's deterministic sample equals another run's question_ids (SAME questions).
 # Reads the reference run's unified results JSON for its question_ids.
 check_same_questions() {
+  local qf
+  if qf=$(qids_file_from_args); then
+    "$PY" - "$DATASET" "$1" "$qf" <<'PYEOF'
+import glob, json, os, sys
+dataset, ref, qf = sys.argv[1], sys.argv[2], sys.argv[3]
+with open(qf) as f:
+    sample_ids = sorted({l.strip() for l in f if l.strip() and not l.strip().startswith("#")})
+refs = sorted(glob.glob(os.path.join(ref, "longmemeval_results_*.json")))
+if not refs:
+    print(f"reference run {os.path.basename(ref)} has no unified results JSON — cannot compare"); sys.exit(0)
+ref_ids = sorted(e["question_id"] for e in json.load(open(refs[-1]))["evaluations"])
+only_here = sorted(set(sample_ids) - set(ref_ids))
+print(f"this run (explicit ids): {len(sample_ids)} question_ids")
+print(f"reference run:           {len(ref_ids)} question_ids ({os.path.basename(ref)})")
+if set(sample_ids) <= set(ref_ids):
+    print(f"SUBSET OK: all {len(sample_ids)} explicit ids are present in the reference run ✓")
+else:
+    print("NOT A SUBSET ✗ — these explicit ids are not in the reference run:", only_here[:12])
+PYEOF
+    return 0
+  fi
   "$PY" - "$DATASET" "$1" "${RUNNER_ARGS[@]}" <<'PYEOF'
 import argparse, glob, json, os, random, sys
 dataset, ref = sys.argv[1], sys.argv[2]
@@ -446,6 +501,15 @@ if ! git -C "$EXP" branch -r --contains "$MEM0_SHA" | grep -q "origin/"; then
 fi
 
 mkdir -p "$RUN_DIR"
+# Optional: drop a prepared README.md into the run folder at launch (LME_README=path).
+if [ -n "${LME_README:-}" ]; then
+  if [ -f "$LME_README" ]; then
+    cp "$LME_README" "$RUN_DIR/README.md"
+    echo "README:     copied $LME_README -> $RUN_DIR/README.md"
+  else
+    echo "WARNING: LME_README set but not found: $LME_README (skipping)" >&2
+  fi
+fi
 export MEM0_TRACE_DIR="$RUN_DIR"
 echo "Run folder: $RUN_DIR"
 echo "Mem0 code:  $REF = $MEM0_SHA"
