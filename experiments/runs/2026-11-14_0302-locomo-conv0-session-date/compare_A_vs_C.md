@@ -108,7 +108,7 @@ Search latency per question (`retrieval.search_latency_ms`), milliseconds:
 | run | median | mean | p90 | max |
 |---|---|---|---|---|
 | A | 702.1 | 725.2 | 922.3 | 3002.7 |
-| B | 580.5 | 4778.4 | 1055.4 | 58691.5 |
+| C | 573.3 | 624.9 | 786.3 | 2271.6 |
 
 Whole-run wall time (results file timestamp minus manifest `started_utc`):
 

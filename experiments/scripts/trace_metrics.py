@@ -143,14 +143,22 @@ def run_metrics(trace, dataset, run_dir, out):
 
         res = results.get(qid, {})
         category = res.get("category_name") or res.get("category")
-        # verdict: prefer eval judge; else result file cutoff_results
-        verdict = (j_ev.get("outputs") or {}).get("verdict") if j_ev else None
-        if verdict is None and chosen is not None:
-            verdict = ((res.get("cutoff_results") or {}).get(str(chosen)) or {}).get("judgment")
+        # chosen cutoff's entry in the results file. The results file is the source of
+        # truth for the search + answer actually used (incl. questions whose metrics were
+        # recorded by a repair); the eval trace is the fallback.
+        res_cut = {}
+        if chosen is not None:
+            cr = res.get("cutoff_results") or {}
+            res_cut = cr.get(f"top_{chosen}") or cr.get(str(chosen)) or {}
 
-        # search latency: reuse the benchmark's number (results file); cross-check eval trace
+        # verdict: prefer the results file; else eval judge
+        verdict = res_cut.get("judgment")
+        if verdict is None:
+            verdict = (j_ev.get("outputs") or {}).get("verdict") if j_ev else None
+
+        # search latency: from the results file (benchmark/repair); cross-check eval trace
         search_latency = (res.get("retrieval") or {}).get("search_latency_ms")
-        search_src = "benchmark(results.json)"
+        search_src = (res.get("retrieval") or {}).get("search_latency_src") or "benchmark(results.json)"
         if search_latency is None:
             se = trace.eval_search(qid)
             search_latency = se.get("duration_ms") if se else None
@@ -159,10 +167,16 @@ def run_metrics(trace, dataset, run_dir, out):
         # server search time: server trace entry search.response duration for the matching query
         server_search = _server_search_ms(trace, res.get("question"))
 
-        answer_latency = a_ev.get("duration_ms") if a_ev else None
+        # answer latency / memory tokens: prefer the results file (a repair records them
+        # there); else fall back to the eval-trace answerer event / prompt.
+        answer_latency = res_cut.get("answer_latency_ms")
+        if answer_latency is None:
+            answer_latency = a_ev.get("duration_ms") if a_ev else None
         total_latency = (search_latency + answer_latency) if (isinstance(search_latency, (int, float))
                                                               and isinstance(answer_latency, (int, float))) else None
-        mem_tokens = _memory_block_tokens((a_ev.get("inputs") or {}).get("user") if a_ev else None, enc)
+        mem_tokens = res_cut.get("memory_tokens")
+        if mem_tokens is None:
+            mem_tokens = _memory_block_tokens((a_ev.get("inputs") or {}).get("user") if a_ev else None, enc)
 
         q_rows.append({
             "question_id": qid,
@@ -230,7 +244,7 @@ def run_metrics(trace, dataset, run_dir, out):
 
     def block(title, rows):
         out(f"### {title}")
-        for field in ("search_latency_ms", "total_latency_ms", "memory_tokens"):
+        for field in ("search_latency_ms", "answer_latency_ms", "total_latency_ms", "memory_tokens"):
             st = _stats([_num(r.get(field)) for r in rows])
             out(f"- {field}: n={st['n']}, mean={st['mean']}, p50={st['p50']}, p95={st['p95']}")
         out()

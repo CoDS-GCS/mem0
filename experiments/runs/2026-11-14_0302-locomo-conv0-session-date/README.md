@@ -158,27 +158,25 @@ Overall (per question):
 
 | metric | n | mean | p50 | p95 |
 |---|---|---|---|---|
-| search_latency_ms | 152 | 4778.4 | 580.45 | 58134.43 |
-| total_latency_ms | 152 | 15538.81 | 8754.48 | 86140.24 |
-| memory_tokens | 141 | 6716.63 | 6661.0 | 7301.0 |
+| search_latency_ms | 152 | 624.87 | 573.3 | 930.05 |
+| answer_latency_ms | 152 | 9514.05 | 8105.19 | 18831.25 |
+| total_latency_ms | 152 | 10138.92 | 8672.8 | 19397.47 |
+| memory_tokens | 152 | 6716.93 | 6688.0 | 7294.4 |
 
 Per category:
 
-| category | search mean / p50 / p95 (ms) | total mean / p50 / p95 (ms) | memory_tokens mean / p50 / p95 |
-|---|---|---|---|
-| multi-hop | 616.51 / 559.0 / 807.34 | 13449.09 / 12135.75 / 25683.42 | 6671.12 / 6570.5 / 7281.85 |
-| open-domain | 624.26 / 581.3 / 875.0 | 11323.12 / 11466.77 / 15222.71 | 6645.23 / 6646.0 / 6985.0 |
-| single-hop | 9658.33 / 580.2 / 58525.73 | 21093.06 / 8560.11 / 86552.04 | 6665.66 / 6636.0 / 7269.0 |
-| temporal | 605.11 / 593.4 / 755.22 | 8319.28 / 7712.59 / 11709.54 | 6862.35 / 6869.0 / 7370.0 |
+| category | search mean / p50 / p95 (ms) | answer mean / p50 / p95 (ms) | total mean / p50 / p95 (ms) | memory_tokens mean / p50 / p95 |
+|---|---|---|---|---|
+| multi-hop | 616.51 / 559.0 / 807.34 | 12832.58 / 11445.5 / 25126.64 | 13449.09 / 12135.75 / 25683.42 | 6671.12 / 6570.5 / 7281.85 |
+| open-domain | 624.26 / 581.3 / 875.0 | 10698.86 / 10885.47 / 14669.37 | 11323.12 / 11466.77 / 15222.71 | 6645.23 / 6646.0 / 6985.0 |
+| single-hop | 639.26 / 563.45 / 1083.44 | 8728.33 / 7758.59 / 17180.77 | 9367.59 / 8353.18 / 17811.07 | 6674.31 / 6643.5 / 7264.05 |
+| temporal | 605.11 / 593.4 / 755.22 | 7714.17 / 6988.49 / 11161.3 | 8319.28 / 7712.59 / 11709.54 | 6862.35 / 6869.0 / 7370.0 |
 
 Memory building (conversation totals, source: `metrics_summary.md` / `per_session_metrics.csv`):
 
 - Add requests: 419; memories stored: 771.
 - Total extraction tokens: prompt 3,540,698, completion 39,787, total 3,580,485.
 - Total add time (client): 1,443,558.4 ms over 419 measured adds.
-
-`memory_tokens` has n=141 (not 152): 11 questions have no top_200 memory-block tokens recorded in the trace.
-See §8.
 
 ## 7. The 10 traced questions
 

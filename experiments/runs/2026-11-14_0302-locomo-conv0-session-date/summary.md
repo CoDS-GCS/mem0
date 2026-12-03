@@ -41,7 +41,7 @@
     "docker_images_note": "image names/tags/ids captured from docker_images.txt (no longer tracked)"
   },
   "results_file": "locomo_results_20261114_060432_repaired.json",
-  "results_file_mtime_utc": "2026-12-03T16:52:05Z",
+  "results_file_mtime_utc": "2026-12-03T18:44:31Z",
   "metadata": {
     "benchmark": "locomo",
     "project_name": "locomo-conv0-session-date",
@@ -229,8 +229,8 @@
     "chunks_failed": 0
   },
   "search_latency_ms": {
-    "mean": 4778.395394736842,
-    "median": 580.45
+    "mean": 624.8730263157895,
+    "median": 573.3
   },
   "calls_by_design": {
     "answer_calls": 608,
