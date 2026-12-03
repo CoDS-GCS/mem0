@@ -33,10 +33,15 @@
         "raw_bytes": 14763792,
         "gz_bytes": 2678906
       }
-    }
+    },
+    "docker_images": {
+      "mem0": "loubna-mem0-mem0:latest (id 4f1aac11840a)",
+      "qdrant": "qdrant/qdrant:latest (id 8a80c5500151)"
+    },
+    "docker_images_note": "image names/tags/ids captured from docker_images.txt (no longer tracked)"
   },
-  "results_file": "locomo_results_20261114_060432.json",
-  "results_file_mtime_utc": "2026-11-14T06:04:33Z",
+  "results_file": "locomo_results_20261114_060432_repaired.json",
+  "results_file_mtime_utc": "2026-12-03T16:52:05Z",
   "metadata": {
     "benchmark": "locomo",
     "project_name": "locomo-conv0-session-date",
@@ -58,15 +63,35 @@
       2,
       3,
       4
-    ]
+    ],
+    "repair_note": {
+      "repaired_question_ids": [
+        "conv0_q140",
+        "conv0_q141",
+        "conv0_q142",
+        "conv0_q143",
+        "conv0_q144",
+        "conv0_q145",
+        "conv0_q146",
+        "conv0_q147",
+        "conv0_q148",
+        "conv0_q149",
+        "conv0_q150",
+        "conv0_q151"
+      ],
+      "reason": "OpenAI credits ran out mid-run: for conv0_q140 the answer/judge step failed; for conv0_q141..conv0_q151 the search embedding call also failed (returned 0 results), so answer+judge ran over empty context.",
+      "method": "re-search on the UNCHANGED store (same Qdrant 'memories' collection, 771 memories under user_id=locomo_0_3e48fbac, verified identical to store_snapshot) for conv0_q141..conv0_q151 via a Mem0 server serving exactly Run C's config (mem0 commit 46c6add7, text-embedding-3-small 1536d, BM25 on); captured top-200 retrieval reused for conv0_q140 (no re-search). answer+judge regenerated at top_200/50/20/10 with Run C's prompts and gpt-5 answerer+judge, no evidence passed to the judge (matching Run C). No re-ingestion; conv0_q32 and all other questions untouched.",
+      "date": "2026-12-03",
+      "original_file": "locomo_results_20261114_060432.json"
+    }
   },
   "metrics_by_cutoff": {
     "top_10": {
       "overall": {
         "total": 152,
-        "correct": 122,
-        "accuracy": 80.26315789473685,
-        "avg_score": 80.26315789473685
+        "correct": 133,
+        "accuracy": 87.5,
+        "avg_score": 87.5
       },
       "by_category": {
         "multi-hop": {
@@ -83,9 +108,9 @@
         },
         "single-hop": {
           "total": 70,
-          "correct": 51,
-          "accuracy": 72.85714285714285,
-          "avg_score": 72.85714285714285
+          "correct": 62,
+          "accuracy": 88.57142857142857,
+          "avg_score": 88.57142857142857
         },
         "temporal": {
           "total": 37,
@@ -98,9 +123,9 @@
     "top_20": {
       "overall": {
         "total": 152,
-        "correct": 122,
-        "accuracy": 80.26315789473685,
-        "avg_score": 80.26315789473685
+        "correct": 131,
+        "accuracy": 86.18421052631578,
+        "avg_score": 86.18421052631578
       },
       "by_category": {
         "multi-hop": {
@@ -117,9 +142,9 @@
         },
         "single-hop": {
           "total": 70,
-          "correct": 51,
-          "accuracy": 72.85714285714285,
-          "avg_score": 72.85714285714285
+          "correct": 60,
+          "accuracy": 85.71428571428571,
+          "avg_score": 85.71428571428571
         },
         "temporal": {
           "total": 37,
@@ -132,9 +157,9 @@
     "top_50": {
       "overall": {
         "total": 152,
-        "correct": 128,
-        "accuracy": 84.21052631578947,
-        "avg_score": 84.21052631578947
+        "correct": 136,
+        "accuracy": 89.47368421052632,
+        "avg_score": 89.47368421052632
       },
       "by_category": {
         "multi-hop": {
@@ -151,9 +176,9 @@
         },
         "single-hop": {
           "total": 70,
-          "correct": 54,
-          "accuracy": 77.14285714285715,
-          "avg_score": 77.14285714285715
+          "correct": 62,
+          "accuracy": 88.57142857142857,
+          "avg_score": 88.57142857142857
         },
         "temporal": {
           "total": 37,
@@ -166,9 +191,9 @@
     "top_200": {
       "overall": {
         "total": 152,
-        "correct": 130,
-        "accuracy": 85.52631578947368,
-        "avg_score": 85.52631578947368
+        "correct": 141,
+        "accuracy": 92.76315789473685,
+        "avg_score": 92.76315789473685
       },
       "by_category": {
         "multi-hop": {
@@ -185,9 +210,9 @@
         },
         "single-hop": {
           "total": 70,
-          "correct": 54,
-          "accuracy": 77.14285714285715,
-          "avg_score": 77.14285714285715
+          "correct": 65,
+          "accuracy": 92.85714285714286,
+          "avg_score": 92.85714285714286
         },
         "temporal": {
           "total": 37,
@@ -214,20 +239,20 @@
   },
   "retrieved_memory_tokens_o200k_base": {
     "top_10": {
-      "mean": 261.42763157894734,
-      "median": 278.0
+      "mean": 281.1842105263158,
+      "median": 280.0
     },
     "top_20": {
-      "mean": 517.7302631578947,
-      "median": 561.0
+      "mean": 557.4276315789474,
+      "median": 566.0
     },
     "top_50": {
-      "mean": 1274.9868421052631,
-      "median": 1379.0
+      "mean": 1376.4013157894738,
+      "median": 1394.5
     },
     "top_200": {
-      "mean": 4931.230263157895,
-      "median": 5207.5
+      "mean": 5316.223684210527,
+      "median": 5287.0
     }
   }
 }

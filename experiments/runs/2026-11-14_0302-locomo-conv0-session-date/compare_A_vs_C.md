@@ -9,10 +9,12 @@ J = % of questions the judge model labelled CORRECT.
 
 | cutoff | J_A (%) | J_C (%) | diff (pts, C-A) | correct_A/total | correct_C/total | diff (questions, C-A) |
 |---|---|---|---|---|---|---|
-| top_10 | 67.1 | 80.3 | +13.2 | 102/152 | 122/152 | +20 |
-| top_20 | 69.1 | 80.3 | +11.2 | 105/152 | 122/152 | +17 |
-| top_50 | 71.7 | 84.2 | +12.5 | 109/152 | 128/152 | +19 |
-| top_200 | 71.7 | 85.5 | +13.8 | 109/152 | 130/152 | +21 |
+| top_10 | 67.1 | 87.5 | +20.4 | 102/152 | 133/152 | +31 |
+| top_20 | 69.1 | 86.2 | +17.1 | 105/152 | 131/152 | +26 |
+| top_50 | 71.7 | 89.5 | +17.8 | 109/152 | 136/152 | +27 |
+| top_200 | 71.7 | 92.8 | +21.1 | 109/152 | 141/152 | +32 |
+
+Note: conv0_q140–q151 were completed on 2026-12-03 after an API interruption, with the same store, settings and models; original file kept as `locomo_results_20261114_060432.json`.
 
 Per-category at top_200:
 
@@ -20,17 +22,18 @@ Per-category at top_200:
 |---|---|---|---|
 | multi-hop | 27/32 | 27/32 | +0 |
 | open-domain | 13/13 | 13/13 | +0 |
-| single-hop | 63/70 | 54/70 | -9 |
+| single-hop | 63/70 | 65/70 | +2 |
 | temporal | 6/37 | 36/37 | +30 |
 
 ## 2. Flips at top_200 (match by question_id)
 
-- Correct in A, wrong in C: 11
+- Correct in A, wrong in C: 3
   - multi-hop: 1
-  - single-hop: 9
+  - single-hop: 1
   - temporal: 1
-- Wrong in A, correct in C: 32
+- Wrong in A, correct in C: 35
   - multi-hop: 1
+  - single-hop: 3
   - temporal: 31
 
 | question_id | category | question | gold answer | A's answer (top_200) | C's answer (top_200) | trace (A) | trace (C) |
@@ -70,14 +73,9 @@ Per-category at top_200:
 | conv0_q79 | temporal | When did Caroline pass the adoption interview? | The Friday before 22 October 2023 | November 3, 2026 | October 20, 2023. | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q79.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q79.md) | [2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q79.md](../2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q79.md) |
 | conv0_q80 | temporal | When did Melanie buy the figurines? | 21 October 2023 | Recently. | Recently—she said on October 22, 2023 that she had just bought them. | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q80.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q80.md) | [2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q80.md](../2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q80.md) |
 | conv0_q94 | single-hop | What is Melanie's hand-painted bowl a reminder of? | art and self-expression | Her creativity and self-expression—the joy she gets from pottery and how it helps her express her emotions. | That detail is about Caroline’s bowl, not Melanie’s—Caroline’s hand-painted bowl reminds her of art and self-expression. | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q94.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q94.md) | [2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q94.md](../2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q94.md) |
-| conv0_q141 | single-hop | What does Caroline's drawing symbolize for her? | Freedom and being true to herself. | Freedom and authenticity—a reminder to stay true to herself and embrace her womanhood. |  | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q141.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q141.md) | [2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q141.md](../2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q141.md) |
-| conv0_q143 | single-hop | What happened to Melanie's son on their road trip? | He got into an accident | He was involved in a car accident during the trip (thankfully he was okay). |  | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q143.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q143.md) | [2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q143.md](../2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q143.md) |
-| conv0_q145 | single-hop | How did Melanie feel about her family after the accident? | They are important and mean the world to her | She felt her family was super important and was especially grateful for them—seeing them as her biggest support and motivation, admiring their resilience, and feeling they gave her strength after her son’s accident. |  | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q145.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q145.md) | [2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q145.md](../2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q145.md) |
-| conv0_q146 | single-hop | How did Melanie's children handle the accident? | They were scared but resilient | They were scared at first, but calmed down after being reassured their brother would be okay. |  | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q146.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q146.md) | [2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q146.md](../2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q146.md) |
-| conv0_q147 | single-hop | How did Melanie feel after the accident? | Grateful and thankful for her family | She said it was scary, and afterward she felt especially grateful for her family and how important they are to her. |  | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q147.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q147.md) | [2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q147.md](../2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q147.md) |
-| conv0_q149 | single-hop | What do Melanie's family give her? | Strength and motivation | Love and support—they also keep her motivated and give her strength. |  | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q149.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q149.md) | [2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q149.md](../2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q149.md) |
-| conv0_q150 | single-hop | How did Melanie feel about her family supporting her? | She appreciated them a lot | She felt grateful and lucky—she thought their support was awesome. It gave her motivation and strength and made hard times easier. |  | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q150.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q150.md) | [2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q150.md](../2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q150.md) |
-| conv0_q151 | single-hop | What did Melanie do after the road trip to relax? | Went on a nature walk or hike | She went hiking in the mountains with her kids. |  | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q151.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q151.md) | [2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q151.md](../2026-11-14_0302-locomo-conv0-session-date/trace_facts/conv0_q151.md) |
+| conv0_q142 | single-hop | How do Melanie and Caroline describe their journey through life together? | An ongoing adventure of learning and growing. | They describe it as walking side by side—motivating and helping each other, tackling life’s challenges together, and making a real impact together. | They describe it as a shared, supportive path—motivating and helping each other as they navigate through life, tackling its challenges together, and making struggles more bearable by cherishing happy moments and always being there for one another. | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q142.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q142.md) | not generated |
+| conv0_q144 | single-hop | How did Melanie's son handle the accident? | He was scared but reassured by his family | He was okay—though the accident scared the family, he ended up fine. | He was okay—unharmed despite the scare. | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q144.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q144.md) | not generated |
+| conv0_q148 | single-hop | What was Melanie's reaction to her children enjoying the Grand Canyon? | She was happy and thankful | She responded by sharing a photo of her two children at the Grand Canyon and noted that her family enjoyed the visit. | She was happy and appreciative—glad her kids had a great time there and that the hike helped them relax after the road trip. | [2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q148.md](../2026-11-10_1447-locomo-conv0-default/trace_facts/conv0_q148.md) | not generated |
 
 ## 3. Tokens
 

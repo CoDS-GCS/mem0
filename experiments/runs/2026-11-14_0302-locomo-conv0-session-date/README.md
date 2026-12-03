@@ -45,10 +45,12 @@ from `locomo_results_20261114_060432.json`).
 
 | cutoff | J (%) | correct / total |
 |---|---|---|
-| top_200 | 85.5 | 130/152 |
-| top_50 | 84.2 | 128/152 |
-| top_20 | 80.3 | 122/152 |
-| top_10 | 80.3 | 122/152 |
+| top_200 | 92.8 | 141/152 |
+| top_50 | 89.5 | 136/152 |
+| top_20 | 86.2 | 131/152 |
+| top_10 | 87.5 | 133/152 |
+
+Note: conv0_q140–q151 were completed on 2026-12-03 after an API interruption, with the same store, settings and models; original file kept as `locomo_results_20261114_060432.json`.
 
 Per-category at top_200 (source: `summary.md`):
 
@@ -56,8 +58,8 @@ Per-category at top_200 (source: `summary.md`):
 |---|---|---|
 | open-domain | 13/13 | 100.0 |
 | temporal | 36/37 | 97.3 |
+| single-hop | 65/70 | 92.9 |
 | multi-hop | 27/32 | 84.4 |
-| single-hop | 54/70 | 77.1 |
 
 ## 4. Run A vs Run C
 
@@ -67,10 +69,10 @@ Source: `compare_A_vs_C.md` (output of `compare_runs.py`; it labels Run A as **A
 
 | cutoff | J_A (%) | J_C (%) | diff (pts, C-A) | correct_A/total | correct_C/total | diff (questions, C-A) |
 |---|---|---|---|---|---|---|
-| top_10 | 67.1 | 80.3 | +13.2 | 102/152 | 122/152 | +20 |
-| top_20 | 69.1 | 80.3 | +11.2 | 105/152 | 122/152 | +17 |
-| top_50 | 71.7 | 84.2 | +12.5 | 109/152 | 128/152 | +19 |
-| top_200 | 71.7 | 85.5 | +13.8 | 109/152 | 130/152 | +21 |
+| top_10 | 67.1 | 87.5 | +20.4 | 102/152 | 133/152 | +31 |
+| top_20 | 69.1 | 86.2 | +17.1 | 105/152 | 131/152 | +26 |
+| top_50 | 71.7 | 89.5 | +17.8 | 109/152 | 136/152 | +27 |
+| top_200 | 71.7 | 92.8 | +21.1 | 109/152 | 141/152 | +32 |
 
 Per-category at top_200:
 
@@ -78,30 +80,22 @@ Per-category at top_200:
 |---|---|---|---|
 | multi-hop | 27/32 | 27/32 | +0 |
 | open-domain | 13/13 | 13/13 | +0 |
-| single-hop | 63/70 | 54/70 | -9 |
+| single-hop | 63/70 | 65/70 | +2 |
 | temporal | 6/37 | 36/37 | +30 |
 
 ### Flipped questions at top_200 (source: `compare_A_vs_C.md` §2)
 
-Counts: correct in A / wrong in C = 11 (multi-hop 1, single-hop 9, temporal 1); wrong in A / correct in C = 32 (multi-hop 1, temporal 31).
+Counts: correct in A / wrong in C = 3 (multi-hop 1, single-hop 1, temporal 1); wrong in A / correct in C = 35 (multi-hop 1, single-hop 3, temporal 31).
 
-Correct in A → wrong in C (11):
+Correct in A → wrong in C (3):
 
 | question_id | category |
 |---|---|
 | conv0_q26 | temporal |
 | conv0_q32 | multi-hop |
 | conv0_q94 | single-hop |
-| conv0_q141 | single-hop |
-| conv0_q143 | single-hop |
-| conv0_q145 | single-hop |
-| conv0_q146 | single-hop |
-| conv0_q147 | single-hop |
-| conv0_q149 | single-hop |
-| conv0_q150 | single-hop |
-| conv0_q151 | single-hop |
 
-Wrong in A → correct in C (32):
+Wrong in A → correct in C (35):
 
 | question_id | category |
 |---|---|
@@ -137,6 +131,9 @@ Wrong in A → correct in C (32):
 | conv0_q76 | multi-hop |
 | conv0_q79 | temporal |
 | conv0_q80 | temporal |
+| conv0_q142 | single-hop |
+| conv0_q144 | single-hop |
+| conv0_q148 | single-hop |
 
 Per-question answers and trace links for every flip: `compare_A_vs_C.md` §2.
 
@@ -199,8 +196,8 @@ read with the deterministic reader `trace_view.py --question`. Verdicts at top_2
 | conv0_q73 | temporal | When did Melanie get hurt? | WRONG → CORRECT | [traces/conv0_q73.md](traces/conv0_q73.md) |
 | conv0_q77 | open-domain | Would Melanie go on another roadtrip soon? | CORRECT → CORRECT | [traces/conv0_q77.md](traces/conv0_q77.md) |
 | conv0_q113 | single-hop | What did Caroline see at the council meeting for adoption? | CORRECT → CORRECT | [traces/conv0_q113.md](traces/conv0_q113.md) |
-| conv0_q142 | single-hop | How do Melanie and Caroline describe their journey through life together? | WRONG → WRONG | not generated (see §8) |
-| conv0_q148 | single-hop | What was Melanie's reaction to her children enjoying the Grand Canyon? | WRONG → WRONG | not generated (see §8) |
+| conv0_q142 | single-hop | How do Melanie and Caroline describe their journey through life together? | WRONG → CORRECT | not generated (see §8) |
+| conv0_q148 | single-hop | What was Melanie's reaction to her children enjoying the Grand Canyon? | WRONG → CORRECT | not generated (see §8) |
 
 Index: [`traces/INDEX.md`](traces/INDEX.md).
 
