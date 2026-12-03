@@ -1,0 +1,100 @@
+{
+  "question": {
+    "question_id": "7405e8b1",
+    "question_type": "multi-session",
+    "question": "Did I receive a higher percentage discount on my first order from HelloFresh, compared to my first UberEats order?",
+    "question_date": "2023/05/30 (Tue) 21:33",
+    "gold_answer": "Yes."
+  },
+  "verdicts_top_200": {
+    "lme_A_datesoff": "FAIL",
+    "control_datesoff": "FAIL",
+    "runB_dateson": "FAIL"
+  },
+  "runB_by_cutoff": {
+    "top_200": {
+      "verdict": "FAIL",
+      "generated_answer": "The information provided is not enough. I know your first HelloFresh order had 40% off, but I don\u2019t have the discount from your first UberEats order. Share that percentage and I\u2019ll compare."
+    },
+    "top_50": {
+      "verdict": "FAIL",
+      "generated_answer": "The information provided is not enough. I know you got 40% off your first HelloFresh order, but I don\u2019t have the discount (if any) on your first UberEats order. Was that 20% UberEats discount during May 21\u201327 your very first UberEats order?"
+    },
+    "top_20": {
+      "verdict": "FAIL",
+      "generated_answer": "The information provided is not enough. You got 40% off your first HelloFresh order, but I don\u2019t have the discount percentage for your first UberEats order. Was the 20% discount you mentioned for your very first UberEats order? If so, then yes\u2014HelloFresh was higher."
+    },
+    "top_10": {
+      "verdict": "FAIL",
+      "generated_answer": "You got 40% off your first HelloFresh order. You mentioned 20% off an UberEats order but didn\u2019t say it was your first. If that 20% was your first UberEats order, then yes\u2014HelloFresh was higher. If not, I don\u2019t have the discount for your first UberEats order."
+    }
+  },
+  "evidence_sessions": [
+    {
+      "session_id": "answer_80323f3f_1",
+      "session_date": "2023/05/23 (Tue) 07:40"
+    },
+    {
+      "session_id": "answer_80323f3f_2",
+      "session_date": "2023/05/28 (Sun) 06:20"
+    }
+  ],
+  "source_turns": [
+    {
+      "session_id": "answer_80323f3f_1",
+      "session_date": "2023/05/23 (Tue) 07:40",
+      "role": "user",
+      "content": "I'm thinking of trying out meal kit delivery services and was wondering if you have any recommendations or promotions available for popular brands like Blue Apron or Plated. By the way, I recently tried HelloFresh and got a 40% discount on my first order, which was a great deal!"
+    },
+    {
+      "session_id": "answer_80323f3f_2",
+      "session_date": "2023/05/28 (Sun) 06:20",
+      "role": "user",
+      "content": "I'm planning to order food from UberEats again this week and I was wondering if you could help me find some good deals or promo codes? By the way, last week I got 20% off my UberEats order, which was awesome!"
+    }
+  ],
+  "key_memories_runB_dateson": [
+    {
+      "created_at": "2023-05-23T07:40:00+00:00",
+      "score": 0.9204,
+      "memory": "User recently tried HelloFresh and received a 40% discount on the first order, which they described as a great deal."
+    },
+    {
+      "created_at": "2023-05-28T06:20:00+00:00",
+      "score": 0.8779,
+      "memory": "User plans to place an UberEats order during the week of May 28, 2023 and notes that they received a 20% discount on an UberEats order during the week of May 21\u201127, 2023."
+    },
+    {
+      "created_at": "2023-05-23T07:40:00+00:00",
+      "score": 0.8515,
+      "memory": "Assistant shared UberEats promotions: new users receive $5 off their first order with code EATS5, a $5 credit per successful referral, periodic promo codes via the website or email, and Uber Rewards p"
+    }
+  ],
+  "key_memories_lme_A_datesoff": [
+    {
+      "created_at": "2026-11-18T12:24:52.196808+00:00",
+      "score": 0.9204,
+      "memory": "User recently tried HelloFresh and received a 40% discount on the first order, which they described as a great deal."
+    },
+    {
+      "created_at": "2026-11-18T13:21:37.678416+00:00",
+      "score": 0.8726,
+      "memory": "User received a 20% discount on an UberEats order around November 11, 2026."
+    },
+    {
+      "created_at": "2026-11-18T12:26:04.702069+00:00",
+      "score": 0.8514,
+      "memory": "Assistant listed UberEats offers: first\u2011time users get $5 off the first order with code EATS5, a referral program awarding $5 credit per referral, periodic promo codes, and the Uber Rewards program wh"
+    }
+  ],
+  "diagnosis": {
+    "dates_were_fixed": "With dates ON the UberEats discount memory is correctly dated 2023-05-28; in lme_A (dates OFF) the extractor grounded the user's 'last week' to the machine clock and stored it as 'around November 11, 2026'.",
+    "why_still_fails": [
+      "This is NOT a temporal question: the comparison needs the UberEats FIRST-order discount %, not the ordering/recency of events, so correct dates don't supply the missing fact.",
+      "Extraction stored the UberEats fact without a 'first order' qualifier ('a 20% discount on an UberEats order'), because the source said 'last week I got 20% off my UberEats order' (no 'first'), and other memories note the user used UberEats heavily/frequently \u2014 counter-evidence that it was a first order.",
+      "The GPT-5 answerer abstained ('I don't have the discount from your first UberEats order') rather than assume the 20% was the first-order discount. Retrieval succeeded (HelloFresh 40% @0.92, UberEats 20% @0.88 both in top results); the gap is the missing first-order binding + answerer conservatism.",
+      "Consequently it fails at every cutoff (200/50/20/10) in all three runs \u2014 session dates are orthogonal to this failure mode."
+    ],
+    "gold_label_note": "The gold answer 'Yes' assumes UberEats first-order=20%, but the source never states the 20% was the FIRST UberEats order; the label makes an inference the answerer declines to make."
+  }
+}

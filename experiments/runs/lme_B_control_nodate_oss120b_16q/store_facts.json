@@ -1,0 +1,17 @@
+{
+  "measured_utc": "2026-12-01",
+  "note": "Written by run_longmemeval.sh at end of run. Qdrant collection is this run's; history/messages counts are rows in the shared mem0_history volume created during the run.",
+  "qdrant": {
+    "memories_collection": "lme_B_control_nodate_oss120b_16q_q768",
+    "memories": 17591,
+    "entities_collection": "lme_B_control_nodate_oss120b_16q_q768_entities",
+    "entities": 55760
+  },
+  "history_db": {
+    "location": "mem0_history docker volume -> /app/history/history.db (SQLite)",
+    "history_table_rows_this_run": 17509,
+    "history_row_meaning": "one row per stored memory (memory_id, new_memory=<fact text>, event); no raw conversation",
+    "messages_table_rows_this_run": 160,
+    "stores_raw_messages": "messages table holds raw user/assistant text but only a bounded recent buffer, NOT the full haystack"
+  }
+}
