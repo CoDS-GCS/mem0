@@ -1,0 +1,115 @@
+{
+  "_about": "Source of truth for the Run C failure audit (runC_locomo, 11 top_200 failures). Analyst JUDGEMENTS only (label, failed_operation, match_rule, pipeline flags, cause). All evidence is pulled from recorded sources by audit/build_audit.py into questions/<qid>.json + .md. lmeA is out of scope for this pass. match_rule selects which dump memories 'hold the answer': {type:exact}=case-insensitive substring of gold; {type:keywords,keywords:[...],mode:any|all}=listed key words. failed_operation file:functions: add/extraction=mem0/memory/main.py:_add_to_vector_store; search/rank=mem0/utils/scoring.py:score_and_rank; answer=benchmarks/locomo/run.py:process_question (outside Mem0); judge=benchmarks/locomo/run.py:apply_locomo_judge_to_saved_result (outside Mem0). Image turns are built by benchmarks/locomo/run.py:session_to_chunks (L164-190): when a blip caption is present the add() content includes 'The image shows: <caption>'.",
+  "failures": [
+    {
+      "run": "runC_locomo", "qid": "conv0_q11", "category": "multi-hop",
+      "match_rule": {"type": "exact"},
+      "label": "NOT_RETRIEVED", "failed_operation": "search",
+      "failed_operation_filefunc": "mem0/utils/scoring.py:score_and_rank (invoked by mem0/memory/main.py:_search_vector_store); mem0 ref code/session-date @46c6add",
+      "pipeline": {"add": "ok", "date": "ok", "maintenance": "na", "search": "fail", "answer": "fail", "judge": "ok"},
+      "cause_oneline": "Both 'Sweden' memories are in the store but neither is in the top-200; the retrieved 'home country' memory never names the country.",
+      "cause": "The evidence turn D4:3 did produce a 'Sweden' memory (a06ebadb) and a second necklace memory (1e759356) also names Sweden, but neither is in the recorded top-200, so the answerer prompt holds only the rank-1 'moved from her home country' memory and the answer stops at 'From her home country'. The hop from 'home country' to the un-retrieved 'Sweden' memory is a search miss, not an add or answer fault.",
+      "trace_vs_dump": null
+    },
+    {
+      "run": "runC_locomo", "qid": "conv0_q26", "category": "temporal",
+      "match_rule": {"type": "keywords", "keywords": ["book", "2022"], "mode": "all"},
+      "label": "NEVER_STORED", "failed_operation": "add",
+      "failed_operation_filefunc": "mem0/memory/main.py:_add_to_vector_store (fact extraction via gpt-4o-mini); mem0 ref code/session-date @46c6add",
+      "pipeline": {"add": "fail", "date": "ok", "maintenance": "na", "search": "fail", "answer": "fail", "judge": "ok"},
+      "cause_oneline": "Extraction dropped 'this book I read last year' from D7:8; no memory holds the 2022 reading year.",
+      "cause": "The only memory D7:8 produced (52b27be3) records that Melanie shared a book-cover image but drops 'this book I read last year', so no memory holds the reading year and none matches book+2022. Given no such memory, the answerer correctly says there is no record and offers an unrelated 2023 reading — the loss is at extraction, not search or answer.",
+      "trace_vs_dump": null
+    },
+    {
+      "run": "runC_locomo", "qid": "conv0_q32", "category": "multi-hop",
+      "match_rule": {"type": "keywords", "keywords": ["support group", "school event", "pride"], "mode": "any"},
+      "label": "ANSWERED_WRONG", "failed_operation": "answer",
+      "failed_operation_filefunc": "memory-benchmarks/benchmarks/locomo/run.py:process_question (answerer; outside Mem0)",
+      "pipeline": {"add": "ok", "date": "ok", "maintenance": "na", "search": "ok", "answer": "fail", "judge": "ok"},
+      "cause_oneline": "All 3 event memories are in the prompt, but the answerer returned empty (completion hit the 4096-token cap).",
+      "cause": "All three gold items (pride parade, school event, support group) are present in the recorded answerer prompt (3/3), and the store holds redundant copies but no conflicting versions, so this is not DUPLICATE_OR_CONFLICT or NOT_RETRIEVED. The recorded answerer call (eval_trace line 716) returned an empty answer with completion_tokens at the 4096 cap and prompt_tokens 8710 (finish_reason not recorded), i.e. the model exhausted its output budget before emitting answer text — an answerer failure.",
+      "trace_vs_dump": null
+    },
+    {
+      "run": "runC_locomo", "qid": "conv0_q37", "category": "multi-hop",
+      "match_rule": {"type": "exact"},
+      "label": "ANSWERED_WRONG", "failed_operation": "answer",
+      "failed_operation_filefunc": "memory-benchmarks/benchmarks/locomo/run.py:process_question (answerer; outside Mem0)",
+      "pipeline": {"add": "ok", "date": "ok", "maintenance": "na", "search": "ok", "answer": "fail", "judge": "ok"},
+      "cause_oneline": "Melanie's sunset painting is retrieved and in the prompt, but the answerer returned a different, later abstract blue painting.",
+      "cause": "Melanie's sunset-with-palm-tree painting (e9bb256b) and the gold item 'sunset' are present in the recorded answerer prompt (1/1); the store holds many sunset memories but no conflicting versions of this fact, so not DUPLICATE_OR_CONFLICT or NOT_RETRIEVED. The answerer returned a later abstract blue painting instead of the sunset — the evidence was retrieved and the answerer selected the wrong painting.",
+      "trace_vs_dump": null
+    },
+    {
+      "run": "runC_locomo", "qid": "conv0_q40", "category": "multi-hop",
+      "match_rule": {"type": "keywords", "keywords": ["beach"], "mode": "any"},
+      "label": "ANSWERED_WRONG", "failed_operation": "answer",
+      "failed_operation_filefunc": "memory-benchmarks/benchmarks/locomo/run.py:process_question (answerer; outside Mem0)",
+      "pipeline": {"add": "ok", "date": "ok", "maintenance": "na", "search": "ok", "answer": "fail", "judge": "ok"},
+      "cause_oneline": "Both 2023 beach visits are retrieved and in the prompt (ranks 1-3 and 18) but the answerer counted 1, not 2.",
+      "cause": "Both 2023 beach visits are in the recorded answerer prompt (2/2) — the recent beach trip (ranks 1-3) and the family 'camping at the beach' (2e6ddfbd, rank 18) — and the store holds no conflicting versions, so not DUPLICATE_OR_CONFLICT or NOT_RETRIEVED. The answerer counted 1, under-counting the camping-at-beach visit; the miss is at the answer.",
+      "trace_vs_dump": null
+    },
+    {
+      "run": "runC_locomo", "qid": "conv0_q66", "category": "multi-hop",
+      "match_rule": {"type": "keywords", "keywords": ["marshmallow"], "mode": "any"},
+      "label": "ANSWERED_WRONG", "failed_operation": "answer",
+      "failed_operation_filefunc": "memory-benchmarks/benchmarks/locomo/run.py:process_question (answerer; outside Mem0)",
+      "pipeline": {"add": "ok", "date": "ok", "maintenance": "na", "search": "ok", "answer": "fail", "judge": "ok"},
+      "cause_oneline": "The 'roast marshmallows, tell stories' memory is retrieved and in the prompt (rank 14) but the answerer answered only about hiking.",
+      "cause": "Both gold items (roast marshmallows, tell stories) are present in the recorded answerer prompt (2/2) via memory 7219a1fa at rank 14, with no conflicting versions, so not DUPLICATE_OR_CONFLICT or NOT_RETRIEVED. The answerer answered only about hiking and views and omitted the gold activities — an answerer miss.",
+      "trace_vs_dump": null
+    },
+    {
+      "run": "runC_locomo", "qid": "conv0_q85", "category": "single-hop",
+      "match_rule": {"type": "keywords", "keywords": ["adoption"], "mode": "any"},
+      "label": "ANSWERED_WRONG", "failed_operation": "answer",
+      "failed_operation_filefunc": "memory-benchmarks/benchmarks/locomo/run.py:process_question (answerer; outside Mem0)",
+      "pipeline": {"add": "ok", "date": "ok", "maintenance": "na", "search": "ok", "answer": "fail", "judge": "ok"},
+      "cause_oneline": "The 'researching adoption agencies' memory is in the top-200 and prompt (rank 102; best adoption rank 67) but the answerer omitted it.",
+      "cause": "The gold item 'researching adoption agencies' (a73c28c3, rank 102; other adoption memories rank as high as 67) is present in the recorded answerer prompt (1/1), with no conflicting versions, so not DUPLICATE_OR_CONFLICT or NOT_RETRIEVED. The answerer listed conference/art-show/outing plans and omitted adoption — the evidence was retrieved and not used.",
+      "trace_vs_dump": null
+    },
+    {
+      "run": "runC_locomo", "qid": "conv0_q94", "category": "single-hop",
+      "match_rule": {"type": "keywords", "keywords": ["art", "self-expression"], "mode": "all"},
+      "label": "JUDGED_WRONG", "failed_operation": "judge",
+      "failed_operation_filefunc": "memory-benchmarks/benchmarks/locomo/run.py:apply_locomo_judge_to_saved_result (outside Mem0)",
+      "pipeline": {"add": "ok", "date": "ok", "maintenance": "na", "search": "ok", "answer": "ok", "judge": "fail"},
+      "cause_oneline": "Answer contains the exact gold 'art and self-expression'; judged FAIL on a referent the question itself gets wrong.",
+      "cause": "The dataset evidence D4:5 is Caroline describing her own hand-painted bowl ('art and self-expression'), the memory d10ca2cf is retrieved at rank 7, and the recorded answer states 'art and self-expression' while noting the bowl is Caroline's, not Melanie's. The judge failed it for the referent, but the question misattributes the bowl to Melanie — the gold phrase is present in the answer, so the root defect is the benchmark question.",
+      "trace_vs_dump": "The question presupposes a 'Melanie' hand-painted bowl; the dataset turn D4:5 and the stored memory both attribute the hand-painted bowl to Caroline."
+    },
+    {
+      "run": "runC_locomo", "qid": "conv0_q133", "category": "single-hop",
+      "match_rule": {"type": "keywords", "keywords": ["not being able to leave", "unable to leave", "cannot leave", "can't leave"], "mode": "any"},
+      "label": "NEVER_STORED", "failed_operation": "add",
+      "failed_operation_filefunc": "mem0/memory/main.py:_add_to_vector_store (fact extraction via gpt-4o-mini; the image caption WAS in the add input, mem0_trace add.request line 6980, but no fact was extracted from it)",
+      "pipeline": {"add": "fail", "date": "ok", "maintenance": "na", "search": "fail", "answer": "fail", "judge": "ok"},
+      "cause_oneline": "The cafe-sign caption WAS sent to add() (mem0_trace L6980: 'The image shows: ...not being able to leave') but gpt-4o-mini extracted no memory of the sign text.",
+      "cause": "The sign's wording WAS sent to add(): the recorded add.request (mem0_trace line 6980) ends '…[Sharing image - query: me kids park joy love happiness. The image shows: a photo of a sign posted on a door stating that someone is not being able to leave]'. gpt-4o-mini extracted only that Melanie shared a cafe sign (953f562a) and no memory holds the sign's text, so with nothing stored search and answer cannot recover it; the loss is at extraction (add), not the harness input.",
+      "trace_vs_dump": null
+    },
+    {
+      "run": "runC_locomo", "qid": "conv0_q138", "category": "single-hop",
+      "match_rule": {"type": "keywords", "keywords": ["abstract", "blue"], "mode": "all"},
+      "label": "ANSWERED_WRONG", "failed_operation": "answer",
+      "failed_operation_filefunc": "memory-benchmarks/benchmarks/locomo/run.py:process_question (answerer; outside Mem0)",
+      "pipeline": {"add": "ok", "date": "ok", "maintenance": "na", "search": "ok", "answer": "fail", "judge": "ok"},
+      "cause_oneline": "The abstract-blue painting memory is retrieved and in the prompt (rank 5) but the answerer returned a different Caroline painting.",
+      "cause": "An abstract-blue painting memory is present in the recorded answerer prompt (1/1) at rank 5, with no conflicting versions, so not DUPLICATE_OR_CONFLICT or NOT_RETRIEVED. The answerer returned Caroline's colourful-brushstrokes painting instead of the abstract blue one the gold describes; the stored memory attributes the abstract blue painting to Melanie while the question says Caroline shared it, which adds to the confusion.",
+      "trace_vs_dump": "The gold describes an abstract blue painting; the matching stored memory attributes it to Melanie, whereas the question asks what Caroline shared on Oct 13."
+    },
+    {
+      "run": "runC_locomo", "qid": "conv0_q140", "category": "single-hop",
+      "match_rule": {"type": "exact"},
+      "label": "NEVER_STORED", "failed_operation": "add",
+      "failed_operation_filefunc": "mem0/memory/main.py:_add_to_vector_store (fact extraction via gpt-4o-mini; the image caption WAS in the add input, mem0_trace add.request line 7437, but no fact was extracted from it)",
+      "pipeline": {"add": "fail", "date": "ok", "maintenance": "na", "search": "fail", "answer": "fail", "judge": "ok"},
+      "cause_oneline": "The poster caption 'trans lives matter' WAS sent to add() (mem0_trace L7437) but gpt-4o-mini extracted no memory of the poster text.",
+      "cause": "The poster text WAS sent to add(): the recorded add.request (mem0_trace line 7437) ends '…[Sharing image - query: transgender poetry reading trans pride flags. The image shows: a photography of a sign that says trans lives matter]'. gpt-4o-mini extracted only the poetry-reading event (bb42f041) and no memory holds the slogan, so with nothing stored search and answer cannot recover it; the loss is at extraction (add), not the harness input.",
+      "trace_vs_dump": null
+    }
+  ]
+}

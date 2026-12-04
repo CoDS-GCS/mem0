@@ -1,0 +1,1755 @@
+{
+  "run": "runC_locomo",
+  "question_id": "conv0_q11",
+  "category": "multi-hop",
+  "benchmark": "locomo",
+  "question": "Where did Caroline move from 4 years ago?",
+  "question_date": null,
+  "gold": "Sweden",
+  "user_id": "locomo_0_3e48fbac",
+  "answers_by_cutoff": {
+    "top_10": {
+      "verdict": "WRONG",
+      "generated_answer": "Her home country.",
+      "reason": "The generated answer is vague and does not mention Sweden, so it contains none of the gold answer's items."
+    },
+    "top_20": {
+      "verdict": "WRONG",
+      "generated_answer": "From her home country.",
+      "reason": "The generated answer is vague and does not mention Sweden, providing no overlap with the gold answer."
+    },
+    "top_50": {
+      "verdict": "WRONG",
+      "generated_answer": "Her home country.",
+      "reason": "The generated answer is vague and does not specify Sweden, providing no correct item from the gold answer."
+    },
+    "top_200": {
+      "verdict": "WRONG",
+      "generated_answer": "From her home country.",
+      "reason": "The generated answer is vague ('her home country') and does not mention Sweden, so it includes none of the gold answer's items."
+    }
+  },
+  "evidence_turn_refs": [
+    "D3:13",
+    "D4:3"
+  ],
+  "source_turns": [
+    {
+      "ref": "D3:13",
+      "speaker": "Caroline",
+      "session_date": "7:55 pm on 9 June, 2023",
+      "text": "Yeah, I'm really lucky to have them. They've been there through everything, I've known these friends for 4 years, since I moved from my home country. Their love and help have been so important especially after that tough breakup. I'm super thankful. Who supports you, Mel?",
+      "image_caption": null,
+      "note": null,
+      "created": [
+        {
+          "id": "fd231397-1202-45fb-8e57-73f2cb4d8d99",
+          "text": "Caroline has known her friends for 4 years since moving from her home country, and their love and support have been crucial for her, especially after a tough breakup.",
+          "created_at": "2023-06-09T19:55:00+00:00",
+          "contains_gold": false,
+          "rank_in_top_200": 1,
+          "dump_line": 67,
+          "in_dump": true,
+          "event": "ADD",
+          "add_request_line": 809,
+          "add_response_line": 827
+        },
+        {
+          "id": "d4584b49-3987-428a-83bb-bda1b94b410f",
+          "text": "Caroline feels super thankful for her friends' support during challenging times.",
+          "created_at": "2023-06-09T19:55:00+00:00",
+          "contains_gold": false,
+          "rank_in_top_200": "NOT RETRIEVED",
+          "dump_line": 61,
+          "in_dump": true,
+          "event": "ADD",
+          "add_request_line": 809,
+          "add_response_line": 827
+        }
+      ]
+    },
+    {
+      "ref": "D4:3",
+      "speaker": "Caroline",
+      "session_date": "10:37 am on 27 June, 2023",
+      "text": "Thanks, Melanie! This necklace is super special to me - a gift from my grandma in my home country, Sweden. She gave it to me when I was young, and it stands for love, faith and strength. It's like a reminder of my roots and all the love and support I get from my family.",
+      "image_caption": null,
+      "note": null,
+      "created": [
+        {
+          "id": "a06ebadb-bc5e-4715-b6b7-6f175bdb3838",
+          "text": "Caroline's necklace, featuring a cross and a heart, is a special gift from her grandma in Sweden, given to her when she was young. It symbolizes love, faith, and strength, serving as a reminder of her roots and the support she receives from her family.",
+          "created_at": "2023-06-27T10:37:00+00:00",
+          "contains_gold": true,
+          "rank_in_top_200": "NOT RETRIEVED",
+          "dump_line": 88,
+          "in_dump": true,
+          "event": "ADD",
+          "add_request_line": 1045,
+          "add_response_line": 1062
+        }
+      ]
+    }
+  ],
+  "other_gold_memories": [
+    {
+      "id": "1e759356-a7fd-4563-947e-937c60348376",
+      "text": "Caroline treasures a necklace featuring a cross and a heart, which was a gift from her grandma in Sweden, symbolizing love, faith, and strength.",
+      "created_at": "2023-06-27T10:37:00+00:00",
+      "contains_gold": true,
+      "rank_in_top_200": "NOT RETRIEVED",
+      "dump_line": 72,
+      "in_dump": true,
+      "from_turn": "D4:4",
+      "from_turn_date": "10:37 am on 27 June, 2023",
+      "add_request_line": 1063,
+      "add_response_line": 1083
+    }
+  ],
+  "gold_match_rule": "exact gold string \"Sweden\", case-insensitive",
+  "answer_memories_stored": 2,
+  "answer_memories_retrieved": 0,
+  "retrieval": {
+    "search_query": "Where did Caroline move from 4 years ago?",
+    "n_results": 200,
+    "best_evidence_rank": null,
+    "top_200": [
+      {
+        "rank": 1,
+        "score": 0.6424745337992577,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "fd231397-1202-45fb-8e57-73f2cb4d8d99",
+        "text": "Caroline has known her friends for 4 years since moving from her home country, and their love and support have been crucial for her, especially after a tough breakup.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 2,
+        "score": 0.5964246514958735,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "7b3e3aa3-74f4-4ee0-b63a-ed811670be49",
+        "text": "Caroline participated in a school event around June 2, 2023, where she talked about her transgender journey and encouraged students to get involved in the LGBTQ community, reflecting on her progress since starting her transition three years ago.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 3,
+        "score": 0.5673911850752872,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "1b1395b4-ddad-49be-88a8-a617ea737162",
+        "text": "Caroline started playing acoustic guitar about five years ago, finding it a great way to express herself and escape into her emotions.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 4,
+        "score": 0.5673897650752872,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "2f67a971-8f1c-401c-97ba-18fa8be7daf0",
+        "text": "Caroline started playing acoustic guitar about five years ago, finding it a great way to express herself and escape into her emotions.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 5,
+        "score": 0.5673897650752872,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "2c8395a2-0478-4e47-818b-3e19bb138626",
+        "text": "Caroline started playing acoustic guitar about five years ago, finding it a great way to express herself and escape into her emotions.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 6,
+        "score": 0.5671456588283972,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "c10d57dd-75a7-4d51-b2fb-f04945185a2f",
+        "text": "Caroline plays acoustic guitar, which she started about five years ago, and finds it a great way to express herself and escape into her emotions.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 7,
+        "score": 0.5481104728123329,
+        "created_at": "2023-06-27T10:37:00+00:00",
+        "memory_id": "d10ca2cf-445c-4273-8f78-1316bca49d22",
+        "text": "Caroline has a hand-painted bowl made by a friend for her 18th birthday ten years ago, which holds sentimental value and reminds her of art and self-expression.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 8,
+        "score": 0.5131513732254677,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "2bcef8e1-67cf-423e-8d85-f22c7e050548",
+        "text": "Caroline has been playing acoustic guitar for about five years, using it as a way to express her emotions and escape into her feelings.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 9,
+        "score": 0.5124086934068937,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "7171e41d-fc93-44e3-8923-e1cb82614c36",
+        "text": "Caroline has been playing acoustic guitar for about five years, using it as a way to express herself and escape into her emotions.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 10,
+        "score": 0.5123986294068936,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "3780b02a-9f3a-4cfe-a5de-660b39e24cd2",
+        "text": "Caroline has been playing acoustic guitar for about five years, using it as a way to express herself and escape into her emotions.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 11,
+        "score": 0.5117932598717662,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "d5633e9b-90dc-4e2f-9551-6876e4bd8113",
+        "text": "Caroline plays acoustic guitar and has been playing for about five years, using it as a way to express her emotions and escape into her feelings.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 12,
+        "score": 0.4972572787202448,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "3f66ee44-c523-485b-8d5f-6d6ab265b7b7",
+        "text": "Caroline expressed her support for Melanie, stating she is always there for her. She reminisced about having a great time at the Pride festival last year, emphasizing the importance of supportive friends.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 13,
+        "score": 0.49021873510023106,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "972b0947-e580-405c-be6a-b8eca094389a",
+        "text": "Caroline has been creating art since she was around 17 years old, finding it empowering and cathartic. She believes art can express things that are difficult to articulate.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 14,
+        "score": 0.48553098732685174,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "1b43cbe7-a52e-42dc-8dd3-e457c77404d6",
+        "text": "Caroline congratulated Melanie on her wedding day, complimenting how great she looked and wishing her many happy years together.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 15,
+        "score": 0.4788879731385583,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "5ec85ee4-d582-44fe-a93d-f29c679beb6a",
+        "text": "Melanie had a quiet weekend after going camping with her family two weekends ago, enjoying time unplugged with her kids.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 16,
+        "score": 0.4744182570463783,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "399cce4b-ff6c-4f48-b512-e62aa8a2e77d",
+        "text": "Melanie and her kids went camping a few weeks ago, enjoying exploring the forest and hiking.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 17,
+        "score": 0.4669636332254676,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "9cea7861-2f4c-47e0-9825-21ec5561b1a1",
+        "text": "Caroline expressed that the Perseid meteor shower during Melanie's camping trip last year must have been breathtaking.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 18,
+        "score": 0.4479573434613856,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "d6440476-b56d-4446-8459-77ebdae6a2ab",
+        "text": "Melanie has been married for 5 years as of June 2023 and feels time has flown since her wedding day.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 19,
+        "score": 0.4383443805112785,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "9d640c43-b65e-43d2-9602-0eb7d1b02c8c",
+        "text": "Melanie has been married for 5 years as of June 2023, reflecting on how quickly time has passed since her wedding day.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 20,
+        "score": 0.4368434754613856,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "c0f35abf-b6a1-4370-b7fc-15c25c6c3230",
+        "text": "Melanie's family usually visits the beach once or twice a year, cherishing those special times together.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 21,
+        "score": 0.4305788370014378,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "c6dd59fb-2a08-498d-829d-5b3594229b6e",
+        "text": "Melanie's friend adopted a child last year, and although it was a long process, they are now very happy with their new family member. This experience has inspired Melanie to consider adoption as well.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 22,
+        "score": 0.42183392750022336,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "048cc029-614d-4cf4-a955-41c2144359e0",
+        "text": "Melanie's kids were very happy at the beach during their recent visit, which was the best part of the trip for her. They usually go to the beach once or twice a year, making those visits special for family time.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 23,
+        "score": 0.4192354130872996,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "8556fa0a-544d-4ea1-9ecc-3110520429f2",
+        "text": "Melanie has a friend who adopted a child last year and found the process long but rewarding, considering the possibility of adopting herself.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 24,
+        "score": 0.3960158291230768,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "606c3344-e32f-4fcd-8fbc-34ed04a3c271",
+        "text": "Melanie had a blast at the Pride festival last year with friends, highlighting the importance of supportive friends in making life enjoyable.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 25,
+        "score": 0.39259846912307683,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "5bdeffb0-0521-4d37-812d-2904403e3b1d",
+        "text": "Melanie has been creating art for seven years and has found her real muses in painting and pottery, which she finds calming and satisfying.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 26,
+        "score": 0.38893844648711806,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "1db5f717-e61c-4e05-bb6e-9677f5de19b5",
+        "text": "Melanie's best camping memory is from last year when her family saw the Perseid meteor shower, which she found amazing and awe-inspiring as they made wishes while watching the sky light up.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 27,
+        "score": 0.34261423862415025,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "196d7373-2441-4216-8078-25b773259442",
+        "text": "Caroline values having supportive people around her, promoting LGBTQ rights, and aims to live authentically while helping others do the same.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 28,
+        "score": 0.3424692291330852,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "618e6ef3-0d84-4cad-a91d-154a09d65a34",
+        "text": "Caroline values having supportive people around and is committed to promoting LGBTQ rights and living authentically. She aims to help others do the same.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 29,
+        "score": 0.33078820663225816,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "d2015a94-cff5-47f3-a120-5411fa24c905",
+        "text": "Caroline mentors a transgender teen, focusing on building confidence and positive strategies, and they attended an LGBT pride event together in June 2023.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 30,
+        "score": 0.31354922842619654,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "ae87cdcb-bb41-4a73-9c76-3d7bd16ed5aa",
+        "text": "Caroline values representing inclusivity and diversity in her art, using it to advocate for the LGBTQ+ community and promote acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 31,
+        "score": 0.31151135091225235,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "a3130620-64f8-4984-b88c-30684f325e12",
+        "text": "Caroline mentors a transgender teen and they have been working on building confidence and positive strategies together.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 32,
+        "score": 0.3041504141765863,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "986fcf06-acf5-4322-a28e-08139704b30e",
+        "text": "Caroline mentors a transgender teen who is similar to her, focusing on building confidence and finding positive strategies, which has been effective.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 33,
+        "score": 0.25778074299510256,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "e9fe2370-86f2-46b0-8cbc-5796fe8aa033",
+        "text": "Caroline believes that tough times don't last and that hope and love exist, which she learned from 'Becoming Nicole'.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 34,
+        "score": 0.2508192338083599,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "3e2545ee-304e-449d-9718-aacce3cc93c9",
+        "text": "Caroline learned about self-acceptance and finding support from the book 'Becoming Nicole' by Amy Ellis Nutt, which also taught her that tough times don't last and that hope and love exist.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 35,
+        "score": 0.24506123672706387,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "d87da001-9b5c-4d56-b2af-a837d8ab5c8a",
+        "text": "'Becoming Nicole' taught Caroline about self-acceptance, finding support, and that tough times don't last, emphasizing the existence of hope and love.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 36,
+        "score": 0.24464504533638273,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "e38bd38a-2fb9-4c12-ae11-5a4ec492596a",
+        "text": "Caroline's favorite book is 'Becoming Nicole' by Amy Ellis Nutt, which she found inspiring as it tells the true story of a trans girl and her family, giving her hope for her own path.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 37,
+        "score": 0.24432543318273575,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "96af122b-5252-40fd-b76b-47750fa87c53",
+        "text": "Caroline's favorite book is 'Becoming Nicole' by Amy Ellis Nutt, which is an inspiring true story about a trans girl and her family that gave her hope for her own path.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 38,
+        "score": 0.23969189746272992,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "bdb4f40b-9a8a-4ea1-9f83-8364e1a4263a",
+        "text": "Caroline shared an image of a dog sitting in a boat on the water alongside her recommendation of 'Becoming Nicole'.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 39,
+        "score": 0.2309005125052046,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "e5fb19c2-060e-4a2f-8536-97f2b5150b7f",
+        "text": "Caroline loved the book 'Becoming Nicole' by Amy Ellis Nutt, which inspired her with its true story about a trans girl and her family, teaching her self-acceptance and the importance of support.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 40,
+        "score": 0.2293595401722215,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "5851da2c-d894-489a-b7b2-8ad6961fefe7",
+        "text": "Caroline inquired about how Melanie's family has been supportive during her move.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 41,
+        "score": 0.21740995601045868,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "7440efe7-4783-4b27-bf55-05f482710f34",
+        "text": "Caroline passed the adoption agency interviews on October 20, 2023, and is excited about moving towards her goal of having a family through adoption.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 42,
+        "score": 0.21740995601045868,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "1159119f-f633-41e3-9812-81ed64492e2e",
+        "text": "Caroline passed the adoption agency interviews on October 20, 2023, and is excited about moving towards her goal of having a family through adoption.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 43,
+        "score": 0.2130567070235759,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "bf99825c-14c1-4e38-8fa2-7d3c5a93d87f",
+        "text": "Caroline's relationships have changed since her transition; some close friends continued to support her while a few could not handle it. She feels much happier being around those who accept and love her, leading to more genuine relationships.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 44,
+        "score": 0.2103783025163381,
+        "created_at": "2023-05-08T13:56:00+00:00",
+        "memory_id": "49b59be3-7020-4870-88f7-0c34e50837c5",
+        "text": "Caroline plans to continue her education and explore career options, which she finds exciting.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 45,
+        "score": 0.2099505553035701,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "c60639a1-7750-4575-bed8-6a8fc3fce81f",
+        "text": "Caroline feels much happier being around friends who accept and love her, noting that her relationships have changed during her transition.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 46,
+        "score": 0.20922457930357008,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "5b6a4a4a-ff3e-47f6-b4c9-3888db692932",
+        "text": "Caroline is involved in LGBTQ advocacy and is looking forward to more exciting events and initiatives in the future.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 47,
+        "score": 0.20827237130357007,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "326e5cca-bc56-4626-a4ae-32d6b957e67b",
+        "text": "Caroline reflected on her journey, expressing pride in how far she has come in her personal growth and transition.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 48,
+        "score": 0.20823514656790404,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "0f8d0a3e-88da-4e53-be25-42820876407b",
+        "text": "Caroline passed the adoption agency interviews around October 20, 2023, and feels excited and thankful as this is a significant step towards her goal of having a family.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 49,
+        "score": 0.20605777056790403,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "5ddd9f55-147b-4e62-a607-2caa428038fc",
+        "text": "Caroline attended an LGBTQ conference around July 10, 2023, where she connected with people who have gone through similar journeys and felt welcomed in the environment.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 50,
+        "score": 0.20539686656790407,
+        "created_at": "2023-07-03T13:36:00+00:00",
+        "memory_id": "070180f0-5060-49c7-8c89-495b0da7281f",
+        "text": "Caroline is attending a transgender conference in July 2023 to meet others in the community and learn more about advocacy, expressing excitement about the event.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 51,
+        "score": 0.20498613702383855,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "8ac317ef-bbcf-4d37-b89a-e8c81d3606a1",
+        "text": "Caroline is attending a transgender conference in July 2023, expressing excitement about meeting others in the community and learning more about advocacy.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 52,
+        "score": 0.20478282001045872,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "146312ec-f59e-4053-82a8-d6fec650eb73",
+        "text": "Caroline is continuing to volunteer at the youth center, which is an important part of her life where she has made strong connections with people and believes in community support.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 53,
+        "score": 0.20425581470423398,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "f64da9db-7da7-41bb-80cc-a27566d51456",
+        "text": "Caroline is ready to start the adoption process and is excited to provide a safe, loving home for kids who need it, having contacted her mentor for advice.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 54,
+        "score": 0.20417556102383858,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "d54d3697-0254-4ada-afef-afbed54a00cf",
+        "text": "Caroline feels much happier being around friends who accept and love her, noting that her transition has changed her relationships, with some friends providing support while others could not handle it.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 55,
+        "score": 0.20362539456790402,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "a25d6b69-86da-4104-beb8-3e37f6f6b9bc",
+        "text": "Caroline passed the adoption agency interviews on October 20, 2023, and feels excited and thankful about this significant step towards her goal of having a family.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 56,
+        "score": 0.20337233586285225,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "c7650119-4e23-4843-95d0-5d6843054ec1",
+        "text": "Caroline joined a new LGBTQ activist group around July 11, 2023, where she is meeting passionate people about rights and community support, and feels fulfilled by making a real difference.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 57,
+        "score": 0.20281263695960053,
+        "created_at": "2023-05-08T13:56:00+00:00",
+        "memory_id": "00e4ef8c-697b-4e93-88be-00944e97ee57",
+        "text": "Caroline is considering various job options as she continues her education and is excited about the possibilities ahead.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 58,
+        "score": 0.20277662256790405,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "8ee6373c-0dcf-4565-b16e-158ba631405d",
+        "text": "Caroline passed the adoption agency interviews on October 20, 2023, and feels excited and thankful as this is a significant step towards her goal of having a family.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 59,
+        "score": 0.20245475856790404,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "1f7bc3a2-e26f-4c1a-9fae-9137b0bbb3d7",
+        "text": "Caroline reached out to Melanie, mentioning that a lot has been going on since they last talked, indicating a significant time gap in their communication.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 60,
+        "score": 0.20244973328407898,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "1fb14df3-5be2-4dfd-a415-44bd7ff0412f",
+        "text": "Caroline joined a new LGBTQ activist group on July 18, 2023, where she is meeting many passionate individuals about rights and community support, finding it fulfilling and impactful.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 61,
+        "score": 0.20229433564920005,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "67d15b33-232e-4f16-b774-68d2d15ffd8a",
+        "text": "Caroline attended an LGBTQ conference on July 10, 2023, where she met and connected with people who have gone through similar journeys, feeling accepted in a welcoming environment.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 62,
+        "score": 0.20212815570891346,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "370acdf8-fdea-4e84-a888-1203f802e0a4",
+        "text": "Caroline is continuing to volunteer at the youth center, which she considers an important part of her life, and she has made strong connections with people there.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 63,
+        "score": 0.20190518761153217,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "6676643c-17b0-4ec1-8a66-ca0a458e8fe9",
+        "text": "Caroline had a picnic with friends last week, appreciating their support during her transition.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 64,
+        "score": 0.20144931964920007,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "652775ce-9cb5-4689-b1a1-78f2830a77be",
+        "text": "Caroline attended an LGBTQ conference on July 10, 2023, where she connected with people who have gone through similar journeys and felt a strong sense of acceptance in a welcoming environment.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 65,
+        "score": 0.20118143302383856,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "70f2304f-cdd5-4e60-9fb2-0736884d78ef",
+        "text": "Caroline attended a pride parade a few weeks before July 15, 2023, where she felt accepted and happy being around people who celebrated her, making it a top memory for her.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 66,
+        "score": 0.2011659690238386,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "33a71923-c2e5-40b4-aa60-47252896ffae",
+        "text": "Caroline attended a pride parade a few weeks before July 15, 2023, where she felt accepted and happy being around people who celebrated her, making it a top memory for her.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 67,
+        "score": 0.20067721695960056,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "63b3c351-881b-4011-a455-5f9847e73f0d",
+        "text": "Caroline had a picnic with her friends last week, appreciating the support from her friends and family during her transition.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 68,
+        "score": 0.20066913350152377,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "4b34e36a-cfce-4814-9563-b548910aa16e",
+        "text": "Caroline is excited to start her adoption journey, which has been a dream of hers to provide a safe and loving home for children in need.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 69,
+        "score": 0.20029945434604474,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "0153f30a-9593-4c20-b405-59f9a0b75222",
+        "text": "Caroline attended an LGBTQ conference around July 10, 2023, where she felt accepted and connected with people who have gone through similar journeys, appreciating the welcoming environment.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 70,
+        "score": 0.20009596677780733,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "0f5b6b2a-3e91-4094-b9c4-0243bf2e7b6d",
+        "text": "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' around July 11, 2023, where she is meeting passionate people and making a difference in rights and community support.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 71,
+        "score": 0.20006803477780735,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "b2f8195a-da64-4765-a136-2b2d7a6a75b2",
+        "text": "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' around July 11, 2023, where she is meeting passionate people and making a difference in rights and community support.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 72,
+        "score": 0.20006803477780735,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "ad1050b5-062e-4ed1-9fc6-664b6431fd77",
+        "text": "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' around July 11, 2023, where she is meeting passionate people and making a difference in rights and community support.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 73,
+        "score": 0.2000541815015237,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "811e6109-aa3d-41f8-ad7d-3095fb311c78",
+        "text": "Caroline is dedicated to continuing her volunteering at the LGBTQ+ youth center, which she considers an important part of her life, and she has made strong connections with people there.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 74,
+        "score": 0.19959261056790406,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "b2cc928d-df3d-43db-9d03-a19c76350e1a",
+        "text": "Caroline attended an LGBTQ conference on July 10, 2023, where she connected with people who have gone through similar journeys and felt it was a welcoming environment.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 75,
+        "score": 0.19949384702357592,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "c7832297-dccd-482b-84e6-07323ad63cb1",
+        "text": "Caroline applied to adoption agencies around August 23, 2023, taking the first step towards becoming a mom and feeling excited but nervous about the responsibility of parenting.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 76,
+        "score": 0.19930413477780734,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "7cc54c47-f45d-487c-b465-08556c1aa853",
+        "text": "Caroline attended a council meeting for adoption on July 14, 2023, which she found inspiring and emotional, as many people expressed their desire to create loving homes for children in need. This experience made her even more determined to adopt.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 77,
+        "score": 0.19930257917722288,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "d0f9ac1e-3bfa-408c-83c5-880c81df16ff",
+        "text": "Caroline attended a pride parade on August 11, 2023, where she felt inspired by the crowd celebrating love and acceptance, which motivated her to continue fighting for LGBTQ rights.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 78,
+        "score": 0.19913397328407895,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "6e6621cf-6d6b-4df8-9eeb-13d2384bbdb0",
+        "text": "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' around July 11, 2023, where she is meeting passionate individuals dedicated to rights and community support.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 79,
+        "score": 0.19886819570891345,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "7fd3e9eb-617b-4523-9c37-b857628cc5cf",
+        "text": "Caroline attended an LGBTQ+ pride event around June 2023, feeling encouraged by the love and acceptance she experienced there.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 80,
+        "score": 0.19883377088447668,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "70be7461-42a0-46bf-a750-e5fe7794b79c",
+        "text": "Caroline has always had a love for horses.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 81,
+        "score": 0.1987089280104587,
+        "created_at": "2023-07-03T13:36:00+00:00",
+        "memory_id": "e893551c-5c05-40ff-90fb-725a52972424",
+        "text": "Caroline attended an LGBTQ+ pride parade around June 26, 2023, which made her feel a sense of belonging and showcased the growth of the community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 82,
+        "score": 0.19861984102383856,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "1be8fe27-37f9-49c6-a05a-be1b99667151",
+        "text": "Caroline attended a pride parade a few weeks before July 15, 2023, where she felt accepted and happy being around people who celebrated her, making it a top memory.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 83,
+        "score": 0.19823420256790403,
+        "created_at": "2023-07-03T13:36:00+00:00",
+        "memory_id": "8a6e6610-a53f-45fd-a9b7-c4534db1e5d2",
+        "text": "Caroline attended an LGBTQ+ pride parade around June 26, 2023, where she felt a sense of belonging and was amazed by the happiness and growth of the community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 84,
+        "score": 0.19803994495960056,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "a37bd319-165f-4cca-977c-3ef6b333cfaf",
+        "text": "Caroline feels proud of her authentic self after a long journey of self-discovery and transition.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 85,
+        "score": 0.19798710902383856,
+        "created_at": "2023-05-25T13:14:00+00:00",
+        "memory_id": "8096d24d-9108-4c8c-92f0-4d6b56af7c31",
+        "text": "Caroline's goal is to give children a loving home, and she feels grateful for the support from friends and mentors as she works to turn her dream of adoption into a reality.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 86,
+        "score": 0.19764405570891347,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "43f33b51-9f2b-473c-8d30-6377152dcf43",
+        "text": "Caroline attended a pride parade a few weeks prior to July 15, 2023, which she considers a special memory.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 87,
+        "score": 0.1974821430235759,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "18671f1e-e516-4223-962f-af2ca08c3f6c",
+        "text": "Caroline took the first step towards becoming a mom by applying to adoption agencies around August 23, 2023, feeling excited but also nervous about the responsibility of parenting.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 88,
+        "score": 0.19728314761153215,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "16f2ea4a-a226-4aac-85a8-579d5a72d1cf",
+        "text": "Melanie asked Caroline how it feels to take this step towards adoption and inquired if she has any pets.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 89,
+        "score": 0.19696293477780735,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "d59112b6-c3a3-4457-8608-d95da9a39c42",
+        "text": "Caroline attended a council meeting for adoption on July 7, 2023, which she found inspiring and emotional, as many people wanted to create loving homes for children in need, making her more determined to adopt.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 90,
+        "score": 0.19696293477780735,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "8857d789-0876-445f-9335-8947a033d9ca",
+        "text": "Caroline attended a council meeting for adoption on July 7, 2023, which she found inspiring and emotional, as many people wanted to create loving homes for children in need, making her more determined to adopt.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 91,
+        "score": 0.19690527302383856,
+        "created_at": "2023-05-25T13:14:00+00:00",
+        "memory_id": "a51061e1-2f82-4e19-8bfc-77eb7340745b",
+        "text": "Melanie expressed confidence in Caroline's caring nature and believes that the children she adopts will receive all the love and stability they need as she embarks on this new chapter.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 92,
+        "score": 0.1967999430235759,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "1a0c0486-2cb6-4fea-9d52-4200a7b7f73b",
+        "text": "Caroline attended a pride parade on August 11, 2023, which inspired her with its energy and love, reinforcing her commitment to fighting for LGBTQ rights.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 93,
+        "score": 0.19667982502383857,
+        "created_at": "2023-06-27T10:37:00+00:00",
+        "memory_id": "7d532a2d-8d56-47ca-ae35-ebf337dc9a2b",
+        "text": "Caroline expressed her happiness for Melanie's enjoyable family camping trip in the mountains around June 20, 2023, and inquired about the fun experiences during the trip.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 94,
+        "score": 0.19657124902383855,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "23e1c451-5624-424a-841b-73c5548f1ff5",
+        "text": "Caroline attended a pride parade a few weeks before July 15, 2023, where she felt accepted and happy being around people who celebrated her, marking it as a top memory.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 95,
+        "score": 0.1959883384880101,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "7d6d8380-fa5b-4797-a043-b44aafd50e64",
+        "text": "Melanie asked Caroline about her vision for the future regarding her adoption journey.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 96,
+        "score": 0.19593720634604472,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "485e35c8-f3eb-4d39-879c-b2f299ba975a",
+        "text": "Caroline attended a pride parade on August 11, 2023, which she found inspiring and filled with energy and love, reinforcing her commitment to standing up for equality.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 97,
+        "score": 0.19549072663999595,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "7564dfaa-5b06-4d67-acc7-9d5b959096a4",
+        "text": "Caroline appreciates being part of a community where she feels accepted, loved, and supported, which has made a significant difference in her life.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 98,
+        "score": 0.19548693056790403,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "934dec3d-1b6c-4afd-a59d-50db4feb930c",
+        "text": "Caroline went hiking around August 18, 2023, and encountered a bad situation with some people, which upset her. She attempted to apologize to them afterward.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 99,
+        "score": 0.1950322950235759,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "875b891e-1c30-4f9a-a901-16eb729b140a",
+        "text": "Caroline is continuing to volunteer at the LGBTQ+ youth center, which she considers an important part of her life. She has made strong connections with people there and believes in the importance of community and supporting each other.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 100,
+        "score": 0.19473919302383857,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "6af6ae50-6655-4084-a971-33102c7aea43",
+        "text": "Caroline took the first step towards becoming a mom by applying to adoption agencies around August 23, 2023, feeling ready to give her love to a child.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 101,
+        "score": 0.19461399728407897,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "7320398b-809c-40e9-8544-226a052da418",
+        "text": "Caroline felt powerful giving her talk at the school event around June 2, 2023, where she shared her journey and struggles since coming out, inspiring the audience to be better allies.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 102,
+        "score": 0.19447171856790404,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "7e0cc5ea-d064-4d13-a145-80e07931073b",
+        "text": "Caroline attended a council meeting for adoption on July 7, 2023, which she found inspiring and emotional, reinforcing her determination to adopt.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 103,
+        "score": 0.19417256102383856,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "384a7045-dd7d-488f-aa34-65cfdd65a3e2",
+        "text": "Caroline applied to adoption agencies around August 23, 2023, taking the first step towards becoming a mom and feeling ready to give love to a child.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 104,
+        "score": 0.19393465434604473,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "68655016-603c-4b99-b1ba-cfdfb7172788",
+        "text": "Caroline attended a pride parade a few weeks before July 15, 2023, and shared a photo of the event showing people walking down the street with a rainbow flag.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 105,
+        "score": 0.19381577750152373,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "c71ad283-6f33-4fd4-9aef-cd776960f6b2",
+        "text": "Caroline is committed to continuing her volunteering at the youth center, believing in the importance of community and supporting each other.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 106,
+        "score": 0.1936623550235759,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "56768ad6-fcf4-465f-b929-d8e3752b5fbb",
+        "text": "Caroline found self-acceptance after a long process and is now ready to offer love and support to those in need, feeling empowered to make a positive difference in their lives.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 107,
+        "score": 0.19356493856790405,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "bd4f3e7a-43f2-4d3f-819a-2d8c2e738b5c",
+        "text": "Caroline went hiking around August 18, 2023, and encountered a difficult situation with some people, which bothered her. She attempted to apologize to them afterward.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 108,
+        "score": 0.19354601702383856,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "51eac30e-6f70-4620-a90c-5e51f20bee52",
+        "text": "Caroline shared a photo of a family gathering from the previous week, showing a group of friends and family posing for a picture in a yard.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 109,
+        "score": 0.1930847281722215,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "97af7c6a-93cc-4fb2-aec0-5e909955dd04",
+        "text": "Caroline wants to live authentically and help others do the same.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 110,
+        "score": 0.19288311056790403,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "322e1007-0db1-468e-8b6f-2d632dc30787",
+        "text": "Caroline had a day out with friends last weekend where they went biking and saw some interesting sights, describing the experience as refreshing.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 111,
+        "score": 0.19239908883594276,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "94480098-fda4-41a1-8fb3-038dbecedef2",
+        "text": "Caroline and her mentee had a great time at the LGBT pride event around June 2023.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 112,
+        "score": 0.1912459280104587,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "68702a3b-608d-4d80-9edb-a1f46b5c3137",
+        "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting inspired by her visit to the beach last week.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 113,
+        "score": 0.1912313840104587,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "295d9f2d-e5d0-424d-a7bf-56679d7f9d58",
+        "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting inspired by her visit to the beach last week.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 114,
+        "score": 0.19099026761153218,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "07ec2e02-a130-4562-8830-d20f6ea5fc18",
+        "text": "Caroline had a picnic with friends last week, which she enjoyed and appreciated as part of her support system.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 115,
+        "score": 0.19058066883594274,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "6b62d577-9e1a-48d6-81fa-88aa97943593",
+        "text": "Caroline expressed that family love and support is the best around July 15, 2023.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 116,
+        "score": 0.1904435713035701,
+        "created_at": "2023-05-08T13:56:00+00:00",
+        "memory_id": "1941deea-6084-4016-a1af-6b1a13bcbf30",
+        "text": "Caroline feels accepted and has gained the courage to embrace herself after attending the LGBTQ support group.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 117,
+        "score": 0.19015927586285225,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "72189493-eced-4174-b124-926a04ee1986",
+        "text": "Caroline attended a pride parade on August 11, 2023, which she described as awesome, filled with energy and love, making her feel proud and reminding her of the importance of standing up for equality.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 118,
+        "score": 0.18973597350152377,
+        "created_at": "2023-05-25T13:14:00+00:00",
+        "memory_id": "a73c28c3-c1ee-4ff7-ae02-27466245fce1",
+        "text": "Caroline is researching adoption agencies as it has been her dream to have a family and provide a loving home to children in need.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 119,
+        "score": 0.1892942971125104,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "46db2b4a-282d-4acf-84c1-325a897a1ff2",
+        "text": "Caroline wants to help make a difference in the LGBTQ community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 120,
+        "score": 0.18879076401045872,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "6ba60954-dd5e-47ec-b8a7-4078345b667a",
+        "text": "Caroline feels motivated by the love and support she has received throughout her journey and aims to promote understanding and acceptance by sharing her story.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 121,
+        "score": 0.1886721110235759,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "f5c1871e-1231-4b15-98a7-7469f981bfad",
+        "text": "Caroline felt accepted and happy at the LGBTQ+ pride parade she attended a few weeks prior to July 15, 2023, being around people who celebrated her, making it a top memory.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 122,
+        "score": 0.18865330234604474,
+        "created_at": "2023-06-27T10:37:00+00:00",
+        "memory_id": "5218547d-3fd3-42bf-958c-ed404dc31694",
+        "text": "Caroline has become passionate about mental health and creating a safe, inviting space for people to grow, inspired by the positive impact of counseling and support groups on her life.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 123,
+        "score": 0.18824881683594274,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "83aaec2b-dfbe-4348-846d-17e55e8c8975",
+        "text": "Caroline and her mentee had a great time at the LGBT pride event in June 2023.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 124,
+        "score": 0.18814540538930885,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "71ab95cf-08e3-4187-8935-f773a3c0f36e",
+        "text": "Caroline plans to continue volunteering at the LGBTQ+ youth center, believing in the importance of community and support.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 125,
+        "score": 0.1880825011125104,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "9deaa583-5249-40ab-8fdf-618cea30e02c",
+        "text": "Caroline inquired about other summer traditions that Melanie's family does together.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 126,
+        "score": 0.18704354502383855,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "2c0608a5-54e3-4288-a1cf-6202e803ec50",
+        "text": "Caroline went hiking the week of August 20, 2023, and encountered a difficult situation with some people, which bothered her. She attempted to apologize to them afterward.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 127,
+        "score": 0.18700811856790406,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "f06db149-edc5-41a7-a68b-4a1557f26cd0",
+        "text": "Caroline contacted her mentor for adoption advice and feels ready to become a mom, expressing excitement about sharing her love and family.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 128,
+        "score": 0.18697480764920005,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "c89abcd8-e92f-4312-a738-f93f37753770",
+        "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting inspired by her visit to the beach last week, where she captured the calming feeling of the sunset.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 129,
+        "score": 0.1869369270235759,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "11d06839-edd7-4396-8fc6-59f0d0d189fd",
+        "text": "Caroline attended a pride parade on August 11, 2023, and felt a strong sense of energy and love, which reminded her of the importance of standing up for equality.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 130,
+        "score": 0.18686543750152376,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "2eab7470-d68d-43b7-98fa-c9c406bf25ec",
+        "text": "Caroline's activist group holds regular meetings and plans events and campaigns to support each other and advocate for positive changes.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 131,
+        "score": 0.18681537930357006,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "52647e7c-c18f-49b3-9969-1672681f26a2",
+        "text": "Caroline shared a photo of a family posing for a picture in a yard, taken during a meetup last week.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 132,
+        "score": 0.1866805790235759,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "ed0a5001-a845-4717-a987-e5cdd6b57552",
+        "text": "Caroline found the journey to self-acceptance challenging but is now ready to offer love and support to those in need, feeling empowered to make a positive difference in their lives.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 133,
+        "score": 0.18664758770891346,
+        "created_at": "2023-07-03T13:36:00+00:00",
+        "memory_id": "0ec8f35f-55e8-4992-ae04-17163add6a71",
+        "text": "Caroline attended an LGBTQ+ pride parade last week, which made her feel a sense of belonging and showcased the growth of the community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 134,
+        "score": 0.18650000483594273,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "9233fcf9-7e78-4113-92f9-d4aaee6b26f7",
+        "text": "Caroline had a day out biking with friends last weekend, which she found refreshing and enjoyable.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 135,
+        "score": 0.1863029160104587,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "9475489d-5c49-49fb-9a00-49404205d9cb",
+        "text": "Caroline used to go horseback riding with her dad as a child, enjoying the experience of feeling the wind through the fields, and has always had a love for horses.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 136,
+        "score": 0.1862968360104587,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "af8b4e81-65f6-42db-bcac-c3a5da1586a0",
+        "text": "Caroline used to go horseback riding with her dad as a child, enjoying the experience of feeling the wind through the fields, and has always had a love for horses.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 137,
+        "score": 0.18595186495960053,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "0f27c473-dbca-48d0-b0ce-46648cdac060",
+        "text": "Caroline used to go horseback riding with her dad as a child, which she found special and developed a love for horses.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 138,
+        "score": 0.18522753570891345,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "c9559378-1895-4979-a29d-8e16c2f222e3",
+        "text": "Caroline and her mentee attended an LGBT pride event in June 2023, which was encouraging and filled with love and acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 139,
+        "score": 0.18516554502383858,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "716459ab-6fbf-4dac-a1ab-2ceab5f53c68",
+        "text": "Caroline is still looking into counseling and mental health jobs as of July 12, 2023, motivated by the importance of providing people with someone to talk to.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 140,
+        "score": 0.18515605328407897,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "482ac36b-8c8a-48e7-9d77-f321db95f0c5",
+        "text": "Caroline has been looking into counseling or mental health work more since her last chat, driven by her passion for helping people and making a positive impact. She finds the work tough but really rewarding.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 141,
+        "score": 0.18510401451633812,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "ba771c7a-d9a1-434b-8427-c36395bc2965",
+        "text": "Caroline appreciates the support of those close to her, acknowledging that their encouragement has shaped who she is today.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 142,
+        "score": 0.18502706495960056,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "526fed4b-a3e3-4825-bdf0-4525b479843e",
+        "text": "Caroline believes that life is all about creating memories and is excited for the upcoming trip with Melanie.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 143,
+        "score": 0.18482975570891344,
+        "created_at": "2023-06-27T10:37:00+00:00",
+        "memory_id": "b8dd53f8-e7ff-428c-b5f8-b0adae799e01",
+        "text": "Caroline is looking into a career in counseling and mental health to help people who have gone through similar experiences as her.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 144,
+        "score": 0.18482975570891344,
+        "created_at": "2023-07-03T13:36:00+00:00",
+        "memory_id": "6b1c6ccc-bcce-46af-b651-8fe9a5b69e88",
+        "text": "Caroline is looking into a career in counseling and mental health to help people who have gone through similar experiences as her.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 145,
+        "score": 0.18469739328407897,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "cb93a074-7452-485a-be11-67f1c05da0e6",
+        "text": "Melanie expressed admiration for Caroline's decision to provide a home for needy children, emphasizing that it is a loving way to build a family and that the children will be supported and happy in their new home.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 146,
+        "score": 0.18468190317722286,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "2fac04f6-531f-4efd-a016-39e6dbae55e2",
+        "text": "Caroline attended an LGBTQ pride event around July 2023, which she found encouraging due to the love and acceptance present there, and she shared a photo of a woman holding a rainbow umbrella at the event.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 147,
+        "score": 0.18460457570891345,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "66ab8838-5f77-4044-9bf2-e97899b349e1",
+        "text": "Caroline has a strong support system consisting of friends, family, and mentors who motivate her and give her the strength to push on.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 148,
+        "score": 0.18455765570891344,
+        "created_at": "2023-07-03T13:36:00+00:00",
+        "memory_id": "50eb1c21-cbea-41f2-8f2c-f2a931f7bca0",
+        "text": "Caroline is learning to play the piano as a creative outlet, expressing her excitement about this new endeavor.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 149,
+        "score": 0.18409755738930883,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "5bdb4b54-c2e3-43e6-9edb-c101e3295c8e",
+        "text": "Caroline appreciates the support of those close to her, stating their encouragement has significantly contributed to her personal growth and identity.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 150,
+        "score": 0.18405762950152377,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "29c56ad3-fd41-4c41-a4f9-37bcbe2ab17e",
+        "text": "Caroline believes in community and supporting each other, expressing her desire to keep making a difference through her volunteer work.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 151,
+        "score": 0.18398935170891345,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "f40820f8-db27-4a00-8bbf-4072d11fb321",
+        "text": "Caroline's friends, family, and mentors are her support system, providing her with motivation and strength to continue her journey.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 152,
+        "score": 0.1839537784880101,
+        "created_at": "2023-07-03T13:36:00+00:00",
+        "memory_id": "fa4d89d9-7947-4ea8-97b9-003c3cbc8675",
+        "text": "Caroline is learning to play the piano as a creative outlet.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 153,
+        "score": 0.1839316304880101,
+        "created_at": "2023-07-03T13:36:00+00:00",
+        "memory_id": "4a18af92-c3ef-483c-9513-7968c42699b7",
+        "text": "Caroline is learning to play the piano as a creative outlet.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 154,
+        "score": 0.18380514102383855,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "f7e7a1a7-258e-4325-9609-41af30de9e76",
+        "text": "Caroline hopes to build her own family by providing a loving home for children who haven't had that before, viewing adoption as a way to give back and show love and acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 155,
+        "score": 0.18380416102383856,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "f86e4c86-dd0a-4b72-ada6-d767ba37bd8f",
+        "text": "Caroline shared a recent piece of art she made, featuring colorful brush strokes with a red and blue background, around September 13, 2023.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 156,
+        "score": 0.1837456113035701,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "565521ff-64fc-4f80-8a1f-a4d549ca2a7e",
+        "text": "Caroline feels that being herself and living honestly is freeing, allowing her to accept who she is and be content.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 157,
+        "score": 0.1833881280104587,
+        "created_at": "2023-05-08T13:56:00+00:00",
+        "memory_id": "fbc6e5ef-752f-4059-8a2b-9db7547cfb9f",
+        "text": "Caroline is keen on pursuing a career in counseling or working in mental health to support individuals with similar issues.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 158,
+        "score": 0.18336366234604476,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "789a4633-5ace-4b83-afa8-701fb6511dbf",
+        "text": "Caroline has been volunteering at an LGBTQ+ youth center, finding it gratifying to talk to young people with similar experiences and emphasizing the importance of kindness and support.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 159,
+        "score": 0.18330749295960055,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "6f0345e1-7aad-4b70-8718-2e29c2b4105d",
+        "text": "Caroline acknowledged the long road to self-acceptance and expressed pride in how far she has come.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 160,
+        "score": 0.18312185161153216,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "be57003b-fbbc-4405-9d31-be0589a9f58d",
+        "text": "Caroline is having an LGBTQ art show next month featuring her paintings, which she is excited about.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 161,
+        "score": 0.18311986370891345,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "5a19794f-43d8-4a5b-8bc8-d1ef53631b4a",
+        "text": "Caroline finds being part of a supportive community where she feels accepted and loved to be very meaningful, significantly impacting her life.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 162,
+        "score": 0.1831100600104587,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "9b139e1c-c6c3-4d9c-a4b7-a386dacb5769",
+        "text": "Caroline's dream is to create a safe and loving home for needy kids, believing that love and acceptance should be everyone's right.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 163,
+        "score": 0.18305954502383856,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "07240c3e-15a1-42b6-a214-377729a7a4bb",
+        "text": "Caroline is interested in pursuing a career in counseling and mental health to help others, motivated by her own struggles with mental health and the support she received during that time.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 164,
+        "score": 0.1828923960104587,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "91a79e79-6ea1-4d58-b6a4-2379e2dd31e6",
+        "text": "Melanie expressed happiness for Caroline's progress in the adoption process and shared that figurines she bought recently remind her of family love.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 165,
+        "score": 0.18277728318191913,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "28122bb1-410f-46e7-acdc-5c6867e16280",
+        "text": "Caroline appreciates the importance of friendship and compassion, feeling lucky to have her friends and family supporting her during her transition.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 166,
+        "score": 0.1827616600104587,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "7e013531-3ec2-42fa-bacf-580548ebd782",
+        "text": "Caroline's dream is to create a safe and loving home for children in need, believing that love and acceptance should be everyone's right.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 167,
+        "score": 0.18269309930357008,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "60278d52-c786-4e36-a221-0f3c7102d156",
+        "text": "Caroline and Melanie have not seen each other for a long time, indicating a significant time gap in their communication.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 168,
+        "score": 0.18251560364920005,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "46df858a-179f-4d42-bddd-b380bdb428b5",
+        "text": "Caroline is looking forward to organizing a talent show for the kids at the youth center in September 2023, excited to see their fun and pride in showcasing their talents.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 169,
+        "score": 0.18233283170891346,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "eacd8f8e-98c2-43ad-bc4d-c4fdaa10bd8f",
+        "text": "Caroline believes in the importance of community and supporting each other, and she wants to keep making a difference through her volunteering efforts.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 170,
+        "score": 0.18223579750152374,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "d1feafee-fe74-4243-a08e-4aeb38078242",
+        "text": "Caroline's dream is to create a safe and loving home for children, believing that love and acceptance should be everyone's right.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 171,
+        "score": 0.18222981750152373,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "c16324f9-c9e1-4b0d-9d06-3315dcd1f249",
+        "text": "Caroline's dream is to create a safe and loving home for children, believing that love and acceptance should be everyone's right.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 172,
+        "score": 0.18197137711251038,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "bac09498-4707-4fb0-bab0-d668bfe8daf9",
+        "text": "Caroline asked Melanie what got her into running.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 173,
+        "score": 0.1819650305163381,
+        "created_at": "2023-05-25T13:14:00+00:00",
+        "memory_id": "450f92e6-3a27-4178-b357-9e22c51986f3",
+        "text": "Caroline is feeling hopeful and optimistic about the adoption process, despite it being a lot to take in.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 174,
+        "score": 0.1818885910235759,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "4b6f97cb-d28b-416a-9cf8-4e36920f6290",
+        "text": "Caroline's dream is to create a safe and loving home for children in need, emphasizing that love and acceptance should be everyone's right and that she wants these children to experience it.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 175,
+        "score": 0.1818378600104587,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "18178185-2069-4811-8dc7-c177b500a2ab",
+        "text": "Caroline painted a sunset after visiting the beach around August 18, 2023, inspired by the calming colors of the sunset.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 176,
+        "score": 0.18183337328407895,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "f78f8cb1-7440-4ecf-957f-0806dceeb5c7",
+        "text": "Caroline hopes to build her own family through adoption, aiming to provide a loving home for children who haven't had that before, viewing it as a way of giving back and showing love and acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 177,
+        "score": 0.18182605079290576,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "7825e376-c999-471b-9661-5910be001388",
+        "text": "Caroline appreciates having supportive people around her during challenging times.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 178,
+        "score": 0.1815735240104587,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "ac9cdd27-97ff-422e-a3c0-2369b3678684",
+        "text": "Caroline's LGBTQ activist group holds regular meetings, plans events, and campaigns to support each other and invest in positive changes.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 179,
+        "score": 0.18156563964920006,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "f19ea7d2-6f73-46bf-8b4a-a0429b675eff",
+        "text": "Caroline is mentoring a transgender teen, focusing on building confidence and positive strategies, which has been effective. They attended an LGBT pride event together last month.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 180,
+        "score": 0.1812385771125104,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "435f4e14-a481-4ac5-a24a-7f186c505512",
+        "text": "Caroline asked Melanie how she is doing in finding peace.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 181,
+        "score": 0.18108340330357006,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "167a17b0-2eee-4035-b087-316cf2bf4c5e",
+        "text": "Caroline is planning to have an LGBTQ art show next month in August 2023, showcasing her paintings.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 182,
+        "score": 0.18096270550152377,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "d9ee960b-f8ad-4932-aaa2-d3049eef6251",
+        "text": "Caroline appreciates her support network during her transition, stating they have given her love, guidance, and acceptance, which has been instrumental in her growth.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 183,
+        "score": 0.180799590567904,
+        "created_at": "2023-06-27T10:37:00+00:00",
+        "memory_id": "ddc07a6f-96e0-4e5a-ae4c-f4fa95d34125",
+        "text": "Caroline wants to pursue a career in counseling and mental health to help others who have gone through similar experiences, motivated by her own journey and the support she received.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 184,
+        "score": 0.18075085161153218,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "97b1772a-c16a-44ae-b752-cf98cabf97a7",
+        "text": "Caroline asked Melanie if she has any experience with adoption or knows anyone who has gone through the process.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 185,
+        "score": 0.18066019283594276,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "57911f85-5c34-4587-8e1c-f131451cb412",
+        "text": "Melanie will start thinking about activities for their planned summer outing with Caroline.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 186,
+        "score": 0.18051139130357008,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "090e36dd-53ed-4dec-999e-c060812b8e9b",
+        "text": "Caroline expressed excitement about making awesome memories with Melanie during their planned summer outing.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 187,
+        "score": 0.18049257750152375,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "a7ff0656-9946-451e-8bda-91cd78b6ca33",
+        "text": "Caroline's LGBTQ activist group has regular meetings and plans events and campaigns to support each other and invest in positive changes.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 188,
+        "score": 0.18046965570891343,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "d06250ff-1f8e-4296-aa3c-2a9c30cf484a",
+        "text": "Melanie praised Caroline for her authenticity and commitment to helping others, wishing her the best on her adoption journey.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 189,
+        "score": 0.1802797960104587,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "8b832f1c-8e07-4d18-81d3-1bc3930b5a76",
+        "text": "Caroline's dream is to create a safe and loving home for children through adoption, believing that love and acceptance should be everyone's right.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 190,
+        "score": 0.18026697130357008,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "afa26f29-a8e4-4139-b6e1-d171ecf41acb",
+        "text": "Caroline expressed that her support network has been amazing, providing love, guidance, and acceptance throughout her journey.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 191,
+        "score": 0.18025338495960055,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "94aab018-bfa5-469a-9c56-0e807c45808d",
+        "text": "Caroline expressed that family support is huge and inquired about what other activities Melanie's family enjoys doing together.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 192,
+        "score": 0.18015591034604475,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "64ca3d23-1f02-4766-b4ea-b94640e63898",
+        "text": "Caroline expressed that finding self-acceptance was a long process, but she is now ready to offer love and support to those in need, feeling empowered to make a positive difference in someone's life.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 193,
+        "score": 0.18013474502383858,
+        "created_at": "2023-07-03T13:36:00+00:00",
+        "memory_id": "8081d711-7161-4ac6-9c40-077a38b11918",
+        "text": "Caroline feels motivated by her experiences at the pride parade and wants to use her story to help others, reinforcing her interest in counseling and mental health.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 194,
+        "score": 0.18012440670423396,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "7421bd2b-461d-4bb7-a980-2b29f961b9e7",
+        "text": "Caroline volunteered at an LGBTQ+ youth center, finding it gratifying to talk to young people and share her story, which reminded her of her own past struggles.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 195,
+        "score": 0.18012001695960056,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "07310b74-b27c-4b3c-9c1b-a6b2b9175279",
+        "text": "Caroline is putting together an LGBTQ art show next month in September 2023, where she will showcase her paintings.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 196,
+        "score": 0.17984270495960056,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "8a264243-7829-408f-80ea-0aaa54c54adb",
+        "text": "Caroline feels supported by people around her during her transition, which contributes to her sense of freedom in expressing herself.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 197,
+        "score": 0.17969839961153217,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "fa4be142-2f5c-46aa-a6eb-a98f1dc452be",
+        "text": "Caroline feels blessed with love and support throughout her journey and wants to pass it on to others.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 198,
+        "score": 0.17968212234604475,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "8b41b03c-03e3-4aee-90cb-1533104f3183",
+        "text": "Caroline expressed that finding self-acceptance was a long process, but she is now ready to offer love and support to those who need it, feeling empowered to make a positive difference in someone's life.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 199,
+        "score": 0.17962681570891345,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "106bcbed-ff45-4a29-b386-4b6be6afb6e2",
+        "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting, which she shared with Melanie.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 200,
+        "score": 0.17950912883594275,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "e3c06d12-6ca7-4b9d-83f3-8382cd561b63",
+        "text": "Melanie congratulated Caroline on her journey towards adoption and expressed excitement about her readiness to become a mom.",
+        "is_answer_memory": false
+      }
+    ]
+  },
+  "answerer": {
+    "prompt_evidence": {
+      "in_prompt": false,
+      "needle": "Sweden",
+      "eval_trace_line": 527
+    },
+    "recorded_answer_top_200": "Step 1: SCAN ALL MEMORIES\n- Relevant memory:\n  - (2023-06-09) “Caroline has known her friends for 4 years since moving from her home country...”\n\nStep 2: ENTITY VERIFICATION\n- The memory explicitly refers to Caroline. Correct entity.\n\nStep 3: COMBINE AND CROSS-REFERENCE\n- Only one memory addresses where she moved from: “her home country.” No other memory specifies the country name.\n\nStep 4: SELECT THE BEST ANSWER\n- Most specific available detail: “her home country.” No named country is provided elsewhere.\n\nStep 5: TEMPORAL GROUNDING\n- The statement was made on 2023-06-09 and aligns with “4 years” relative to that time; the question only asks “where,” not for dates.\n\nStep 6: INCLUSION CHECK\n- No additional relevant items to include; no duplicates.\n\nStep 7: COMMIT AND ANSWER\nANSWER: From her home country.",
+    "eval_trace_answerer_line_top_200": 527,
+    "token_usage": {
+      "prompt_tokens": 8682,
+      "completion_tokens": 1113,
+      "total_tokens": 9795
+    },
+    "finish_reason": null
+  },
+  "label": "NOT_RETRIEVED",
+  "failed_operation": "search",
+  "failed_operation_filefunc": "mem0/utils/scoring.py:score_and_rank (invoked by mem0/memory/main.py:_search_vector_store); mem0 ref code/session-date @46c6add",
+  "pipeline": {
+    "add": "ok",
+    "date": "ok",
+    "maintenance": "na",
+    "search": "fail",
+    "answer": "fail",
+    "judge": "ok"
+  },
+  "cause": "The evidence turn D4:3 did produce a 'Sweden' memory (a06ebadb) and a second necklace memory (1e759356) also names Sweden, but neither is in the recorded top-200, so the answerer prompt holds only the rank-1 'moved from her home country' memory and the answer stops at 'From her home country'. The hop from 'home country' to the un-retrieved 'Sweden' memory is a search miss, not an add or answer fault.",
+  "trace_vs_dump": null,
+  "sources": {
+    "results_file": "locomo_results_20261114_060432_repaired.json",
+    "results_evaluation_index": 11,
+    "eval_trace_file": "eval_trace.jsonl.gz",
+    "mem0_trace_file": "mem0_trace.jsonl.gz",
+    "add_mapping": null,
+    "dump_dir": "audit/runC_locomo/dump/"
+  }
+}

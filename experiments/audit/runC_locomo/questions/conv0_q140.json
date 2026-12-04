@@ -1,0 +1,1702 @@
+{
+  "run": "runC_locomo",
+  "question_id": "conv0_q140",
+  "category": "single-hop",
+  "benchmark": "locomo",
+  "question": "What did the posters at the poetry reading say?",
+  "question_date": null,
+  "gold": "\"Trans Lives Matter\"",
+  "user_id": "locomo_0_3e48fbac",
+  "answers_by_cutoff": {
+    "top_10": {
+      "verdict": "CORRECT",
+      "generated_answer": "They conveyed messages of a safe, supportive space celebrating transgender identities and self-expression—emphasizing empowerment, support, and transgender pride.",
+      "reason": "The generated answer paraphrases the slogan by conveying support and valuing of transgender people, which semantically aligns with “Trans Lives Matter.”"
+    },
+    "top_20": {
+      "verdict": "WRONG",
+      "generated_answer": "The memories don’t include what the posters said; they only describe the event as an empowering, supportive transgender poetry reading on October 6, 2023, that provided a safe space for self-expression.",
+      "reason": "The generated answer does not mention or paraphrase 'Trans Lives Matter' and instead says the poster text isn't included, so it contains no correct items from the gold answer."
+    },
+    "top_50": {
+      "verdict": "WRONG",
+      "generated_answer": "“All are welcome.”",
+      "reason": "The generated answer does not match the gold phrase 'Trans Lives Matter' and has no overlapping content."
+    },
+    "top_200": {
+      "verdict": "WRONG",
+      "generated_answer": "Affirming, supportive messages about self-expression and celebrating transgender identities—signaling it was a safe, empowering space for everyone.",
+      "reason": "The generated answer does not include the specific slogan “Trans Lives Matter” or a clear paraphrase of it, providing only vague supportive themes instead."
+    }
+  },
+  "evidence_turn_refs": [
+    "D17:19"
+  ],
+  "source_turns": [
+    {
+      "ref": "D17:19",
+      "speaker": "Caroline",
+      "session_date": "10:31 am on 13 October, 2023",
+      "text": "It was a transgender poetry reading where transgender people shared their stories through poetry. It was extra special 'cause it was a safe place for self-expression and it was really empowering to hear others share and celebrate their identities.",
+      "image_caption": "a photography of a sign that says trans lives matter",
+      "note": null,
+      "created": [
+        {
+          "id": "bb42f041-ec51-4ed8-a0cc-bef7451bb9f8",
+          "text": "Caroline attended a transgender poetry reading on October 6, 2023, where transgender individuals shared their stories through poetry. She found it empowering and special as it provided a safe space for self-expression and celebration of identities.",
+          "created_at": "2023-10-13T10:31:00+00:00",
+          "contains_gold": false,
+          "rank_in_top_200": 14,
+          "dump_line": 690,
+          "in_dump": true,
+          "event": "ADD",
+          "add_request_line": 7437,
+          "add_response_line": 7457
+        }
+      ]
+    }
+  ],
+  "other_gold_memories": [],
+  "gold_match_rule": "exact gold string \"\"Trans Lives Matter\"\", case-insensitive",
+  "answer_memories_stored": 0,
+  "answer_memories_retrieved": 0,
+  "retrieval": {
+    "search_query": "What did the posters at the poetry reading say?",
+    "n_results": 200,
+    "best_evidence_rank": null,
+    "top_200": [
+      {
+        "rank": 1,
+        "score": 0.7874995623817751,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "33e72006-c2cb-4f24-9a4e-fd42c60aaefd",
+        "text": "Caroline felt the poetry reading was special because it provided a safe space for self-expression and celebration of identities.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 2,
+        "score": 0.7634097503817752,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "9a0077de-51f9-43b1-8faf-4c72e8b8aad5",
+        "text": "Caroline shared a drawing of a woman in a dress, inspired by the transgender pride and strength she felt at the poetry reading.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 3,
+        "score": 0.6094155221220483,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "1fde930d-5b5c-463a-b1ed-01d468bce684",
+        "text": "Caroline described the atmosphere of the poetry reading as electric with energy and support, and was inspired to create art afterward.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 4,
+        "score": 0.6078247901220484,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "139fcfef-4d05-4ebf-b7af-33f94101d86d",
+        "text": "Caroline described the poetry reading as electric with energy and support, inspiring her to create some art afterward.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 5,
+        "score": 0.6059211427918646,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "fafc4290-460a-49ca-9b44-8d797530e285",
+        "text": "Caroline described the energy in the room during the poetry reading as electric, filled with support and inspiration.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 6,
+        "score": 0.5987949259410204,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "cf0e1dee-715e-4a56-9454-1e1c21e34d21",
+        "text": "Caroline described the poetry reading as electric with energy and support, inspiring her to create art.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 7,
+        "score": 0.593559929103423,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "27bce069-2c52-4577-b83b-cac5642b98da",
+        "text": "Caroline attended a poetry reading on October 6, 2023, and found it to be a powerful experience.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 8,
+        "score": 0.5905998918709854,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "7fda594c-fa77-43bf-96b0-6b2be7139b92",
+        "text": "Melanie has not attended a poetry reading before and is curious about Caroline's recent experience at one.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 9,
+        "score": 0.5763570432299917,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "c050b0ac-95a9-44c2-8c6c-fd457bc82d3e",
+        "text": "Caroline attended a transgender poetry reading on October 6, 2023, where transgender individuals shared their stories through poetry, creating a powerful and empowering atmosphere.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 10,
+        "score": 0.5728374952602755,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "33450548-ad9a-4791-9a9f-d74e8cbe62ed",
+        "text": "Caroline attended a transgender poetry reading on October 6, 2023, where transgender individuals shared their stories through poetry, creating a powerful and empowering atmosphere for self-expression.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 11,
+        "score": 0.5728374952602755,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "f2e690f4-c069-410b-bc60-76ba10b2968a",
+        "text": "Caroline attended a transgender poetry reading on October 6, 2023, where transgender individuals shared their stories through poetry, creating a powerful and empowering atmosphere for self-expression.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 12,
+        "score": 0.5689874832299917,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "5e75cb60-dc82-4eee-8462-4eb595848d30",
+        "text": "Caroline attended a transgender poetry reading on October 6, 2023, where transgender individuals shared their stories through poetry, creating a safe space for self-expression.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 13,
+        "score": 0.5650859562410698,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "1cfbf5d2-1040-4008-825d-6a3e943364ba",
+        "text": "Caroline attended a transgender poetry reading on October 6, 2023, which was powerful and empowering, providing a safe space for self-expression.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 14,
+        "score": 0.5629077478824073,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "bb42f041-ec51-4ed8-a0cc-bef7451bb9f8",
+        "text": "Caroline attended a transgender poetry reading on October 6, 2023, where transgender individuals shared their stories through poetry. She found it empowering and special as it provided a safe space for self-expression and celebration of identities.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 15,
+        "score": 0.5087858131146141,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "a0754fb0-b611-496d-9846-dbbd034bf516",
+        "text": "Caroline is creating a library for her future children, expressing excitement about reading to them and opening up their minds.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 16,
+        "score": 0.49642208906586005,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "954ed0d0-2557-439d-874b-011141ebd731",
+        "text": "Melanie has been reading a book recommended by Caroline and painting to keep busy during her break from pottery.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 17,
+        "score": 0.49602062541267633,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "67e77f41-addf-46f9-a022-2d434c74ff80",
+        "text": "Melanie has been reading a book recommended by Caroline and painting to keep busy.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 18,
+        "score": 0.4877097392210614,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "fa991833-29d6-403c-83dd-ce21bd2e826b",
+        "text": "Caroline expressed appreciation for her love of reading, stating that books guide, motivate, and help her discover who she is, playing a huge part in her journey.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 19,
+        "score": 0.4809004991607882,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "9855fa10-99e6-46ca-bc33-5ac071ffc053",
+        "text": "Caroline is creating a library for when she has kids, looking forward to reading to them and opening up their minds with a variety of children's books, including classics, stories from different cultures, and educational books.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 20,
+        "score": 0.4808922031607882,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "6ca5920c-b6cc-4c49-833c-221df2b6c706",
+        "text": "Caroline is creating a library for when she has kids, looking forward to reading to them and opening up their minds. She has lots of kids' books, including classics, stories from different cultures, and educational books.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 21,
+        "score": 0.4747883730658601,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "850858a8-51b3-4ad9-bcec-21530ff75c2e",
+        "text": "Caroline appreciates reading as a significant part of her journey, guiding and motivating her.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 22,
+        "score": 0.4741462451146141,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "173387c8-f91d-4eac-95a6-c6c27fd71097",
+        "text": "Caroline loves reading and finds that books guide, motivate, and help her discover who she is, playing a huge part in her journey.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 23,
+        "score": 0.4735264254126763,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "12de4c48-9e00-4e2e-9d7c-b6f3a42da5e6",
+        "text": "Melanie has been reading a book recommended by Caroline to keep busy during her recovery.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 24,
+        "score": 0.47124305216453016,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "94752548-0ae1-4364-ab8b-b0172d8b8aff",
+        "text": "Caroline appreciates her love of reading, stating that books guide, motivate, and help her discover who she is, playing a huge part in her journey.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 25,
+        "score": 0.4623407849123665,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "9f2f132a-bc01-42f4-bb9b-d5e89eeacce9",
+        "text": "Melanie loved reading 'Charlotte's Web' as a child, appreciating its themes of friendship and compassion.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 26,
+        "score": 0.43038037922106137,
+        "created_at": "2023-05-25T13:14:00+00:00",
+        "memory_id": "9055a5c9-6eec-4ffc-a307-aa77da34e75c",
+        "text": "Melanie is carving out some me-time each day by running, reading, or playing her violin, which refreshes her and helps her stay present for her family.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 27,
+        "score": 0.13604338,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "953f562a-4c4c-4253-b1a5-31bb252d1358",
+        "text": "Melanie shared a photo of a sign at a café visited last weekend, expressing happiness about the experience and the thoughtful signs.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 28,
+        "score": 0.134602428,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "6dfbf2dc-84fa-4272-9ade-f71f44c90445",
+        "text": "Caroline painted a piece for the art show inspired by her visit to an LGBTQ center, aiming to capture unity and strength.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 29,
+        "score": 0.13429264000000002,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "b786732e-5ccb-454e-b1b8-df3d76c65e0c",
+        "text": "Caroline expressed excitement about featuring LGBTQ artists and their talents at the upcoming art show, aiming to spread understanding and acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 30,
+        "score": 0.12788544799999998,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "35686c59-3336-4f9f-b0ed-c60f1860b61c",
+        "text": "Melanie shared a photo of a band performing on stage with a sign that says 'all are welcome' during the conversation.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 31,
+        "score": 0.12643344,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "cf741d42-48bd-4526-b21e-ad9a92237f87",
+        "text": "Caroline painted a piece inspired by her visit to an LGBTQ center, aiming to capture unity and strength.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 32,
+        "score": 0.12495212,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "c2e5bde0-5924-4507-ad92-5feec44d4ef2",
+        "text": "Caroline is having an LGBTQ art show featuring her paintings next month, expressing excitement about the event.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 33,
+        "score": 0.12451019199999999,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "2e82dd5f-97bc-4080-9a22-7dc873e9af75",
+        "text": "Caroline created a painting featuring a rainbow design on a sidewalk, symbolizing togetherness and celebrating differences.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 34,
+        "score": 0.12111552,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "bc3dcf3e-54f3-41cd-bfb0-d93ed606e2da",
+        "text": "Caroline is having an LGBTQ art show next month featuring her paintings, and she is excited about the event.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 35,
+        "score": 0.120828508,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "fa06168b-0ee1-427f-bc0f-9afbd5aa9a31",
+        "text": "Melanie complimented Caroline's painting, noting its vivid colors and unified appearance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 36,
+        "score": 0.12038652000000001,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "c14386ed-f6f8-4523-876a-44604307fff4",
+        "text": "Caroline expressed her desire to create more artwork that symbolizes unity and acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 37,
+        "score": 0.1198874,
+        "created_at": "2023-10-22T09:55:00+00:00",
+        "memory_id": "1135ee2a-0b97-44ba-a8f2-f77ba1525f32",
+        "text": "Caroline shared a photo of a painting featuring vibrant colors with the word 'happiness' painted on it, reflecting her self-expression.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 38,
+        "score": 0.11953597199999999,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "0c9f18be-be81-4ccd-b4f6-586dfdcbedce",
+        "text": "Melanie expressed excitement for Caroline's upcoming LGBTQ art show, emphasizing the need for more platforms for the LGBTQ community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 39,
+        "score": 0.118919968,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "1767f985-414b-4239-935e-075f775df89a",
+        "text": "Caroline is putting together an LGBTQ art show next month to showcase her paintings, and she is super stoked about the event.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 40,
+        "score": 0.11875364799999999,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "42500451-812a-471f-ab0f-d9ed5230b0d3",
+        "text": "Caroline described her recent abstract painting experience as a cool form of self-expression.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 41,
+        "score": 0.118654704,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "cdb4c928-65fc-4c3c-b6e0-d09b6c40a949",
+        "text": "Caroline is excited about Melanie's painting and inquired if she has any more paintings coming up.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 42,
+        "score": 0.11795989200000001,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "92ec0e69-e5aa-4ff6-b2b0-7083edec2401",
+        "text": "Caroline expressed her desire to create a new piece of art that symbolizes togetherness and celebrates differences after sharing her stained glass window.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 43,
+        "score": 0.11789928000000001,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "07310b74-b27c-4b3c-9c1b-a6b2b9175279",
+        "text": "Caroline is putting together an LGBTQ art show next month in September 2023, where she will showcase her paintings.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 44,
+        "score": 0.11785536,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "be57003b-fbbc-4405-9d31-be0589a9f58d",
+        "text": "Caroline is having an LGBTQ art show next month featuring her paintings, which she is excited about.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 45,
+        "score": 0.11694556,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "42fb1e81-e2fe-49a8-b894-295f56ccce1e",
+        "text": "Caroline shared a preview of her painting for the upcoming LGBTQ art show, depicting a tree with a bright sun in the background.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 46,
+        "score": 0.116901828,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "27ac32b6-1227-4486-8aec-d26fe9f80480",
+        "text": "Caroline has been creating art that reflects togetherness and power, as noted by Melanie on September 13, 2023.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 47,
+        "score": 0.11688830800000001,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "33271c9f-f3ae-45c6-b854-965179bd4768",
+        "text": "Melanie had a great time at the café last weekend, despite a precautionary sign that was present, and appreciated Caroline's concern.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 48,
+        "score": 0.11647193600000001,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "72a9e841-bfb9-4096-bbfa-ff3219871c63",
+        "text": "Caroline painted her artwork after visiting an LGBTQ center, aiming to capture the unity and strength of the community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 49,
+        "score": 0.11632680799999999,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "73b3f57e-cb53-4a9f-92e7-47f696851568",
+        "text": "Melanie expressed interest in Caroline's art and asked about the main idea behind it.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 50,
+        "score": 0.11567050400000001,
+        "created_at": "2023-05-08T13:56:00+00:00",
+        "memory_id": "bd350448-4569-460c-b4a9-2fc712f3d1ab",
+        "text": "Caroline expressed admiration for Melanie's painting, noting that the colors blend nicely and commented that painting seems like a great outlet for self-expression.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 51,
+        "score": 0.115278672,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "07b63783-eba1-41ef-893e-88030bcfd5f0",
+        "text": "Caroline shared a painting featuring colorful brush strokes with a red and blue background.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 52,
+        "score": 0.11513580000000001,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "8196cbd1-0a37-4247-8f10-d078aa136a33",
+        "text": "Caroline expressed admiration for Melanie's abstract painting, noting that the blue color adds depth to it and inquired about the feelings Melanie hoped to portray through the artwork.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 53,
+        "score": 0.115127588,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "902feb0f-956b-4626-a992-57b4d274c97e",
+        "text": "Caroline is interested in viewing Melanie's paintings and expressed her enthusiasm for checking them out.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 54,
+        "score": 0.115084852,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "5a86a4ef-3fe6-4b84-84e5-765b306856ae",
+        "text": "Melanie complimented Caroline's vibrant sunset beach painting, expressing that it captured the serenity of the moment beautifully.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 55,
+        "score": 0.11497793199999999,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "58aff0c8-4736-4fd3-9440-ca00281529c8",
+        "text": "Caroline shared a recent painting that reflects her commitment to inclusivity and diversity in her artwork.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 56,
+        "score": 0.11467013200000001,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "aa334629-66f1-4c87-a9c8-f33396489100",
+        "text": "Caroline shared a painting for her upcoming art show, depicting a tree with a bright sun in the background.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 57,
+        "score": 0.11430094399999999,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "28898211-cbff-40d9-9d24-f8393a7e38c1",
+        "text": "Caroline shared a preview of her painting with a blue and yellow design in response to Melanie's inquiry about her art.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 58,
+        "score": 0.113348424,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "cde4abc8-5759-4d42-8a53-d0670490c7e4",
+        "text": "Caroline drew a piece of art that symbolizes freedom and being real, serving as a reminder to stay true to herself and embrace her womanhood.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 59,
+        "score": 0.11263828000000001,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "cc04fd6c-f2b0-459b-afa2-7b22c8ddbe83",
+        "text": "Caroline described the advocacy event she attended as a cool experience filled with love and support.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 60,
+        "score": 0.112611808,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "b7275a06-134a-409f-88da-7348a1e35762",
+        "text": "Caroline expressed admiration for Melanie's recent sunset painting, complimenting the colors and the relaxed vibe it conveys.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 61,
+        "score": 0.112351252,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "b9202273-c8ac-4cdf-bd7a-88e9170a50ae",
+        "text": "Caroline is putting together an LGBTQ art show next month in September 2023 where she will showcase her paintings and is super excited about it.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 62,
+        "score": 0.112236548,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "f7ca11c5-9413-4d9d-b838-8dc1883e0280",
+        "text": "Caroline shared a preview of her painting for the upcoming art show, depicting a tree with a bright sun in the background.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 63,
+        "score": 0.11212565999999999,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "a49cb733-aa7c-4431-bf1d-22153fcea8f4",
+        "text": "Caroline felt inspired by being around people who embrace and support her during the pride parade, describing the experience as beyond words.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 64,
+        "score": 0.11196029199999999,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "e0d46217-fdaa-42e4-8458-5b9c2e078562",
+        "text": "Caroline complimented Melanie on her colorful pottery bowl and inquired about the inspiration behind the colors and patterns.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 65,
+        "score": 0.111222864,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "51fdc022-89ec-4616-a37a-f9b1e470e6dc",
+        "text": "Caroline expressed gratitude for the role of art in her life, particularly during her transition.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 66,
+        "score": 0.11115336,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "a6099a2d-1bf6-48fa-bc7e-fa8607968997",
+        "text": "Caroline drew a piece of art that symbolizes freedom and being real, representing her commitment to staying true to herself and embracing her womanhood.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 67,
+        "score": 0.11086394799999999,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "fca8cb2f-2612-401b-a152-7d6ce3282a70",
+        "text": "Caroline is putting together an LGBTQ art show next month to showcase her paintings and feature LGBTQ artists, aiming to spread understanding and acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 68,
+        "score": 0.110836028,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "4fc01b98-d772-4727-8de8-b212f7d01a5e",
+        "text": "Caroline is putting together an LGBTQ art show next month to showcase her paintings and feature LGBTQ artists, aiming to spread understanding and acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 69,
+        "score": 0.11040295200000001,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "4768e07a-9d8a-4d61-8846-33e4d70bdd42",
+        "text": "Caroline is excited about her upcoming LGBTQ art show, which will feature LGBTQ artists and their talents, aiming to spread understanding and acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 70,
+        "score": 0.11038017200000001,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "986e6193-e8b5-4f78-a8bf-018f659939e5",
+        "text": "Caroline is planning an LGBTQ art show next month in August 2023, where she will showcase her paintings.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 71,
+        "score": 0.10958675200000001,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "0e720a74-9740-44dd-b7a4-44c4e09a86f3",
+        "text": "Caroline expressed a desire to create more art similar to her stained glass window, which celebrates togetherness and differences.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 72,
+        "score": 0.109574032,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "bc722912-33a1-4e65-b3a8-e89d7bc2f2ac",
+        "text": "Caroline shared a drawing of a bunch of wildflowers on a table, which represents her artistic expression.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 73,
+        "score": 0.1091599,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "31794355-aed5-4db3-84a2-aa4ba37ee767",
+        "text": "Caroline created a painting to represent her path as a trans woman, using red and blue to symbolize the binary gender system and a mix of colors to convey the idea of smashing rigid thinking. The painting serves as a reminder to love her authentic self, reflecting her journey to pride in her identity.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 74,
+        "score": 0.109103252,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "e214c8b6-9738-4613-bb80-bebf30bbf80d",
+        "text": "Caroline created a painting titled 'Embracing Identity' that symbolizes comfort and love in being oneself, representing the journey of acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 75,
+        "score": 0.10866292799999999,
+        "created_at": "2023-07-03T13:36:00+00:00",
+        "memory_id": "e7fbc5d8-b77c-4f75-a664-20f3b0c733dd",
+        "text": "Caroline complimented Melanie on her creativity and hard work, acknowledging that it shows in her pottery.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 76,
+        "score": 0.10827808000000001,
+        "created_at": "2023-05-08T13:56:00+00:00",
+        "memory_id": "6727fa36-8422-4c4f-b13e-aae3df0fa9a8",
+        "text": "Caroline shared an image of a dog walking past a wall with a painting of a woman and a transgender pride flag mural.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 77,
+        "score": 0.10821197199999999,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "3a26ae86-27f4-41b1-9551-ca6165fc4246",
+        "text": "Melanie admires Caroline's art for its ability to tell stories and educate people about the trans community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 78,
+        "score": 0.10818126400000001,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "62491447-85c0-48eb-bf2a-0ed80446a422",
+        "text": "Caroline expressed admiration for the vibrant atmosphere of the pride parade, which featured rainbow flags and smiling faces.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 79,
+        "score": 0.108157372,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "4a69f326-6859-429c-9115-68f775ffc8ac",
+        "text": "Caroline described the LGBT pride event as awesome, highlighting the love and acceptance present at the event.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 80,
+        "score": 0.10814760000000001,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "b12b7857-36e0-448d-8fb7-5844326f0e79",
+        "text": "Caroline complimented Melanie on a great picture of her kids at the museum, expressing curiosity about what excited them.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 81,
+        "score": 0.10809381199999998,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "a8c1e45d-8818-4712-97c8-88a772c23e94",
+        "text": "Caroline created a painting titled 'Embracing Identity' that symbolizes the journey of acceptance, conveying warmth, love, and self-acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 82,
+        "score": 0.107308816,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "b2637674-731e-4bdd-942d-849b16cae7c9",
+        "text": "Caroline recently finished a vibrant sunset beach painting, which she shared with Melanie, who complimented the vivid colors and realism of the sunset.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 83,
+        "score": 0.10722878,
+        "created_at": "2023-05-08T13:56:00+00:00",
+        "memory_id": "eba73870-de68-403a-ba2a-6c6381592aa9",
+        "text": "Caroline thanked Melanie for her compliment about her potential as a counselor and asked if the painting shared by Melanie was her own.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 84,
+        "score": 0.107186772,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "39c5bb41-1564-467f-82ba-7cf149a7961d",
+        "text": "Caroline expressed interest in trying pottery as a new art form, indicating her openness to exploring different artistic mediums.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 85,
+        "score": 0.107186268,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "8e80defc-6d94-43a0-b470-325fadcdedc3",
+        "text": "Melanie expressed gratitude to Caroline for using her voice to promote love, acceptance, and hope, acknowledging the inspiring impact of sharing personal stories.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 86,
+        "score": 0.10624564,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "f86e4c86-dd0a-4b72-ada6-d767ba37bd8f",
+        "text": "Caroline shared a recent piece of art she made, featuring colorful brush strokes with a red and blue background, around September 13, 2023.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 87,
+        "score": 0.10615836000000001,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "91b4b8c7-f8e9-44c2-aa7d-2f885c667c6a",
+        "text": "Melanie expressed pride in Caroline for spreading awareness and inspiring others in the LGBTQ community during her school event.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 88,
+        "score": 0.10612993200000001,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "b9f9d580-8878-43e6-a931-f368e0ed67b9",
+        "text": "Caroline expressed a desire to spread love and understanding, thanking Melanie for her support and encouragement, and emphasized their ability to tackle life's challenges together.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 89,
+        "score": 0.10599534399999999,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "cb72f152-b32f-441d-be36-a8a937defa0a",
+        "text": "Caroline expressed interest in trying pottery as a new art form.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 90,
+        "score": 0.105981528,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "2cf182f8-e4cf-496f-8820-8b882928f2f6",
+        "text": "Caroline is excited about Melanie's upcoming art projects inspired by autumn.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 91,
+        "score": 0.105953408,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "167a17b0-2eee-4035-b087-316cf2bf4c5e",
+        "text": "Caroline is planning to have an LGBTQ art show next month in August 2023, showcasing her paintings.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 92,
+        "score": 0.105888296,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "ea7195d1-5fbd-4dfc-8991-98251bd563b9",
+        "text": "Caroline made a painting to represent her path as a trans woman, using red and blue to symbolize the binary gender system and the mix of colors to signify breaking free from rigid thinking.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 93,
+        "score": 0.10586902000000001,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "1d8b0e41-0133-4acb-9bec-a634c04a91df",
+        "text": "Caroline finds it inspiring how art can be a source of self-expression and growth.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 94,
+        "score": 0.10576497199999998,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "b5d44626-d055-4d52-a9f9-5760d0d95d1b",
+        "text": "Caroline thinks it's awesome to see how kids show their personalities through art and asked Melanie about other creative projects she does with her kids besides pottery.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 95,
+        "score": 0.105581128,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "a934b3e0-8952-4452-a8eb-20fad419d82d",
+        "text": "Melanie expressed admiration for Caroline's stained glass window, noting the incredible colors and the inspiring story it tells.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 96,
+        "score": 0.10557659999999999,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "e9640654-36f5-4ef7-818e-61f68f3c8dfb",
+        "text": "Caroline believes that art can be a mood-booster and can lighten someone's day, as she felt happy seeing someone drawing on the ground.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 97,
+        "score": 0.10536544,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "227456e0-5297-44a1-8fbf-212a864caf16",
+        "text": "Caroline believes that art can be a real mood-booster and recently saw someone drawing on the ground, which made her happy. She feels that creativity can lighten someone's day.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 98,
+        "score": 0.1053034,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "ae1107c0-a744-42f6-8107-1bb1db9d44c5",
+        "text": "Caroline's city held a pride parade last weekend, where many people marched through the streets waving flags and holding signs to celebrate love and diversity. Although she missed it, it served as a powerful reminder of the ongoing fight for equality and inclusivity.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 99,
+        "score": 0.105259132,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "1a748600-f0d7-43fe-951e-5d2498f9a2c4",
+        "text": "Caroline shared an image of a sign featuring a guinea pig related to the adoption advice and assistance group.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 100,
+        "score": 0.10461120800000001,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "09bf73f3-71b9-4855-b416-0781fb8d3738",
+        "text": "Melanie created a colorful pottery bowl to catch the eye and make people smile, expressing that painting helps her express her feelings and creativity.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 101,
+        "score": 0.10428628799999999,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "e331aff6-144c-44b3-99e4-1c7a54a5eebc",
+        "text": "Caroline described the experience at the pride parade as inspiring, being around people who embrace and support her.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 102,
+        "score": 0.10378722,
+        "created_at": "2023-07-03T13:36:00+00:00",
+        "memory_id": "57c6330e-bb0a-40a3-a56d-7e5c47d15827",
+        "text": "Caroline expressed excitement for Melanie, acknowledging that art helps her express herself and brings her joy.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 103,
+        "score": 0.10343401599999999,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "1a6a2523-baa1-483a-ae80-4ec9000f2d3b",
+        "text": "Caroline's art expresses her trans experience, aiming to show her story and help people understand the trans community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 104,
+        "score": 0.103421056,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "6e1b7f63-922a-4e60-b429-0f81ffe256de",
+        "text": "Caroline praised Melanie's pottery bowl, expressing admiration for the colors and patterns.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 105,
+        "score": 0.10338388000000001,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "6e6ff7d8-9483-40f7-8cb5-813e9fb31ae2",
+        "text": "Caroline's art expresses her trans experience, aiming to help people understand the trans community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 106,
+        "score": 0.10330378,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "e23e546f-9a7b-4cc2-b4e3-fc83249d8eee",
+        "text": "Caroline created a painting to represent her path as a trans woman, using red and blue to symbolize the binary gender system and the mix of colors to convey breaking free from rigid thinking.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 107,
+        "score": 0.103212952,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "106bcbed-ff45-4a29-b386-4b6be6afb6e2",
+        "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting, which she shared with Melanie.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 108,
+        "score": 0.10317831200000001,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "45892375-6b9e-4607-9bc2-40d549894976",
+        "text": "Caroline came across a vibrant rainbow sidewalk in her neighborhood while walking, which she found welcoming and took a picture of for Pride Month. It serves as a reminder that love and acceptance are everywhere, even in unexpected places.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 109,
+        "score": 0.1030751,
+        "created_at": "2023-07-17T14:31:00+00:00",
+        "memory_id": "d7a486ec-fbbf-48a4-8e65-73a815eb84ea",
+        "text": "Caroline described the LGBT pride event as awesome, highlighting the encouragement from being surrounded by love and acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 110,
+        "score": 0.102965032,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "cf6d40c8-7384-40b7-906f-544e13a12f14",
+        "text": "Caroline believes that art can be a real mood-booster and recently saw someone drawing on the ground, which made her happy, reinforcing her view that creativity can lighten someone's day.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 111,
+        "score": 0.102503012,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "a76161a7-26e2-4edd-869d-b27d61853632",
+        "text": "Melanie created an abstract painting with vibrant colors, aiming to portray tranquility through peaceful blue streaks.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 112,
+        "score": 0.102391816,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "51e31d71-075e-4b7a-9301-423800bd0b79",
+        "text": "Caroline shared that murals, like the one depicting a rainbow flag, hold special significance for her as symbols of unity and acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 113,
+        "score": 0.10235643999999999,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "3c3f827d-81b1-46ef-88fa-e3847b6c2c08",
+        "text": "Caroline shared that the eagle in the mural symbolizes freedom and pride, reflecting her own resilience and that of others in the community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 114,
+        "score": 0.102346848,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "d1b5d3c6-dfde-4a4c-ba66-16c3f3a1797b",
+        "text": "Caroline created a self-portrait painting with vibrant colors last week, which she shared with Melanie.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 115,
+        "score": 0.102265812,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "124ecb9b-2544-480d-9251-371c1d170df6",
+        "text": "Melanie expressed admiration for Caroline's stained glass window and asked about the inspiration behind it.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 116,
+        "score": 0.10200576800000001,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "5499ae86-291b-40c8-a955-700dcc67302f",
+        "text": "Caroline created a painting with red and blue colors to represent the binary gender system, with mixed colors symbolizing the rejection of rigid thinking and a reminder to love her authentic self.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 117,
+        "score": 0.10189096,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "474d4eb2-8d42-4a15-82dc-ae289f1771e8",
+        "text": "Melanie created an abstract painting around October 6, 2023, and appreciates how art allows her to express her emotions.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 118,
+        "score": 0.10181353200000001,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "1e59d018-e3ec-478f-9848-0e381d0ecb4f",
+        "text": "Caroline praised Melanie's pottery project, acknowledging the effort and passion she put into it, and expressed that Melanie's creativity shines through.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 119,
+        "score": 0.10172656,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "7ba9eff2-94d4-4ac1-8cba-be0f82a7869e",
+        "text": "Caroline expresses that art gives her a sense of freedom and values having supportive people around her. She promotes LGBTQ rights and aims to live authentically while helping others do the same.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 120,
+        "score": 0.1013039,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "cb668991-6723-498b-bffe-a76f3ce22f8b",
+        "text": "Caroline created a painting titled 'Embracing Identity' that represents the journey of acceptance, aiming to convey warmth, love, and self-acceptance through the depiction of a woman in a red shirt.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 121,
+        "score": 0.10129188,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "50669844-c009-42e6-a992-9aa54b2b1cd6",
+        "text": "Melanie's pottery project was inspired by her obsession with colorful designs, aiming to catch the eye and make people smile, while also serving as a means of self-expression.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 122,
+        "score": 0.10123074000000001,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "6a4bda91-c6e6-4abc-a289-cb69a2627c5c",
+        "text": "Caroline expressed gratitude to Melanie for her kind words, stating it means a lot that Melanie can feel the sense of peace and serenity in her art, which makes Caroline feel connected.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 123,
+        "score": 0.10052132,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "7320398b-809c-40e9-8544-226a052da418",
+        "text": "Caroline felt powerful giving her talk at the school event around June 2, 2023, where she shared her journey and struggles since coming out, inspiring the audience to be better allies.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 124,
+        "score": 0.10044145600000001,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "c942e87d-d74a-4e82-8bf8-e7c981d33d6e",
+        "text": "Caroline asked Melanie if she enjoys painting animals, indicating her interest in art.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 125,
+        "score": 0.1003638,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "d37f20b4-7da5-4875-92c8-b39c55049c08",
+        "text": "Caroline shared a photo of her vibrant sunset beach painting on a small easel, showcasing vivid colors that resemble a real sunset.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 126,
+        "score": 0.099980424,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "85489cb5-5b6a-4986-838d-cedf6269451c",
+        "text": "Melanie asked Caroline about songs that have deep meaning for her.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 127,
+        "score": 0.09954927999999999,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "9de55835-fb97-41fa-8656-6d8a40f113bc",
+        "text": "Caroline expressed that art gives her joy and helps her show her feelings, comparing it to freezing gorgeous moments like a bouquet of flowers.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 128,
+        "score": 0.099154556,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "b931c222-7ca4-4653-8480-346d229a9456",
+        "text": "Caroline uses her art to represent inclusivity and diversity, advocating for the LGBTQ+ community and promoting acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 129,
+        "score": 0.098896688,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "a96ca247-5856-413f-8329-aea95aadb464",
+        "text": "Caroline is organizing a talent show for the kids at the LGBTQ+ youth center next month, expressing excitement about the fun and pride the children will feel showcasing their talents.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 130,
+        "score": 0.098830532,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "942be27d-db9f-4851-a696-0550875e9e60",
+        "text": "Caroline's art expresses her trans experience, serving as a way to share her story and help others understand the trans community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 131,
+        "score": 0.098818856,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "89e1d13a-2a28-44c8-a043-559b01874727",
+        "text": "Caroline felt proud and grateful during the pride parade, appreciating the amazing vibes and the comforting presence of a supportive community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 132,
+        "score": 0.098804844,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "b7dcc7a9-4011-44d1-b677-96be5a1f2b95",
+        "text": "Caroline felt proud and grateful during the pride parade, appreciating the amazing vibes and the comforting presence of a supportive community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 133,
+        "score": 0.09880464,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "54f20817-9b0a-4429-a89a-7fedb7fc0aa4",
+        "text": "Caroline felt proud and grateful during the pride parade, appreciating the amazing vibes and the comforting presence of a supportive community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 134,
+        "score": 0.098799872,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "3f9e2758-96bd-41ce-9cd8-571c673720d5",
+        "text": "Caroline felt proud and grateful during the pride parade, appreciating the amazing vibes and the comforting presence of a supportive community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 135,
+        "score": 0.0987399,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "12c0718e-e54e-4530-a913-be0e0a192aea",
+        "text": "Caroline encountered a vibrant rainbow sidewalk in her neighborhood for Pride Month, which inspired her to take a picture and reminded her that love and acceptance can be found everywhere.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 136,
+        "score": 0.098502864,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "83587df7-aa28-4731-90cb-c54df8f9a1dd",
+        "text": "Caroline described her sunset painting as an attempt to capture the amazing and calming feeling she experienced while watching the sun dip below the horizon.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 137,
+        "score": 0.098447972,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "e02de756-b317-4c13-bedc-44b69cd9b4cb",
+        "text": "Caroline believes that art can be healing and a way to connect with one's identity, emphasizing the beauty found in imperfections.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 138,
+        "score": 0.098375268,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "20c21c62-47ad-49ad-b417-54772717a168",
+        "text": "Caroline created a stained glass window artwork to remind herself and others that everyone has the key to discovering their true potential and living their best life, which she shared with Melanie.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 139,
+        "score": 0.09815547599999999,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "5bdc4f5c-089c-4d20-8da6-d0def53548e9",
+        "text": "Caroline expressed that being around people who embrace and support her was inspiring and beyond words.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 140,
+        "score": 0.098149528,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "94a0bd28-2ca3-4c81-b454-59f87f7b010c",
+        "text": "Caroline uses art as a means to explore her transition and changing body, finding it helpful for working through her experiences and accepting the beauty of imperfections.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 141,
+        "score": 0.097741652,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "f82e49d3-2f45-444a-aec6-a8d972c3fb32",
+        "text": "Caroline asked Melanie about the meanings of flowers to her.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 142,
+        "score": 0.097707004,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "2e12d307-8b3e-45eb-9687-11604d706fc4",
+        "text": "Caroline shared a photo of a painting featuring rainbow colors, symbolizing her commitment to the LGBTQ+ community.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 143,
+        "score": 0.09721988000000001,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "174807d2-4a48-4176-bca6-f525301959d6",
+        "text": "Caroline recently came across a vibrant rainbow sidewalk in her neighborhood for Pride Month, which she found welcoming and inspiring.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 144,
+        "score": 0.097188784,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "ca101520-6af7-4fa7-b5df-9eb3aa44f1d1",
+        "text": "Caroline uses art to explore her transition and changing body, finding it a helpful way to work through her experiences and accept the beauty of imperfections.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 145,
+        "score": 0.097184288,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "bf45a11a-7109-4ceb-a26f-9d1dab3c63f6",
+        "text": "Caroline realized that having the courage to transition and express herself authentically was the best part of her experience at the pride parade, feeling free and supported.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 146,
+        "score": 0.09709316,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "c3160041-e8c6-47d9-be7d-550213521d83",
+        "text": "Caroline came across a vibrant rainbow sidewalk in her neighborhood for Pride Month while walking, which she found welcoming and took a picture of to celebrate love and acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 147,
+        "score": 0.097036004,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "c251529b-4bb1-448a-85a0-16bf1797e6c6",
+        "text": "Caroline has been trying out abstract painting recently, finding it freeing to express her feelings on the canvas without a strict plan.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 148,
+        "score": 0.096877088,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "76de1c21-f7a5-40b1-90c1-58ccde72ef15",
+        "text": "Melanie created a landscape painting inspired by sunsets around October 6-7, 2023, featuring vibrant purple and pink colors that evoke a sense of calm.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 149,
+        "score": 0.096576988,
+        "created_at": "2023-06-09T19:55:00+00:00",
+        "memory_id": "4bd46d49-50c5-4202-afdd-302f39f64c1b",
+        "text": "Caroline aims to build a strong, supportive community of hope by sharing stories.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 150,
+        "score": 0.09626244,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "b210644f-9784-451c-acf7-66cc3437a68f",
+        "text": "Caroline is organizing a talent show for the kids at the LGBTQ+ youth center next month, looking forward to the fun and pride the children will feel showcasing their talents.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 151,
+        "score": 0.09625178399999999,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "7893a8f8-ab9b-4816-a11d-4c29eea89306",
+        "text": "Melanie and her kids bonded over painting, discussing nature and appreciating the small things in life.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 152,
+        "score": 0.09608976,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "075ff125-df09-4dd1-ae98-3815a1f8f085",
+        "text": "Melanie painted an abstract artwork around October 13, 2023, using peaceful blue streaks to convey tranquility, as blue calms her while incorporating vibrant colors for a serene vibe.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 153,
+        "score": 0.096041392,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "962d8157-ef25-4492-a833-8e920aa8d9b2",
+        "text": "Melanie painted a sunset-inspired artwork around October 6, 2023, finding it calming and a way to express her emotions.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 154,
+        "score": 0.09596152399999999,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "45f59ba9-9902-4c06-9055-2619790e40c0",
+        "text": "Caroline realized that having the courage to transition and express herself authentically was the best part of her experience at the pride parade, feeling a sense of freedom.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 155,
+        "score": 0.0958236,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "295d9f2d-e5d0-424d-a7bf-56679d7f9d58",
+        "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting inspired by her visit to the beach last week.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 156,
+        "score": 0.095808684,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "68702a3b-608d-4d80-9edb-a1f46b5c3137",
+        "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting inspired by her visit to the beach last week.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 157,
+        "score": 0.095687788,
+        "created_at": "2023-07-12T16:33:00+00:00",
+        "memory_id": "52b27be3-506d-4f26-977d-9bc436adc304",
+        "text": "Melanie shared a book cover image that inspired her to pursue her dreams, relating it to Caroline's journey and aspirations.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 158,
+        "score": 0.09555228,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "cca8c5c7-1404-41a0-8e3c-4e5604898377",
+        "text": "Caroline came across a vibrant rainbow sidewalk in her neighborhood while walking for Pride Month, which she found welcoming and took a picture of to celebrate love and acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 159,
+        "score": 0.09522158,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "e49b63a3-20f8-40bc-972a-e597f68a0a14",
+        "text": "Melanie finished another pottery project and offered to share a picture with Caroline.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 160,
+        "score": 0.09515335999999999,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "1435974b-1d8a-4d70-8e03-479ed872746e",
+        "text": "Caroline expressed appreciation for Melanie's pottery plate, which Melanie made in pottery class.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 161,
+        "score": 0.095029776,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "48e3653c-9e45-4972-a08a-20d00eb04ce1",
+        "text": "Caroline feels that art gives her a sense of freedom and values having supportive people around her who promote LGBTQ rights.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 162,
+        "score": 0.094592936,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "6676643c-17b0-4ec1-8a66-ca0a458e8fe9",
+        "text": "Caroline had a picnic with friends last week, appreciating their support during her transition.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 163,
+        "score": 0.09453684,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "9be38262-b4e9-4d26-9295-9ead21d13096",
+        "text": "Caroline feels liberated and empowered while painting, which helps her explore her identity and be true to herself. She finds painting therapeutic.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 164,
+        "score": 0.09453684,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "25e644b6-357b-41fc-8d7a-8a664139de1c",
+        "text": "Caroline feels liberated and empowered while painting, which helps her explore her identity and be true to herself. She finds painting therapeutic.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 165,
+        "score": 0.09436836,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "29374b22-7269-443c-a13b-1aa4f3348997",
+        "text": "Melanie painted a landscape inspired by sunsets last week, using calming colors that make her feel peaceful.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 166,
+        "score": 0.094188596,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "89505bf0-3bbd-48d0-b769-0d3e3849bd4d",
+        "text": "Melanie has also created an abstract painting, expressing her emotions through art.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 167,
+        "score": 0.094137156,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "d3dd3e1c-3f21-4b05-a2dd-caa6b0f1a37c",
+        "text": "Caroline missed the pride parade held in her city last weekend, which featured many people celebrating love and diversity, but found it a powerful reminder of the fight for equality and inclusivity.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 168,
+        "score": 0.09377463999999999,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "ddb6af79-c1af-4248-95fa-3e1cfacf1091",
+        "text": "Melanie and her kids enjoy painting together, focusing on nature-inspired themes, and they recently bonded over a painting session where they discussed nature and appreciated the small things in life.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 169,
+        "score": 0.093590744,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "6273286c-3410-4f98-a53b-9f44e9c88d32",
+        "text": "Melanie's kids loved the pottery workshop, enjoying getting their hands dirty and expressing their creativity.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 170,
+        "score": 0.093576668,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "5108c6d7-2852-4d22-ba1f-2833c9e52319",
+        "text": "Melanie's kids loved the pottery workshop, enjoying getting their hands dirty and expressing their creativity.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 171,
+        "score": 0.093331896,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "dc2730b8-c995-4dd9-af79-a4a08becff14",
+        "text": "Caroline expressed that it means a lot to share her art and experiences with Melanie, highlighting the importance of their friendship.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 172,
+        "score": 0.09330224000000001,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "20678d9c-6c7c-4837-b256-c641a14d93f8",
+        "text": "Caroline expressed appreciation for Melanie's pottery plate, describing it as awesome and inquiring if Melanie made it.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 173,
+        "score": 0.093092776,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "ae87cdcb-bb41-4a73-9c76-3d7bd16ed5aa",
+        "text": "Caroline values representing inclusivity and diversity in her art, using it to advocate for the LGBTQ+ community and promote acceptance.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 174,
+        "score": 0.092956664,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "28762f62-816b-4a5a-b83b-cb8281a543f2",
+        "text": "Caroline's stained glass window features colors that represent time changing lives and is intended to inspire others on their journeys.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 175,
+        "score": 0.092823912,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "5ca29851-e754-452d-9459-6ff56dfda896",
+        "text": "Caroline drew a picture of a woman in a dress that symbolizes freedom and being real, serving as a reminder to stay true to herself and embrace her womanhood.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 176,
+        "score": 0.092733048,
+        "created_at": "2023-07-20T20:56:00+00:00",
+        "memory_id": "665e1c4c-5eef-4f2f-bb3e-db452b86aaea",
+        "text": "Caroline missed the pride parade held in her city last weekend but felt it was a powerful reminder of the fight for equality and inclusivity.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 177,
+        "score": 0.092698528,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "11d06839-edd7-4396-8fc6-59f0d0d189fd",
+        "text": "Caroline attended a pride parade on August 11, 2023, and felt a strong sense of energy and love, which reminded her of the importance of standing up for equality.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 178,
+        "score": 0.09262253200000001,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "dd3985b6-8f99-4957-85af-e81c6cfc1bf0",
+        "text": "Caroline created a self-portrait painting last week that features vibrant colors, including a powerful blue face, and felt liberated and empowered while painting it.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 179,
+        "score": 0.092334576,
+        "created_at": "2023-10-13T10:31:00+00:00",
+        "memory_id": "001c54c4-52ab-4bb1-a04f-2ba9f5336b19",
+        "text": "Melanie's abstract painting features peaceful blue streaks to convey tranquility, as blue calms her.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 180,
+        "score": 0.092195712,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "cba5ce3b-02ff-43a7-a836-40fd02392796",
+        "text": "Caroline made the stained glass window to remind herself and others that everyone has the key to discovering their true potential and living their best life.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 181,
+        "score": 0.091896284,
+        "created_at": "2023-08-17T13:50:00+00:00",
+        "memory_id": "82f93700-652f-4f0f-aa8d-14886803e662",
+        "text": "Caroline expressed excitement to see Melanie's pottery project and is happy that Melanie found something that brings her joy.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 182,
+        "score": 0.091895616,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "44e84700-001c-4c5c-90f3-26dc7cea10a2",
+        "text": "Caroline created a stained glass window to remind herself and others that within everyone is the key to discovering their true potential and living their best life.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 183,
+        "score": 0.0918038,
+        "created_at": "2023-05-08T13:56:00+00:00",
+        "memory_id": "692e358b-83ee-4d55-abd9-650a7b9e8f10",
+        "text": "Caroline found the transgender stories shared at the LGBTQ support group on May 7, 2023 to be inspiring and felt happy and thankful for all the support.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 184,
+        "score": 0.09176446,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "6ca64379-1f02-4372-aa7e-8b689e758af1",
+        "text": "Caroline felt liberated and empowered while painting her self-portrait, stating that painting helps her explore her identity and be true to herself, and she finds it therapeutic.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 185,
+        "score": 0.091724236,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "cfd39417-175c-456c-beb9-1fbc0ac68ec8",
+        "text": "Melanie's kids loved the pottery workshop, getting excited to work with clay and showcasing their creativity and imagination.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 186,
+        "score": 0.09164728,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "89846500-ae0d-43d6-87b3-ac224992ff05",
+        "text": "Caroline has been creating art since she was 17, finding it empowering and cathartic, and appreciates how art can express things that are hard to put into words.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 187,
+        "score": 0.09099494799999999,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "7de6dd8f-8b21-4777-b431-d9fd37c72484",
+        "text": "Caroline feels connected to her art, as it captures the sense of peace and serenity she experienced at the beach.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 188,
+        "score": 0.0908939,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "c0965173-9307-45a4-ab0e-d82eea8791b3",
+        "text": "Caroline visited the beach last week, where she was inspired by the sunset and the amazing colors, leading her to paint a vibrant sunset beach painting.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 189,
+        "score": 0.090713452,
+        "created_at": "2023-08-14T14:24:00+00:00",
+        "memory_id": "485e35c8-f3eb-4d39-879c-b2f299ba975a",
+        "text": "Caroline attended a pride parade on August 11, 2023, which she found inspiring and filled with energy and love, reinforcing her commitment to standing up for equality.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 190,
+        "score": 0.090566824,
+        "created_at": "2023-08-28T15:19:00+00:00",
+        "memory_id": "fbf5a661-6b5d-416b-ae50-6c8cfc433b9d",
+        "text": "Melanie shared a photo of a crowd at a concert with their hands in the air, reflecting on how music brings people together.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 191,
+        "score": 0.090373236,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "c89abcd8-e92f-4312-a738-f93f37753770",
+        "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting inspired by her visit to the beach last week, where she captured the calming feeling of the sunset.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 192,
+        "score": 0.090301968,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "845a337e-74ee-4e19-b723-21c6031ab5c5",
+        "text": "Caroline made a stained glass window to remind herself and others that within us all is the key to discovering our true potential and living our best life.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 193,
+        "score": 0.09017372,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "bf69249c-97d6-4e0f-a06e-116e9302bb6b",
+        "text": "Caroline painted her vibrant sunset beach painting after visiting the beach around August 18-19, 2023, inspired by the calming experience of watching the sun dip below the horizon and the amazing colors.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 194,
+        "score": 0.090129052,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "fb3b44d7-2b8a-405d-8d20-d8a2daf9303f",
+        "text": "Melanie and her kids have been painting together lately, focusing on nature-inspired themes.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 195,
+        "score": 0.090122068,
+        "created_at": "2023-07-15T13:51:00+00:00",
+        "memory_id": "18333ba4-7e3a-47e2-be09-df94c98da6df",
+        "text": "Melanie and her kids have been painting together lately, focusing on nature-inspired themes.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 196,
+        "score": 0.090099828,
+        "created_at": "2023-08-25T13:33:00+00:00",
+        "memory_id": "30321cef-9bc5-4f52-a668-1f3a6e0b07b1",
+        "text": "Caroline described the experience of watching the sunset at the beach as amazing and calming, which inspired her to capture that feeling in her painting.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 197,
+        "score": 0.089982192,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "bd78ca9c-5c4c-4358-a8be-861f3a398fc4",
+        "text": "Caroline has been creating art since she was 17, finding it empowering and cathartic, and believes art can express things that are hard to put into words.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 198,
+        "score": 0.089956148,
+        "created_at": "2023-09-13T00:09:00+00:00",
+        "memory_id": "15cb55c7-e2dd-49c7-ad09-75f58b507501",
+        "text": "Caroline has been creating art since she was 17, finding it empowering and cathartic, and believes art can express things that are hard to put into words.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 199,
+        "score": 0.089510812,
+        "created_at": "2023-08-23T15:31:00+00:00",
+        "memory_id": "a360fdc2-7061-4795-bc71-b8db03c45538",
+        "text": "Caroline felt liberated and empowered while painting her self-portrait, describing the experience as therapeutic and a way to explore her identity.",
+        "is_answer_memory": false
+      },
+      {
+        "rank": 200,
+        "score": 0.089368032,
+        "created_at": "2023-07-06T20:18:00+00:00",
+        "memory_id": "45216b5e-c09b-490e-8fb0-f909830299e4",
+        "text": "Caroline shared an image of a bookshelf filled with children's books and toys, related to her plan for creating a library.",
+        "is_answer_memory": false
+      }
+    ]
+  },
+  "answerer": {
+    "prompt_evidence": {
+      "in_prompt": false,
+      "needle": "\"Trans Lives Matter\"",
+      "eval_trace_line": 1688
+    },
+    "recorded_answer_top_200": "",
+    "eval_trace_answerer_line_top_200": 1688,
+    "token_usage": null,
+    "finish_reason": null
+  },
+  "label": "NEVER_STORED",
+  "failed_operation": "add",
+  "failed_operation_filefunc": "mem0/memory/main.py:_add_to_vector_store (fact extraction via gpt-4o-mini; the image caption WAS in the add input, mem0_trace add.request line 7437, but no fact was extracted from it)",
+  "pipeline": {
+    "add": "fail",
+    "date": "ok",
+    "maintenance": "na",
+    "search": "fail",
+    "answer": "fail",
+    "judge": "ok"
+  },
+  "cause": "The poster text WAS sent to add(): the recorded add.request (mem0_trace line 7437) ends '…[Sharing image - query: transgender poetry reading trans pride flags. The image shows: a photography of a sign that says trans lives matter]'. gpt-4o-mini extracted only the poetry-reading event (bb42f041) and no memory holds the slogan, so with nothing stored search and answer cannot recover it; the loss is at extraction (add), not the harness input.",
+  "trace_vs_dump": null,
+  "sources": {
+    "results_file": "locomo_results_20261114_060432_repaired.json",
+    "results_evaluation_index": 140,
+    "eval_trace_file": "eval_trace.jsonl.gz",
+    "mem0_trace_file": "mem0_trace.jsonl.gz",
+    "add_mapping": null,
+    "dump_dir": "audit/runC_locomo/dump/"
+  }
+}
