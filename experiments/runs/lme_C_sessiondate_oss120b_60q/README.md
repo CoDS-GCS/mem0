@@ -154,6 +154,8 @@ Verdicts/answers from lme_C's results file; `lme_A@k` from lme_A's results file;
 - [`traces/`](traces/) — per-question traces for all 60 *(written by the capture script)*
 - [`store_snapshot/schema.md`](store_snapshot/schema.md) — per-question store dump schema + counts *(written by the capture script)*
 
+Logs (gzipped, like lme_A): [`console.log.gz`](console.log.gz) (0.32 MB), [`server.log.gz`](server.log.gz) (1.23 MB), [`eval_trace.jsonl.gz`](eval_trace.jsonl.gz) (2.90 MB). The extraction trace `mem0_trace.jsonl.gz` is **not committed (311.6 MB > 50 MB)**; it is on the VM at `/shared_mnt/loubna/mem0/experiments/runs/lme_C_sessiondate_oss120b_60q/mem0_trace.jsonl.gz`.
+
 *(The capture-produced files — `compare_A_vs_C.md`, `traces/`, `store_snapshot/` — do not exist
 until `scripts/capture_lme_run.py runs/lme_C_sessiondate_oss120b_60q` is run; the links above
 resolve once it has.)*
