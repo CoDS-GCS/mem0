@@ -43,3 +43,4 @@ _Notes:_ **New labels** — NOT_IN_INPUT ('the fact was never sent to add()') wa
 ## Runs
 
 - **runC_locomo** — [runC_locomo/AUDIT.md](runC_locomo/AUDIT.md) · 11 failures · run: [../runs/2026-11-14_0302-locomo-conv0-session-date/README.md](../runs/2026-11-14_0302-locomo-conv0-session-date/README.md)
+- **lmeC_oss120b** — [lmeC_oss120b/AUDIT.md](lmeC_oss120b/AUDIT.md) · 10 distinct failing questions, audited per cutoff (k=10/20/50/200) · run: [../runs/lme_C_sessiondate_oss120b_60q/README.md](../runs/lme_C_sessiondate_oss120b_60q/README.md)
