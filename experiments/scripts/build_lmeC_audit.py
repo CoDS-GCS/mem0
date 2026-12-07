@@ -166,7 +166,7 @@ def main():
         records[q] = {
             "run": "lme_C_sessiondate_oss120b_60q", "question_id": q, "type": qtype,
             "benchmark": "longmemeval", "question": e["question"],
-            "question_date": e.get("question_date"), "gold": gold, "user_id": e.get("user_id"),
+            "gold": gold, "user_id": e.get("user_id"),
             "gold_match_rule": "exact gold string, case-insensitive substring of memory text",
             "coverage_rule": ("per-turn: required turns with a memory at rank<=k / required turns; "
                               "<100% -> RANKED_LOW (search), =100% -> ANSWERED_WRONG (answer)"),

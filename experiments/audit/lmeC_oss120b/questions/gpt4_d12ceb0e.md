@@ -26,7 +26,6 @@ Coverage rule: per-turn: required turns with a memory at rank<=k / required turn
 | field | value |
 |---|---|
 | question | What is the average age of me, my parents, and my grandparents? |
-| question date | 2023/05/30 (Tue) 22:44 |
 | gold | 59.6 |
 
 Answers and judge reasons at the failing cutoffs:

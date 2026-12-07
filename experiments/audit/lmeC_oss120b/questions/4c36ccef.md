@@ -24,7 +24,6 @@ Coverage rule: per-turn: required turns with a memory at rank<=k / required turn
 | field | value |
 |---|---|
 | question | Can you remind me of the name of the romantic Italian restaurant in Rome you recommended for dinner? |
-| question date | 2023/05/30 (Tue) 23:29 |
 | gold | Roscioli |
 
 Answers and judge reasons at the failing cutoffs:

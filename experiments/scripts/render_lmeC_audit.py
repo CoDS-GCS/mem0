@@ -138,7 +138,6 @@ def render_question(rec, pidx):
     L.append("")
     L.append("| field | value |\n|---|---|")
     L.append(f"| question | {rec['question']} |")
-    L.append(f"| question date | {rec['question_date']} |")
     L.append(f"| gold | {rec['gold']} |")
     L.append("")
     L.append("Answers and judge reasons at the failing cutoffs:")
