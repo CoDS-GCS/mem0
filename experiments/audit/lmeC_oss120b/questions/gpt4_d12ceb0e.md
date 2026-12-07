@@ -102,11 +102,15 @@ Recorded answer: The information provided is not enough. I only know your parent
 
 - **top_10:** At top_10 coverage was 1/3: required turn(s) answer_2504635e_3#1: 15, answer_2504635e_1#3: 13 had no memory within top-10, so at least one needed fact never reached the prompt. This is a search/ranking miss.
 
-## 8. My observation
+## 8. Deep dive — which memory operation failed and why
+
+**Search/ranking.** gold = 59.6 (average of five ages). Only the parents' memory is in top-10 (rank 1); the user's own age (rank 17) and the grandparents' ages (rank 15) fall outside, so the prompt lacks two of the three needed facts and the answerer reports missing ages. All ages are stored and within top-200 (dates correct, since this question passes at larger k); the cutoff drops the components needed to complete the average — a retrieval miss.
+
+## 9. My observation
 
 _(empty)_
 
-## 9. Links
+## 10. Links
 - record: [./gpt4_d12ceb0e.json](./gpt4_d12ceb0e.json)
 - snapshot: [memories](../../../runs/lme_C_sessiondate_oss120b_60q/store_snapshot/gpt4_d12ceb0e/memories.jsonl) · [history](../../../runs/lme_C_sessiondate_oss120b_60q/store_snapshot/gpt4_d12ceb0e/history.jsonl) · [entities](../../../runs/lme_C_sessiondate_oss120b_60q/store_snapshot/gpt4_d12ceb0e/entities.jsonl) · [messages](../../../runs/lme_C_sessiondate_oss120b_60q/store_snapshot/gpt4_d12ceb0e/messages.jsonl)
 - trace: [../../../runs/lme_C_sessiondate_oss120b_60q/traces/gpt4_d12ceb0e.json](../../../runs/lme_C_sessiondate_oss120b_60q/traces/gpt4_d12ceb0e.json)

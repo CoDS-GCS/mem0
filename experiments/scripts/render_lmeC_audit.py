@@ -72,7 +72,13 @@ def pipeline_line(rec, k):
     return (f"add {g['add']} → date {g['date']} → maintenance {g['maintenance']} → "
             f"search {g['search']} → answer {g['answer']} → judge {g['judge']}")
 
+def _deep_dive_map():
+    import os as _os
+    f = _os.path.join(EXP, "audit", "lmeC_deep_dive.json")
+    return json.load(open(f)) if _os.path.exists(f) else {}
+
 def render_question(rec, pidx):
+    dd = _deep_dive_map().get(rec["question_id"], "")
     q = rec["question_id"]; fk = sorted(rec["cutoffs_failed"], reverse=True)
     am = rec["add_memories"]
     am_ranks = sorted(m["rank"] for m in am if m["rank"] is not None)
@@ -217,14 +223,19 @@ def render_question(rec, pidx):
                  f"top-{k}, so at least one needed fact never reached the prompt. This is a search/ranking miss.")
         L.append(f"- **top_{k}:** {s}")
     L.append("")
-    # 8. my observation
-    L.append("## 8. My observation")
+    # 8. deep dive (analyst root-cause; grounded in parts 1-6)
+    L.append("## 8. Deep dive — which memory operation failed and why")
+    L.append("")
+    L.append(dd or "_(not recorded)_")
+    L.append("")
+    # 9. my observation
+    L.append("## 9. My observation")
     L.append("")
     L.append(rec["my_observation"].strip() or "_(empty)_")
     L.append("")
-    # 9. links
+    # 10. links
     sd = rec["sources"]["snapshot_dir"]
-    L.append("## 9. Links")
+    L.append("## 10. Links")
     L.append(f"- record: [./{q}.json](./{q}.json)")
     L.append(f"- snapshot: [memories]({RUNREL}/{sd}memories.jsonl) · [history]({RUNREL}/{sd}history.jsonl) · "
              f"[entities]({RUNREL}/{sd}entities.jsonl) · [messages]({RUNREL}/{sd}messages.jsonl)")

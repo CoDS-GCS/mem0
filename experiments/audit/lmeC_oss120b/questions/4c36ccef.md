@@ -83,11 +83,15 @@ Recorded answer: La Pergola. If you want a cozier vibe, I also suggested Rosciol
 
 - **top_20:** At top_20 coverage was 1/1: every required turn had a memory within top-20, so all answer-bearing facts were in the prompt. The recorded answer was judged FAIL, so the failure is at the answer stage, not retrieval.
 
-## 8. My observation
+## 8. Deep dive — which memory operation failed and why
+
+**Answer stage (disambiguation).** gold = Roscioli. The recommending memory is retrieved and in the prompt (rank 6, within top-20), and the answer even names Roscioli, but it leads with a different recommended restaurant ("La Pergola") as the headline answer, which the judge marks wrong. The right fact was present; the answerer failed to pick the romantic-Italian one among several recommendations — an answer-stage disambiguation error.
+
+## 9. My observation
 
 _(empty)_
 
-## 9. Links
+## 10. Links
 - record: [./4c36ccef.json](./4c36ccef.json)
 - snapshot: [memories](../../../runs/lme_C_sessiondate_oss120b_60q/store_snapshot/4c36ccef/memories.jsonl) · [history](../../../runs/lme_C_sessiondate_oss120b_60q/store_snapshot/4c36ccef/history.jsonl) · [entities](../../../runs/lme_C_sessiondate_oss120b_60q/store_snapshot/4c36ccef/entities.jsonl) · [messages](../../../runs/lme_C_sessiondate_oss120b_60q/store_snapshot/4c36ccef/messages.jsonl)
 - trace: [../../../runs/lme_C_sessiondate_oss120b_60q/traces/4c36ccef.json](../../../runs/lme_C_sessiondate_oss120b_60q/traces/4c36ccef.json)
