@@ -1,0 +1,2259 @@
+{
+ "question": {
+  "question_id": "conv0_q40",
+  "question_type": "multi-hop",
+  "question": "How many times has Melanie gone to the beach in 2023?",
+  "question_date": null,
+  "gold_answer": "2"
+ },
+ "verdicts": {
+  "this_run_by_cutoff": {
+   "top_200": "WRONG",
+   "top_50": "CORRECT",
+   "top_20": "WRONG",
+   "top_10": "WRONG"
+  }
+ },
+ "evidence": {
+  "evidence_sessions": [
+   {
+    "session_id": "D10:8",
+    "session_date": "8:56 pm on 20 July, 2023"
+   },
+   {
+    "session_id": "D6:16",
+    "session_date": "8:18 pm on 6 July, 2023"
+   }
+  ],
+  "has_answer_turns": [
+   {
+    "ref": "D10:8",
+    "session_date": "8:56 pm on 20 July, 2023",
+    "role": "Melanie",
+    "content": "Wow, fantastic, Caroline! Bet the atmosphere was incredible. Oh yeah, we went to the beach recently. It was awesome! The kids had such a blast.",
+    "image_caption": "a photo of three children playing on the beach with a kite"
+   },
+   {
+    "ref": "D6:16",
+    "session_date": "8:18 pm on 6 July, 2023",
+    "role": "Melanie",
+    "content": "Glad you have support, Caroline! Unconditional love is so important. Here's a pic of my family camping at the beach. We love it, it brings us closer!",
+    "image_caption": "a photo of a family sitting around a campfire on the beach"
+   }
+  ]
+ },
+ "ingestion": {
+  "n_memories_from_evidence_sessions": 10,
+  "n_lost_silently": 0,
+  "memories": [
+   {
+    "text": "Caroline painted a piece inspired by her visit to an LGBTQ center, aiming to capture unity and strength.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "session_id": "D10:8",
+    "has_answer_add": true,
+    "lost_silently": false
+   },
+   {
+    "text": "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' around July 11, 2023, where she is meeting passionate people and making a difference in rights and community support.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "session_id": "D10:8",
+    "has_answer_add": true,
+    "lost_silently": false
+   },
+   {
+    "text": "Caroline's activist group holds regular meetings and plans events and campaigns to support each other and advocate for positive changes.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "session_id": "D10:8",
+    "has_answer_add": true,
+    "lost_silently": false
+   },
+   {
+    "text": "Caroline missed the pride parade held in her city last weekend, which featured many people celebrating love and diversity, but found it a powerful reminder of the fight for equality and inclusivity.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "session_id": "D10:8",
+    "has_answer_add": true,
+    "lost_silently": false
+   },
+   {
+    "text": "Melanie and her kids recently went to the beach, where the kids had a great time playing.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "session_id": "D10:8",
+    "has_answer_add": true,
+    "lost_silently": false
+   },
+   {
+    "text": "Melanie shared a photo of her children playing on the beach with a kite.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "session_id": "D10:8",
+    "has_answer_add": true,
+    "lost_silently": false
+   },
+   {
+    "text": "Caroline is creating a library for when she has kids, looking forward to reading to them and opening up their minds. She has lots of kids' books, including classics, stories from different cultures, and educational books.",
+    "created_at": "2023-07-06T20:18:00+00:00",
+    "session_id": "D6:16",
+    "has_answer_add": true,
+    "lost_silently": false
+   },
+   {
+    "text": "Caroline appreciates her support network during her transition, stating they have given her love, guidance, and acceptance, which has been instrumental in her growth.",
+    "created_at": "2023-07-06T20:18:00+00:00",
+    "session_id": "D6:16",
+    "has_answer_add": true,
+    "lost_silently": false
+   },
+   {
+    "text": "Caroline had a picnic with friends last week, which she enjoyed and appreciated as part of her support system.",
+    "created_at": "2023-07-06T20:18:00+00:00",
+    "session_id": "D6:16",
+    "has_answer_add": true,
+    "lost_silently": false
+   },
+   {
+    "text": "Melanie shared a photo of her family camping at the beach, expressing that it brings them closer together.",
+    "created_at": "2023-07-06T20:18:00+00:00",
+    "session_id": "D6:16",
+    "has_answer_add": true,
+    "lost_silently": false
+   }
+  ]
+ },
+ "add_records": [
+  {
+   "request_id": "8f7ee555e46243b6a7ddbfbbbb93f91a",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1688674680,
+   "session_messages": [
+    "Melanie: Glad you have support, Caroline! Unconditional love is so important. Here's a pic of my family camping at the beach. We love it, it brings us closer! [Sharing image - query: family campfire. The image shows: a photo of a family sitting around a campfire on the beach]"
+   ],
+   "memory_ids_created": [
+    "6ca5920c-b6cc-4c49-833c-221df2b6c706",
+    "d9ee960b-f8ad-4932-aaa2-d3049eef6251",
+    "07ec2e02-a130-4562-8830-d20f6ea5fc18",
+    "2e6ddfbd-628d-4174-991f-7b586cce9c7f"
+   ],
+   "created_ats": [
+    "2023-07-06T20:18:00+00:00"
+   ]
+  },
+  {
+   "request_id": "a1c98bd6d83046ffa13e519b2f4813c6",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1689429060,
+   "session_messages": [
+    "Melanie: Marrying my partner and promising to be together forever was the best part. [Sharing image - query: vows partner holding hands ceremony. The image shows: a photo of a man and woman standing on a beach]"
+   ],
+   "memory_ids_created": [
+    "5bcc93a2-ce34-41ab-b143-b607ead8707e"
+   ],
+   "created_ats": [
+    "2023-07-15T13:51:00+00:00"
+   ]
+  },
+  {
+   "request_id": "1b92f26fcf204fc799226400d1ce023b",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1689886560,
+   "session_messages": [
+    "Melanie: It was one of those moments where I felt tiny and in awe of the universe. Reminds me how awesome life is - so many little moments like that. [Sharing image that shows: a photo of a beach with footprints in the sand and a blue sky]"
+   ],
+   "memory_ids_created": [
+    "4e4cdd2d-adfa-4e25-8d3a-c4d0fc9c713f",
+    "9b1998a4-166d-4d7c-98c3-322dee522b44"
+   ],
+   "created_ats": [
+    "2023-07-20T20:56:00+00:00"
+   ]
+  },
+  {
+   "request_id": "2577b848d3ba4372a0a6ca6975f703f5",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1689886560,
+   "session_messages": [
+    "Melanie: Yeah, they sure are. It's special moments like these that make me appreciate life and how lucky I am to be with my family and have our love. [Sharing image - query: children playing and laughing. The image shows: a photography of a family standing on the beach at sunset]"
+   ],
+   "memory_ids_created": [
+    "ec371bd5-2518-4920-959a-69aaa19a1e73",
+    "46066f69-72cd-48c2-a780-7fd2bb30392b"
+   ],
+   "created_ats": [
+    "2023-07-20T20:56:00+00:00"
+   ]
+  },
+  {
+   "request_id": "8a0a01d63caf402bba467ccebb808e14",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1689886560,
+   "session_messages": [
+    "Caroline: Sounds special, those beach trips! Do you have any other summer traditions you all do together? Create those memories!"
+   ],
+   "memory_ids_created": [
+    "b2f8195a-da64-4765-a136-2b2d7a6a75b2",
+    "ac9cdd27-97ff-422e-a3c0-2369b3678684",
+    "665e1c4c-5eef-4f2f-bb3e-db452b86aaea",
+    "c0f35abf-b6a1-4370-b7fc-15c25c6c3230",
+    "9deaa583-5249-40ab-8fdf-618cea30e02c"
+   ],
+   "created_ats": [
+    "2023-07-20T20:56:00+00:00"
+   ]
+  },
+  {
+   "request_id": "bc2e8b587c284702ae61c4172c730fbb",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1689886560,
+   "session_messages": [
+    "Melanie: Wow, fantastic, Caroline! Bet the atmosphere was incredible. Oh yeah, we went to the beach recently. It was awesome! The kids had such a blast. [Sharing image - query: beach family playing frisbee sandy shore. The image shows: a photo of three children playing on the beach with a kite]"
+   ],
+   "memory_ids_created": [
+    "cf741d42-48bd-4526-b21e-ad9a92237f87",
+    "ad1050b5-062e-4ed1-9fc6-664b6431fd77",
+    "2eab7470-d68d-43b7-98fa-c9c406bf25ec",
+    "d3dd3e1c-3f21-4b05-a2dd-caa6b0f1a37c",
+    "baa66e7f-cbda-44d5-8448-fff2acb5005f",
+    "8e17902f-5abb-441c-b7f2-565ba4414431"
+   ],
+   "created_ats": [
+    "2023-07-20T20:56:00+00:00"
+   ]
+  },
+  {
+   "request_id": "e0bd7130342f43718a03e719c42cf7a3",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1689886560,
+   "session_messages": [
+    "Melanie: Seeing my kids' faces so happy at the beach was the best! We don't go often, usually only once or twice a year. But those times are always special to spend time together and chill. [Sharing image that shows: a photo of a sand castle on the beach with a blue sky]"
+   ],
+   "memory_ids_created": [
+    "048cc029-614d-4cf4-a955-41c2144359e0",
+    "312ca6bc-5124-4424-bec2-297cf2e4c789"
+   ],
+   "created_ats": [
+    "2023-07-20T20:56:00+00:00"
+   ]
+  },
+  {
+   "request_id": "05c1a776b38542148ace5e54f7541c84",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1692970380,
+   "session_messages": [
+    "Melanie: I'm in awe of your courage as a trans person. Have you made any more art lately? [Sharing image that shows: a photo of a stained glass window with a person holding a key]"
+   ],
+   "memory_ids_created": [
+    "18178185-2069-4811-8dc7-c177b500a2ab",
+    "7de6dd8f-8b21-4777-b431-d9fd37c72484",
+    "f0d0e510-3379-4271-a287-7bf7641e37b5",
+    "d7dba083-8324-4bf1-9b10-c2eb5f4490ff",
+    "8a5eb4bf-d7f4-4f79-b474-40e999e7d83d",
+    "3c3f827d-81b1-46ef-88fa-e3847b6c2c08"
+   ],
+   "created_ats": [
+    "2023-08-25T13:33:00+00:00"
+   ]
+  },
+  {
+   "request_id": "0904b1085be647a1abeb14b1fd9867cb",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1692970380,
+   "session_messages": [
+    "Melanie: Wow Caroline, that looks amazing! Those colors are so vivid, it really looks like a real sunset. What gave you the idea to paint it?"
+   ],
+   "memory_ids_created": [
+    "b2637674-731e-4bdd-942d-849b16cae7c9"
+   ],
+   "created_ats": [
+    "2023-08-25T13:33:00+00:00"
+   ]
+  },
+  {
+   "request_id": "59f18d8ec07149a0807282adf6c0b024",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1692970380,
+   "session_messages": [
+    "Caroline: Nah, I haven't. I've been busy painting - here's something I just finished. [Sharing image - query: vibrant sunset beach painting. The image shows: a photo of a painting of a sunset on a small easel]"
+   ],
+   "memory_ids_created": [
+    "106bcbed-ff45-4a29-b386-4b6be6afb6e2"
+   ],
+   "created_ats": [
+    "2023-08-25T13:33:00+00:00"
+   ]
+  },
+  {
+   "request_id": "5a57f60d64d54f6faf86aef1bc21f226",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1692970380,
+   "session_messages": [
+    "Melanie: I feel the same way! Art is so cool like that - it connects us and helps us understand each other. I was actually just remembering yesterday, spending the day with my fam volunteering at a homeless shelter. It was hard to see how neglected some people are, but it was great to feel like we could make a difference."
+   ],
+   "memory_ids_created": [
+    "2a53dfab-3972-4caf-8dbd-154965b1f53d",
+    "295d9f2d-e5d0-424d-a7bf-56679d7f9d58",
+    "30321cef-9bc5-4f52-a668-1f3a6e0b07b1",
+    "130339a2-a66a-427d-a9ae-efc4f093c721"
+   ],
+   "created_ats": [
+    "2023-08-25T13:33:00+00:00"
+   ]
+  },
+  {
+   "request_id": "79455f38f7634c13a51eb2ac5a900718",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1692970380,
+   "session_messages": [
+    "Caroline: Wow, Mel, you're amazing! Volunteering and making a difference- it's so heartwarming. You're an inspiration to us all! [Sharing image - query: volunteering pride event. The image shows: a photo of a crowd of people walking down a street with a rainbow flag]"
+   ],
+   "memory_ids_created": [
+    "902c76e7-452c-4d8b-9fdf-aad065ff7c5a",
+    "68702a3b-608d-4d80-9edb-a1f46b5c3137",
+    "83587df7-aa28-4731-90cb-c54df8f9a1dd",
+    "1435974b-1d8a-4d70-8e03-479ed872746e",
+    "19d4dfcc-db96-4c59-8e81-12b611de68dc"
+   ],
+   "created_ats": [
+    "2023-08-25T13:33:00+00:00"
+   ]
+  },
+  {
+   "request_id": "d447baefee2c45bf8df9f5b1298b04cb",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1692970380,
+   "session_messages": [
+    "Melanie: Wow, the beach really inspired you. The art really took me to that moment and I can feel the serenity. You captured the sunset perfectly, so peaceful!"
+   ],
+   "memory_ids_created": [
+    "7370fdb1-74ea-4936-8699-64ca829b22c6",
+    "c0965173-9307-45a4-ab0e-d82eea8791b3",
+    "20d8ca09-0f51-49ba-8c41-d5bc05086954",
+    "5a86a4ef-3fe6-4b84-84e5-765b306856ae"
+   ],
+   "created_ats": [
+    "2023-08-25T13:33:00+00:00"
+   ]
+  },
+  {
+   "request_id": "dc9c5d24af704fc1bf4ef23611182354",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1692970380,
+   "session_messages": [
+    "Caroline: Thanks, Melanie! I painted it after I visited the beach last week. Just seeing the sun dip below the horizon, all the amazing colors - it was amazing and calming. So I just had to try to capture that feeling in my painting. [Sharing image that shows: a photo of a painting of a sunset over the ocean]"
+   ],
+   "memory_ids_created": [
+    "bf69249c-97d6-4e0f-a06e-116e9302bb6b"
+   ],
+   "created_ats": [
+    "2023-08-25T13:33:00+00:00"
+   ]
+  },
+  {
+   "request_id": "f646ac9214224d4fb3fd0e48cd51f3a5",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1692970380,
+   "session_messages": [
+    "Melanie: Thanks, Caroline! I really appreciate your help and motivation. What made you decide to transition and join the transgender community? [Sharing image that shows: a photo of a bulletin board with a rainbow flag and a don't ever be afraid to]"
+   ],
+   "memory_ids_created": [
+    "c89abcd8-e92f-4312-a738-f93f37753770",
+    "d37f20b4-7da5-4875-92c8-b39c55049c08",
+    "5469ff8a-8c6a-4208-8f71-6de75cbf27d3",
+    "549c40c0-a12b-41f8-a967-e02f63ef767c"
+   ],
+   "created_ats": [
+    "2023-08-25T13:33:00+00:00"
+   ]
+  },
+  {
+   "request_id": "cfae4df5adb5497b99c3d974e1f51128",
+   "user_id": "locomo_0_3e48fbac",
+   "timestamp_sent": 1694563740,
+   "session_messages": [
+    "Caroline: Hey Mel, long time no chat! I had a wicked day out with the gang last weekend - we went biking and saw some pretty cool stuff. It was so refreshing, and the pic I'm sending is just stunning, eh? [Sharing image - query: sunset lake. The image shows: a photo of a beach with a fence and a sunset]"
+   ],
+   "memory_ids_created": [
+    "322e1007-0db1-468e-8b6f-2d632dc30787",
+    "e0143562-a676-4739-bbe2-45adba66a32f"
+   ],
+   "created_ats": [
+    "2023-09-13T00:09:00+00:00"
+   ]
+  }
+ ],
+ "answer_memories": [
+  {
+   "memory_id": "baa66e7f-cbda-44d5-8448-fff2acb5005f",
+   "text": "Melanie and her kids recently went to the beach, where the kids had a great time playing.",
+   "created_at": "2023-07-20T20:56:00+00:00",
+   "session_id": "D10:8",
+   "retrieval_rank": 3,
+   "lost_silently": false,
+   "snapshot_line": 360
+  },
+  {
+   "memory_id": "8e17902f-5abb-441c-b7f2-565ba4414431",
+   "text": "Melanie shared a photo of her children playing on the beach with a kite.",
+   "created_at": "2023-07-20T20:56:00+00:00",
+   "session_id": "D10:8",
+   "retrieval_rank": 20,
+   "lost_silently": false,
+   "snapshot_line": 350
+  },
+  {
+   "memory_id": "2e6ddfbd-628d-4174-991f-7b586cce9c7f",
+   "text": "Melanie shared a photo of her family camping at the beach, expressing that it brings them closer together.",
+   "created_at": "2023-07-06T20:18:00+00:00",
+   "session_id": "D6:16",
+   "retrieval_rank": 18,
+   "lost_silently": false,
+   "snapshot_line": 134
+  },
+  {
+   "memory_id": "048cc029-614d-4cf4-a955-41c2144359e0",
+   "text": "Melanie's kids were very happy at the beach during their recent visit, which was the best part of the trip for her. They usually go to the beach once or twice a year, making those visits special for family time.",
+   "created_at": "2023-07-20T20:56:00+00:00",
+   "session_id": "D10:10",
+   "retrieval_rank": 2,
+   "lost_silently": false,
+   "snapshot_line": 328
+  },
+  {
+   "memory_id": "106bcbed-ff45-4a29-b386-4b6be6afb6e2",
+   "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting, which she shared with Melanie.",
+   "created_at": "2023-08-25T13:33:00+00:00",
+   "session_id": "D14:5",
+   "retrieval_rank": 21,
+   "lost_silently": false,
+   "snapshot_line": 476
+  },
+  {
+   "memory_id": "18178185-2069-4811-8dc7-c177b500a2ab",
+   "text": "Caroline painted a sunset after visiting the beach around August 18, 2023, inspired by the calming colors of the sunset.",
+   "created_at": "2023-08-25T13:33:00+00:00",
+   "session_id": "D14:16",
+   "retrieval_rank": 35,
+   "lost_silently": false,
+   "snapshot_line": 483
+  },
+  {
+   "memory_id": "295d9f2d-e5d0-424d-a7bf-56679d7f9d58",
+   "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting inspired by her visit to the beach last week.",
+   "created_at": "2023-08-25T13:33:00+00:00",
+   "session_id": "D14:10",
+   "retrieval_rank": 67,
+   "lost_silently": false,
+   "snapshot_line": 492
+  },
+  {
+   "memory_id": "30321cef-9bc5-4f52-a668-1f3a6e0b07b1",
+   "text": "Caroline described the experience of watching the sunset at the beach as amazing and calming, which inspired her to capture that feeling in her painting.",
+   "created_at": "2023-08-25T13:33:00+00:00",
+   "session_id": "D14:10",
+   "retrieval_rank": 88,
+   "lost_silently": false,
+   "snapshot_line": 497
+  },
+  {
+   "memory_id": "312ca6bc-5124-4424-bec2-297cf2e4c789",
+   "text": "Melanie shared a photo of a sand castle on the beach with a blue sky.",
+   "created_at": "2023-07-20T20:56:00+00:00",
+   "session_id": "D10:10",
+   "retrieval_rank": 14,
+   "lost_silently": false,
+   "snapshot_line": 334
+  },
+  {
+   "memory_id": "46066f69-72cd-48c2-a780-7fd2bb30392b",
+   "text": "Melanie shared a photo of her family standing on the beach at sunset, capturing a moment of joy and togetherness.",
+   "created_at": "2023-07-20T20:56:00+00:00",
+   "session_id": "D10:22",
+   "retrieval_rank": 15,
+   "lost_silently": false,
+   "snapshot_line": 336
+  },
+  {
+   "memory_id": "5a86a4ef-3fe6-4b84-84e5-765b306856ae",
+   "text": "Melanie complimented Caroline's vibrant sunset beach painting, expressing that it captured the serenity of the moment beautifully.",
+   "created_at": "2023-08-25T13:33:00+00:00",
+   "session_id": "D14:8",
+   "retrieval_rank": 46,
+   "lost_silently": false,
+   "snapshot_line": 508
+  },
+  {
+   "memory_id": "5bcc93a2-ce34-41ab-b143-b607ead8707e",
+   "text": "Melanie described marrying her partner and promising to be together forever as the best part of her wedding day, sharing a photo of them holding hands during the ceremony on a beach.",
+   "created_at": "2023-07-15T13:51:00+00:00",
+   "session_id": "D8:16",
+   "retrieval_rank": 52,
+   "lost_silently": false,
+   "snapshot_line": 236
+  },
+  {
+   "memory_id": "68702a3b-608d-4d80-9edb-a1f46b5c3137",
+   "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting inspired by her visit to the beach last week.",
+   "created_at": "2023-08-25T13:33:00+00:00",
+   "session_id": "D14:11",
+   "retrieval_rank": 68,
+   "lost_silently": false,
+   "snapshot_line": 510
+  },
+  {
+   "memory_id": "7de6dd8f-8b21-4777-b431-d9fd37c72484",
+   "text": "Caroline feels connected to her art, as it captures the sense of peace and serenity she experienced at the beach.",
+   "created_at": "2023-08-25T13:33:00+00:00",
+   "session_id": "D14:16",
+   "retrieval_rank": 87,
+   "lost_silently": false,
+   "snapshot_line": 518
+  },
+  {
+   "memory_id": "9b1998a4-166d-4d7c-98c3-322dee522b44",
+   "text": "Melanie shared a photo of a beach with footprints in the sand and a blue sky.",
+   "created_at": "2023-07-20T20:56:00+00:00",
+   "session_id": "D10:18",
+   "retrieval_rank": 7,
+   "lost_silently": false,
+   "snapshot_line": 351
+  },
+  {
+   "memory_id": "b2637674-731e-4bdd-942d-849b16cae7c9",
+   "text": "Caroline recently finished a vibrant sunset beach painting, which she shared with Melanie, who complimented the vivid colors and realism of the sunset.",
+   "created_at": "2023-08-25T13:33:00+00:00",
+   "session_id": "D14:6",
+   "retrieval_rank": 44,
+   "lost_silently": false,
+   "snapshot_line": 530
+  },
+  {
+   "memory_id": "bf69249c-97d6-4e0f-a06e-116e9302bb6b",
+   "text": "Caroline painted her vibrant sunset beach painting after visiting the beach around August 18-19, 2023, inspired by the calming experience of watching the sun dip below the horizon and the amazing colors.",
+   "created_at": "2023-08-25T13:33:00+00:00",
+   "session_id": "D14:7",
+   "retrieval_rank": 30,
+   "lost_silently": false,
+   "snapshot_line": 537
+  },
+  {
+   "memory_id": "c0965173-9307-45a4-ab0e-d82eea8791b3",
+   "text": "Caroline visited the beach last week, where she was inspired by the sunset and the amazing colors, leading her to paint a vibrant sunset beach painting.",
+   "created_at": "2023-08-25T13:33:00+00:00",
+   "session_id": "D14:8",
+   "retrieval_rank": 75,
+   "lost_silently": false,
+   "snapshot_line": 538
+  },
+  {
+   "memory_id": "c0f35abf-b6a1-4370-b7fc-15c25c6c3230",
+   "text": "Melanie's family usually visits the beach once or twice a year, cherishing those special times together.",
+   "created_at": "2023-07-20T20:56:00+00:00",
+   "session_id": "D10:11",
+   "retrieval_rank": 1,
+   "lost_silently": false,
+   "snapshot_line": 362
+  },
+  {
+   "memory_id": "c89abcd8-e92f-4312-a738-f93f37753770",
+   "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting inspired by her visit to the beach last week, where she captured the calming feeling of the sunset.",
+   "created_at": "2023-08-25T13:33:00+00:00",
+   "session_id": "D14:12",
+   "retrieval_rank": 76,
+   "lost_silently": false,
+   "snapshot_line": 542
+  },
+  {
+   "memory_id": "d37f20b4-7da5-4875-92c8-b39c55049c08",
+   "text": "Caroline shared a photo of her vibrant sunset beach painting on a small easel, showcasing vivid colors that resemble a real sunset.",
+   "created_at": "2023-08-25T13:33:00+00:00",
+   "session_id": "D14:12",
+   "retrieval_rank": 90,
+   "lost_silently": false,
+   "snapshot_line": 547
+  },
+  {
+   "memory_id": "e0143562-a676-4739-bbe2-45adba66a32f",
+   "text": "Caroline shared a stunning photo of a beach with a fence and a sunset taken during her biking trip with friends.",
+   "created_at": "2023-09-13T00:09:00+00:00",
+   "session_id": "D16:1",
+   "retrieval_rank": 85,
+   "lost_silently": false,
+   "snapshot_line": 647
+  }
+ ],
+ "search": {
+  "n_results": 200,
+  "n_evidence_memories_in_top_200": 22,
+  "first_evidence_rank": 1,
+  "results": [
+   {
+    "rank": 1,
+    "score": 0.6641449886929982,
+    "id": "c0f35abf-b6a1-4370-b7fc-15c25c6c3230",
+    "text": "Melanie's family usually visits the beach once or twice a year, cherishing those special times together.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 2,
+    "score": 0.6495122726024951,
+    "id": "048cc029-614d-4cf4-a955-41c2144359e0",
+    "text": "Melanie's kids were very happy at the beach during their recent visit, which was the best part of the trip for her. They usually go to the beach once or twice a year, making those visits special for family time.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 3,
+    "score": 0.6382564615214772,
+    "id": "baa66e7f-cbda-44d5-8448-fff2acb5005f",
+    "text": "Melanie and her kids recently went to the beach, where the kids had a great time playing.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 4,
+    "score": 0.6285140118737205,
+    "id": "4163981d-2d97-4103-af0c-9360d196f313",
+    "text": "Melanie had a quiet weekend around July 15-16, 2023, after going camping with her family two weekends prior, enjoying time unplugged and spending time with her kids.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 5,
+    "score": 0.6278011068428572,
+    "id": "17f93ea4-7b25-40bf-92cc-6f8c52234799",
+    "text": "Melanie took her family camping in the mountains around June 20-26, 2023, and described it as a really nice time together.",
+    "created_at": "2023-06-27T10:37:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 6,
+    "score": 0.6251692836502832,
+    "id": "bc4e181d-6aa8-4a09-accb-be0af132831e",
+    "text": "Melanie took her kids to a park on August 27, 2023, where they had fun exploring and playing, enjoying their time outdoors.",
+    "created_at": "2023-08-28T15:19:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 7,
+    "score": 0.6251647041273976,
+    "id": "9b1998a4-166d-4d7c-98c3-322dee522b44",
+    "text": "Melanie shared a photo of a beach with footprints in the sand and a blue sky.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 8,
+    "score": 0.6180272841602138,
+    "id": "1da616b7-e3b2-43dc-a8d5-7d864125da8a",
+    "text": "Melanie went on a family hiking trip on October 19, 2023, where the kids enjoyed the experience and it helped them relax after a road trip.",
+    "created_at": "2023-10-20T18:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 9,
+    "score": 0.6164435048035753,
+    "id": "808f7bb9-c71a-41f8-9a15-0f3096613107",
+    "text": "Melanie described her recent family camping trip around June 20-26, 2023, as an awesome time where they explored nature, roasted marshmallows around the campfire, and went on a hike with stunning views.",
+    "created_at": "2023-06-27T10:37:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 10,
+    "score": 0.6157317401602138,
+    "id": "cef6da0f-7ac9-471e-8641-dab062decff3",
+    "text": "Melanie went on a road trip the weekend of October 14-15, 2023, during which her son was involved in a car accident but fortunately was okay.",
+    "created_at": "2023-10-20T18:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 11,
+    "score": 0.6098716316873325,
+    "id": "cdf64b67-17bc-4fde-9095-8ec894f6489a",
+    "text": "Melanie and her kids went hiking in the mountains on October 19, 2023, where the kids had a great time and it served as a nice way to relax after their recent road trip.",
+    "created_at": "2023-10-20T18:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 12,
+    "score": 0.6097704125342408,
+    "id": "d6da97a6-325e-4d37-9d84-4256f0dc1a32",
+    "text": "Melanie's kids are excited about summer break, and they are planning to go camping in June 2023.",
+    "created_at": "2023-05-25T13:14:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 13,
+    "score": 0.6056422115777286,
+    "id": "d6440476-b56d-4446-8459-77ebdae6a2ab",
+    "text": "Melanie has been married for 5 years as of June 2023 and feels time has flown since her wedding day.",
+    "created_at": "2023-06-09T19:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 14,
+    "score": 0.6034269441273976,
+    "id": "312ca6bc-5124-4424-bec2-297cf2e4c789",
+    "text": "Melanie shared a photo of a sand castle on the beach with a blue sky.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 15,
+    "score": 0.6003697158493296,
+    "id": "46066f69-72cd-48c2-a780-7fd2bb30392b",
+    "text": "Melanie shared a photo of her family standing on the beach at sunset, capturing a moment of joy and togetherness.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 16,
+    "score": 0.5978778109196926,
+    "id": "826ed5b8-c704-428e-92b3-429f5b415170",
+    "text": "Melanie took her kids to the museum on July 5, 2023, and enjoyed spending time with them while seeing their excitement, particularly at the dinosaur exhibit.",
+    "created_at": "2023-07-06T20:18:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 17,
+    "score": 0.5968876669695393,
+    "id": "9d640c43-b65e-43d2-9602-0eb7d1b02c8c",
+    "text": "Melanie has been married for 5 years as of June 2023, reflecting on how quickly time has passed since her wedding day.",
+    "created_at": "2023-06-09T19:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 18,
+    "score": 0.5965415159174909,
+    "id": "2e6ddfbd-628d-4174-991f-7b586cce9c7f",
+    "text": "Melanie shared a photo of her family camping at the beach, expressing that it brings them closer together.",
+    "created_at": "2023-07-06T20:18:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 19,
+    "score": 0.5955742532118065,
+    "id": "a99683ef-f3fc-4d2b-b81b-6bdcb503c4b6",
+    "text": "Melanie agreed with Caroline to plan something special for the summer of 2023, expressing enthusiasm for the outing.",
+    "created_at": "2023-08-17T13:50:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 20,
+    "score": 0.5951670241273976,
+    "id": "8e17902f-5abb-441c-b7f2-565ba4414431",
+    "text": "Melanie shared a photo of her children playing on the beach with a kite.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 21,
+    "score": 0.5947282632849709,
+    "id": "106bcbed-ff45-4a29-b386-4b6be6afb6e2",
+    "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting, which she shared with Melanie.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 22,
+    "score": 0.5942120573842135,
+    "id": "5ec85ee4-d582-44fe-a93d-f29c679beb6a",
+    "text": "Melanie had a quiet weekend after going camping with her family two weekends ago, enjoying time unplugged with her kids.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 23,
+    "score": 0.5912695834669057,
+    "id": "58c1e918-0b11-4819-9626-f3c14082985e",
+    "text": "Melanie celebrated her daughter's birthday with a concert on August 13, 2023, surrounded by music, joy, and a warm summer breeze, feeling thankful for the special moments with her kids.",
+    "created_at": "2023-08-14T14:24:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 24,
+    "score": 0.5892759483880027,
+    "id": "485975e4-775d-415d-91c3-370330c01961",
+    "text": "Melanie is going swimming with her kids after the conversation.",
+    "created_at": "2023-05-08T13:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 25,
+    "score": 0.5890819034669058,
+    "id": "09e1e13f-94d0-4bce-b76d-d9e1c845f36b",
+    "text": "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert, enjoying music, joy, and the warm summer breeze, and felt thankful for the special moments with her kids.",
+    "created_at": "2023-08-14T14:24:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 26,
+    "score": 0.5873897811640612,
+    "id": "7d532a2d-8d56-47ca-ae35-ebf337dc9a2b",
+    "text": "Caroline expressed her happiness for Melanie's enjoyable family camping trip in the mountains around June 20, 2023, and inquired about the fun experiences during the trip.",
+    "created_at": "2023-06-27T10:37:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 27,
+    "score": 0.5869083897846925,
+    "id": "9be68ce1-b463-49c7-8782-f0a4c5b24197",
+    "text": "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert featuring Matt Patterson, where she enjoyed the music and the warm summer breeze with her family.",
+    "created_at": "2023-08-14T14:24:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 28,
+    "score": 0.5804961039685226,
+    "id": "538f8d54-feec-4aa7-ab4c-bb8c9aa1ce57",
+    "text": "Melanie is planning a family outing this summer, expressing excitement about spending time with the whole gang.",
+    "created_at": "2023-08-17T13:50:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 29,
+    "score": 0.5785361973842135,
+    "id": "1f7bc3a2-e26f-4c1a-9fae-9137b0bbb3d7",
+    "text": "Caroline reached out to Melanie, mentioning that a lot has been going on since they last talked, indicating a significant time gap in their communication.",
+    "created_at": "2023-07-06T20:18:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 30,
+    "score": 0.5755933894272681,
+    "id": "bf69249c-97d6-4e0f-a06e-116e9302bb6b",
+    "text": "Caroline painted her vibrant sunset beach painting after visiting the beach around August 18-19, 2023, inspired by the calming experience of watching the sun dip below the horizon and the amazing colors.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 31,
+    "score": 0.5736623783098428,
+    "id": "399cce4b-ff6c-4f48-b512-e62aa8a2e77d",
+    "text": "Melanie and her kids went camping a few weeks ago, enjoying exploring the forest and hiking.",
+    "created_at": "2023-09-13T00:09:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 32,
+    "score": 0.5733219994669058,
+    "id": "80882707-7197-4a48-847d-0a16ddb06518",
+    "text": "Melanie and her kids have been painting together lately, focusing on nature-inspired themes, and they created a new painting of a sunset with a palm tree around July 8-9, 2023.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 33,
+    "score": 0.5692076001485488,
+    "id": "a056766c-feff-4266-910a-f78139b64e66",
+    "text": "Melanie appreciates spending quality time with her family in nature, stating that it is a great time and that nothing beats it.",
+    "created_at": "2023-10-20T18:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 34,
+    "score": 0.5666891491640611,
+    "id": "ca2d1b4d-87a2-49d9-ae37-10a160b84e2e",
+    "text": "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert featuring Matt Patterson, whose talent and songs she found amazing.",
+    "created_at": "2023-08-14T14:24:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 35,
+    "score": 0.5658825194788606,
+    "id": "18178185-2069-4811-8dc7-c177b500a2ab",
+    "text": "Caroline painted a sunset after visiting the beach around August 18, 2023, inspired by the calming colors of the sunset.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 36,
+    "score": 0.5657839595686732,
+    "id": "962d8157-ef25-4492-a833-8e920aa8d9b2",
+    "text": "Melanie painted a sunset-inspired artwork around October 6, 2023, finding it calming and a way to express her emotions.",
+    "created_at": "2023-10-13T10:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 37,
+    "score": 0.5653914154061506,
+    "id": "e9bb256b-97e9-439c-b98e-0c45923f9bf7",
+    "text": "Melanie shared a painting of a sunset with a palm tree that she and her kids created together around July 8-9, 2023.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 38,
+    "score": 0.565236619558158,
+    "id": "5c2cf075-9b2f-4a6a-8bd2-8b28cf6c452b",
+    "text": "Melanie ran a charity race for mental health on May 20, 2023, which she found rewarding and reflective about the importance of mental health.",
+    "created_at": "2023-05-25T13:14:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 39,
+    "score": 0.5618398895956525,
+    "id": "76de1c21-f7a5-40b1-90c1-58ccde72ef15",
+    "text": "Melanie created a landscape painting inspired by sunsets around October 6-7, 2023, featuring vibrant purple and pink colors that evoke a sense of calm.",
+    "created_at": "2023-10-13T10:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 40,
+    "score": 0.5614878613756227,
+    "id": "642f9658-dec5-47e2-a5c6-e19e008ef00b",
+    "text": "Melanie went on another camping trip in the forest with her family, where they roasted marshmallows around a campfire.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 41,
+    "score": 0.5605680737846925,
+    "id": "02fce060-6752-4707-8dbb-86bb5bf914fe",
+    "text": "Melanie celebrated her daughter's birthday with a concert featuring Matt Patterson on August 13, 2023, and felt thankful for the special moments shared with her family.",
+    "created_at": "2023-08-14T14:24:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 42,
+    "score": 0.5603199269594393,
+    "id": "26096c1c-2d6a-458d-8fa9-0c94b449cf35",
+    "text": "Melanie signed up for a pottery class on July 2, 2023, describing it as therapeutic and a way to express herself creatively.",
+    "created_at": "2023-07-03T13:36:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 43,
+    "score": 0.5592752714669058,
+    "id": "075ff125-df09-4dd1-ae98-3815a1f8f085",
+    "text": "Melanie painted an abstract artwork around October 13, 2023, using peaceful blue streaks to convey tranquility, as blue calms her while incorporating vibrant colors for a serene vibe.",
+    "created_at": "2023-10-13T10:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 44,
+    "score": 0.5584411664329153,
+    "id": "b2637674-731e-4bdd-942d-849b16cae7c9",
+    "text": "Caroline recently finished a vibrant sunset beach painting, which she shared with Melanie, who complimented the vivid colors and realism of the sunset.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 45,
+    "score": 0.5555874479685226,
+    "id": "32e117b0-ccb8-416c-b0aa-8cb1ae8c43b7",
+    "text": "Melanie had a fun time at the park last weekend, enjoying joyful moments with her kids, which she believes show the beauty of life.",
+    "created_at": "2023-09-13T00:09:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 46,
+    "score": 0.5515069158493298,
+    "id": "5a86a4ef-3fe6-4b84-84e5-765b306856ae",
+    "text": "Melanie complimented Caroline's vibrant sunset beach painting, expressing that it captured the serenity of the moment beautifully.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 47,
+    "score": 0.5507026954061505,
+    "id": "0cbedf70-74cc-4d45-afd6-c2dde1241047",
+    "text": "Melanie took her kids to a pottery workshop on July 7, 2023, where they made their own pots, which was fun and therapeutic for the family.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 48,
+    "score": 0.5500463994061505,
+    "id": "474d4eb2-8d42-4a15-82dc-ae289f1771e8",
+    "text": "Melanie created an abstract painting around October 6, 2023, and appreciates how art allows her to express her emotions.",
+    "created_at": "2023-10-13T10:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 49,
+    "score": 0.549577326895597,
+    "id": "60278d52-c786-4e36-a221-0f3c7102d156",
+    "text": "Caroline and Melanie have not seen each other for a long time, indicating a significant time gap in their communication.",
+    "created_at": "2023-10-13T10:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 50,
+    "score": 0.5479928184447842,
+    "id": "4882a24c-635e-44a6-a2c9-2ae394017830",
+    "text": "Caroline agrees with Melanie that relaxing and expressing oneself is important, and she is going to do some research.",
+    "created_at": "2023-05-08T13:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 51,
+    "score": 0.544813166597478,
+    "id": "8633f936-2f1c-4243-b7d1-47319f1bd421",
+    "text": "Caroline expressed pride in Melanie for participating in the charity race for mental health on May 20, 2023, noting that making a difference and raising awareness for mental health is rewarding.",
+    "created_at": "2023-05-25T13:14:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 52,
+    "score": 0.5440349269598437,
+    "id": "5bcc93a2-ce34-41ab-b143-b607ead8707e",
+    "text": "Melanie described marrying her partner and promising to be together forever as the best part of her wedding day, sharing a photo of them holding hands during the ceremony on a beach.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 53,
+    "score": 0.543187659558158,
+    "id": "b443a4f4-e9c6-423c-8935-e6b201199845",
+    "text": "Melanie took her kids to a pottery workshop on July 7, 2023, where they made their own pots, describing the experience as fun and therapeutic.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 54,
+    "score": 0.5431468115581579,
+    "id": "aeee70dd-9554-4f62-8557-780903b3b7ca",
+    "text": "Melanie took her kids to a pottery workshop on July 14, 2023, where they all made their own pots, describing the experience as fun and therapeutic.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 55,
+    "score": 0.5431214235581578,
+    "id": "66307147-37b4-4bf8-9da8-90fe2f1c8c4a",
+    "text": "Melanie took her kids to a pottery workshop on July 14, 2023, where they all made their own pots, describing the experience as fun and therapeutic.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 56,
+    "score": 0.5427676068955971,
+    "id": "6bd7626d-e2a3-456b-9a0b-48cb64fc6317",
+    "text": "Melanie feels that having her family around helps her a lot during hard times, making those times easier.",
+    "created_at": "2023-10-20T18:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 57,
+    "score": 0.540980293116699,
+    "id": "7f4bf288-ddf7-409d-8a02-0c9005c09a9c",
+    "text": "Caroline finds Melanie's experiences in nature peaceful and calming, expressing appreciation for the quality time Melanie spends with her family.",
+    "created_at": "2023-10-20T18:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 58,
+    "score": 0.5378301213773061,
+    "id": "2c0608a5-54e3-4288-a1cf-6202e803ec50",
+    "text": "Caroline went hiking the week of August 20, 2023, and encountered a difficult situation with some people, which bothered her. She attempted to apologize to them afterward.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 59,
+    "score": 0.5369714315686731,
+    "id": "e869fa30-a04c-4554-895e-ad1c8cfab797",
+    "text": "Melanie made a pottery plate with floral patterns in her pottery class on August 24, 2023, and finds pottery relaxing and creative.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 60,
+    "score": 0.5367000819372602,
+    "id": "f1585708-e266-471b-b5af-e0cc5f67b16b",
+    "text": "Melanie cherishes time spent with her family, stating that it is when she truly feels alive and happy.",
+    "created_at": "2023-06-09T19:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 61,
+    "score": 0.5353705464447842,
+    "id": "9116ef93-b945-4c0c-90ae-49350a9edf2f",
+    "text": "Melanie admires her kids' resilience, expressing a wish to be as resilient as they are, and acknowledges that they give her the strength to keep going.",
+    "created_at": "2023-10-20T18:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 62,
+    "score": 0.5339632071640039,
+    "id": "3f66ee44-c523-485b-8d5f-6d6ab265b7b7",
+    "text": "Caroline expressed her support for Melanie, stating she is always there for her. She reminisced about having a great time at the Pride festival last year, emphasizing the importance of supportive friends.",
+    "created_at": "2023-08-17T13:50:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 63,
+    "score": 0.5328079722785718,
+    "id": "934dec3d-1b6c-4afd-a59d-50db4feb930c",
+    "text": "Caroline went hiking around August 18, 2023, and encountered a bad situation with some people, which upset her. She attempted to apologize to them afterward.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 64,
+    "score": 0.5319207594061506,
+    "id": "27ac32b6-1227-4486-8aec-d26fe9f80480",
+    "text": "Caroline has been creating art that reflects togetherness and power, as noted by Melanie on September 13, 2023.",
+    "created_at": "2023-09-13T00:09:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 65,
+    "score": 0.5315707372695219,
+    "id": "94480098-fda4-41a1-8fb3-038dbecedef2",
+    "text": "Caroline and her mentee had a great time at the LGBT pride event around June 2023.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 66,
+    "score": 0.5314108602785719,
+    "id": "bd4f3e7a-43f2-4d3f-819a-2d8c2e738b5c",
+    "text": "Caroline went hiking around August 18, 2023, and encountered a difficult situation with some people, which bothered her. She attempted to apologize to them afterward.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 67,
+    "score": 0.5308120627824564,
+    "id": "295d9f2d-e5d0-424d-a7bf-56679d7f9d58",
+    "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting inspired by her visit to the beach last week.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 68,
+    "score": 0.5307890067824566,
+    "id": "68702a3b-608d-4d80-9edb-a1f46b5c3137",
+    "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting inspired by her visit to the beach last week.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 69,
+    "score": 0.5287144372695218,
+    "id": "83aaec2b-dfbe-4348-846d-17e55e8c8975",
+    "text": "Caroline and her mentee had a great time at the LGBT pride event in June 2023.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 70,
+    "score": 0.5282142286731241,
+    "id": "9055a5c9-6eec-4ffc-a307-aa77da34e75c",
+    "text": "Melanie is carving out some me-time each day by running, reading, or playing her violin, which refreshes her and helps her stay present for her family.",
+    "created_at": "2023-05-25T13:14:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 71,
+    "score": 0.5238708250304965,
+    "id": "17cd4384-a463-445b-afc7-41e9252ddac1",
+    "text": "Melanie's family has been supportive during her move, helping her through tough times with love and support.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 72,
+    "score": 0.5237767030540235,
+    "id": "8f6df434-63ed-484c-a352-cee06c8a3c74",
+    "text": "Caroline expressed that exploring nature and spending family time is special, appreciating the experiences shared with Melanie.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 73,
+    "score": 0.5232850082785718,
+    "id": "5ddd9f55-147b-4e62-a607-2caa428038fc",
+    "text": "Caroline attended an LGBTQ conference around July 10, 2023, where she connected with people who have gone through similar journeys and felt welcomed in the environment.",
+    "created_at": "2023-07-12T16:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 74,
+    "score": 0.5226787743373023,
+    "id": "33271c9f-f3ae-45c6-b854-965179bd4768",
+    "text": "Melanie had a great time at the café last weekend, despite a precautionary sign that was present, and appreciated Caroline's concern.",
+    "created_at": "2023-09-13T00:09:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 75,
+    "score": 0.521813152206547,
+    "id": "c0965173-9307-45a4-ab0e-d82eea8791b3",
+    "text": "Caroline visited the beach last week, where she was inspired by the sunset and the amazing colors, leading her to paint a vibrant sunset beach painting.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 76,
+    "score": 0.5216163902678859,
+    "id": "c89abcd8-e92f-4312-a738-f93f37753770",
+    "text": "Caroline has been busy painting and recently finished a vibrant sunset beach painting inspired by her visit to the beach last week, where she captured the calming feeling of the sunset.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 77,
+    "score": 0.5206175268244815,
+    "id": "67d15b33-232e-4f16-b774-68d2d15ffd8a",
+    "text": "Caroline attended an LGBTQ conference on July 10, 2023, where she met and connected with people who have gone through similar journeys, feeling accepted in a welcoming environment.",
+    "created_at": "2023-07-12T16:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 78,
+    "score": 0.5204489300852916,
+    "id": "97b1772a-c16a-44ae-b752-cf98cabf97a7",
+    "text": "Caroline asked Melanie if she has any experience with adoption or knows anyone who has gone through the process.",
+    "created_at": "2023-10-13T10:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 79,
+    "score": 0.5188210188244815,
+    "id": "652775ce-9cb5-4689-b1a1-78f2830a77be",
+    "text": "Caroline attended an LGBTQ conference on July 10, 2023, where she connected with people who have gone through similar journeys and felt a strong sense of acceptance in a welcoming environment.",
+    "created_at": "2023-07-12T16:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 80,
+    "score": 0.5182565484045047,
+    "id": "0153f30a-9593-4c20-b405-59f9a0b75222",
+    "text": "Caroline attended an LGBTQ conference around July 10, 2023, where she felt accepted and connected with people who have gone through similar journeys, appreciating the welcoming environment.",
+    "created_at": "2023-07-12T16:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 81,
+    "score": 0.5180589242785718,
+    "id": "b2cc928d-df3d-43db-9d03-a19c76350e1a",
+    "text": "Caroline attended an LGBTQ conference on July 10, 2023, where she connected with people who have gone through similar journeys and felt it was a welcoming environment.",
+    "created_at": "2023-07-12T16:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 82,
+    "score": 0.5174077350540235,
+    "id": "1f68f556-9e4c-4fa6-9c38-7710a3a852cd",
+    "text": "Caroline praised Melanie for doing an awesome job looking after herself and her family, emphasizing the importance of taking time for oneself.",
+    "created_at": "2023-05-25T13:14:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 83,
+    "score": 0.4991313970047065,
+    "id": "420e969c-fec7-455d-9b35-5ff00974f8b4",
+    "text": "Caroline expressed her strong agreement with Melanie about the joy of spending time with loved ones, stating that these moments bring her happiness and make her thankful, emphasizing that family is everything.",
+    "created_at": "2023-06-09T19:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 84,
+    "score": 0.49536313461208553,
+    "id": "5040ac90-0b1f-41d4-ae15-2d35c42db9be",
+    "text": "Caroline believes that finding and cherishing happy moments is essential for perseverance during tough times and feels lucky to have supportive people like Melanie to remind her of this.",
+    "created_at": "2023-08-17T13:50:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 85,
+    "score": 0.4848781972097334,
+    "id": "e0143562-a676-4739-bbe2-45adba66a32f",
+    "text": "Caroline shared a stunning photo of a beach with a fence and a sunset taken during her biking trip with friends.",
+    "created_at": "2023-09-13T00:09:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 86,
+    "score": 0.47453466735772365,
+    "id": "e9fe2370-86f2-46b0-8cbc-5796fe8aa033",
+    "text": "Caroline believes that tough times don't last and that hope and love exist, which she learned from 'Becoming Nicole'.",
+    "created_at": "2023-07-12T16:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 87,
+    "score": 0.47290856279808136,
+    "id": "7de6dd8f-8b21-4777-b431-d9fd37c72484",
+    "text": "Caroline feels connected to her art, as it captures the sense of peace and serenity she experienced at the beach.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 88,
+    "score": 0.46062909633738924,
+    "id": "30321cef-9bc5-4f52-a668-1f3a6e0b07b1",
+    "text": "Caroline described the experience of watching the sunset at the beach as amazing and calming, which inspired her to capture that feeling in her painting.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 89,
+    "score": 0.4605256725720962,
+    "id": "d87da001-9b5c-4d56-b2af-a837d8ab5c8a",
+    "text": "'Becoming Nicole' taught Caroline about self-acceptance, finding support, and that tough times don't last, emphasizing the existence of hope and love.",
+    "created_at": "2023-07-12T16:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 90,
+    "score": 0.45333415137845934,
+    "id": "d37f20b4-7da5-4875-92c8-b39c55049c08",
+    "text": "Caroline shared a photo of her vibrant sunset beach painting on a small easel, showcasing vivid colors that resemble a real sunset.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": true
+   },
+   {
+    "rank": 91,
+    "score": 0.44571351446868396,
+    "id": "3e2545ee-304e-449d-9718-aacce3cc93c9",
+    "text": "Caroline learned about self-acceptance and finding support from the book 'Becoming Nicole' by Amy Ellis Nutt, which also taught her that tough times don't last and that hope and love exist.",
+    "created_at": "2023-07-12T16:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 92,
+    "score": 0.44173455545665863,
+    "id": "43f33b51-9f2b-473c-8d30-6377152dcf43",
+    "text": "Caroline attended a pride parade a few weeks prior to July 15, 2023, which she considers a special memory.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 93,
+    "score": 0.4321589394566587,
+    "id": "7fd3e9eb-617b-4523-9c37-b857628cc5cf",
+    "text": "Caroline attended an LGBTQ+ pride event around June 2023, feeling encouraged by the love and acceptance she experienced there.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 94,
+    "score": 0.42998213033345356,
+    "id": "8a6e6610-a53f-45fd-a9b7-c4534db1e5d2",
+    "text": "Caroline attended an LGBTQ+ pride parade around June 26, 2023, where she felt a sense of belonging and was amazed by the happiness and growth of the community.",
+    "created_at": "2023-07-03T13:36:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 95,
+    "score": 0.4283723992249759,
+    "id": "e893551c-5c05-40ff-90fb-725a52972424",
+    "text": "Caroline attended an LGBTQ+ pride parade around June 26, 2023, which made her feel a sense of belonging and showcased the growth of the community.",
+    "created_at": "2023-07-03T13:36:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 96,
+    "score": 0.42754358591714825,
+    "id": "1be8fe27-37f9-49c6-a05a-be1b99667151",
+    "text": "Caroline attended a pride parade a few weeks before July 15, 2023, where she felt accepted and happy being around people who celebrated her, making it a top memory.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 97,
+    "score": 0.42739796591714824,
+    "id": "23e1c451-5624-424a-841b-73c5548f1ff5",
+    "text": "Caroline attended a pride parade a few weeks before July 15, 2023, where she felt accepted and happy being around people who celebrated her, marking it as a top memory.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 98,
+    "score": 0.4266885259171483,
+    "id": "33a71923-c2e5-40b4-aa60-47252896ffae",
+    "text": "Caroline attended a pride parade a few weeks before July 15, 2023, where she felt accepted and happy being around people who celebrated her, making it a top memory for her.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 99,
+    "score": 0.42668641391714823,
+    "id": "70f2304f-cdd5-4e60-9fb2-0736884d78ef",
+    "text": "Caroline attended a pride parade a few weeks before July 15, 2023, where she felt accepted and happy being around people who celebrated her, making it a top memory for her.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 100,
+    "score": 0.42652650345665866,
+    "id": "c9559378-1895-4979-a29d-8e16c2f222e3",
+    "text": "Caroline and her mentee attended an LGBT pride event in June 2023, which was encouraging and filled with love and acceptance.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 101,
+    "score": 0.4260036543334536,
+    "id": "070180f0-5060-49c7-8c89-495b0da7281f",
+    "text": "Caroline is attending a transgender conference in July 2023 to meet others in the community and learn more about advocacy, expressing excitement about the event.",
+    "created_at": "2023-07-03T13:36:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 102,
+    "score": 0.4255999452242435,
+    "id": "1a0c0486-2cb6-4fea-9d52-4200a7b7f73b",
+    "text": "Caroline attended a pride parade on August 11, 2023, which inspired her with its energy and love, reinforcing her commitment to fighting for LGBTQ rights.",
+    "created_at": "2023-08-14T14:24:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 103,
+    "score": 0.42418865722424337,
+    "id": "f5c1871e-1231-4b15-98a7-7469f981bfad",
+    "text": "Caroline felt accepted and happy at the LGBTQ+ pride parade she attended a few weeks prior to July 15, 2023, being around people who celebrated her, making it a top memory.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 104,
+    "score": 0.42376652873581533,
+    "id": "485e35c8-f3eb-4d39-879c-b2f299ba975a",
+    "text": "Caroline attended a pride parade on August 11, 2023, which she found inspiring and filled with energy and love, reinforcing her commitment to standing up for equality.",
+    "created_at": "2023-08-14T14:24:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 105,
+    "score": 0.42366825273581527,
+    "id": "68655016-603c-4b99-b1ba-cfdfb7172788",
+    "text": "Caroline attended a pride parade a few weeks before July 15, 2023, and shared a photo of the event showing people walking down the street with a rainbow flag.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 106,
+    "score": 0.4236201892242434,
+    "id": "11d06839-edd7-4396-8fc6-59f0d0d189fd",
+    "text": "Caroline attended a pride parade on August 11, 2023, and felt a strong sense of energy and love, which reminded her of the importance of standing up for equality.",
+    "created_at": "2023-08-14T14:24:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 107,
+    "score": 0.4235081659171483,
+    "id": "8ac317ef-bbcf-4d37-b89a-e8c81d3606a1",
+    "text": "Caroline is attending a transgender conference in July 2023, expressing excitement about meeting others in the community and learning more about advocacy.",
+    "created_at": "2023-07-06T20:18:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 108,
+    "score": 0.4230146012620561,
+    "id": "d0f9ac1e-3bfa-408c-83c5-880c81df16ff",
+    "text": "Caroline attended a pride parade on August 11, 2023, where she felt inspired by the crowd celebrating love and acceptance, which motivated her to continue fighting for LGBTQ rights.",
+    "created_at": "2023-08-14T14:24:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 109,
+    "score": 0.42258684801274804,
+    "id": "167a17b0-2eee-4035-b087-316cf2bf4c5e",
+    "text": "Caroline is planning to have an LGBTQ art show next month in August 2023, showcasing her paintings.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 110,
+    "score": 0.4216636871617904,
+    "id": "986e6193-e8b5-4f78-a8bf-018f659939e5",
+    "text": "Caroline is planning an LGBTQ art show next month in August 2023, where she will showcase her paintings.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 111,
+    "score": 0.4214111071617904,
+    "id": "07310b74-b27c-4b3c-9c1b-a6b2b9175279",
+    "text": "Caroline is putting together an LGBTQ art show next month in September 2023, where she will showcase her paintings.",
+    "created_at": "2023-08-28T15:19:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 112,
+    "score": 0.41998804126205613,
+    "id": "2fac04f6-531f-4efd-a016-39e6dbae55e2",
+    "text": "Caroline attended an LGBTQ pride event around July 2023, which she found encouraging due to the love and acceptance present there, and she shared a photo of a woman holding a rainbow umbrella at the event.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 113,
+    "score": 0.4192191968596739,
+    "id": "31471629-afb7-4d91-8529-aaaa4a45049b",
+    "text": "Caroline's mentoring program for LGBTQ youth is going great, and she has met some amazing young individuals, finding it inspiring to see their resilience and strength.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 114,
+    "score": 0.4183692508678922,
+    "id": "72189493-eced-4174-b124-926a04ee1986",
+    "text": "Caroline attended a pride parade on August 11, 2023, which she described as awesome, filled with energy and love, making her feel proud and reminding her of the importance of standing up for equality.",
+    "created_at": "2023-08-14T14:24:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 115,
+    "score": 0.41683043545665865,
+    "id": "b9202273-c8ac-4cdf-bd7a-88e9170a50ae",
+    "text": "Caroline is putting together an LGBTQ art show next month in September 2023 where she will showcase her paintings and is super excited about it.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 116,
+    "score": 0.41317307916179036,
+    "id": "27bce069-2c52-4577-b83b-cac5642b98da",
+    "text": "Caroline attended a poetry reading on October 6, 2023, and found it to be a powerful experience.",
+    "created_at": "2023-10-13T10:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 117,
+    "score": 0.4096998539171482,
+    "id": "f86e4c86-dd0a-4b72-ada6-d767ba37bd8f",
+    "text": "Caroline shared a recent piece of art she made, featuring colorful brush strokes with a red and blue background, around September 13, 2023.",
+    "created_at": "2023-09-13T00:09:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 118,
+    "score": 0.4085793852607849,
+    "id": "7b3e3aa3-74f4-4ee0-b63a-ed811670be49",
+    "text": "Caroline participated in a school event around June 2, 2023, where she talked about her transgender journey and encouraged students to get involved in the LGBTQ community, reflecting on her progress since starting her transition three years ago.",
+    "created_at": "2023-06-09T19:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 119,
+    "score": 0.40804733473614235,
+    "id": "6b62d577-9e1a-48d6-81fa-88aa97943593",
+    "text": "Caroline expressed that family love and support is the best around July 15, 2023.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 120,
+    "score": 0.4078919271239939,
+    "id": "46df858a-179f-4d42-bddd-b380bdb428b5",
+    "text": "Caroline is looking forward to organizing a talent show for the kids at the youth center in September 2023, excited to see their fun and pride in showcasing their talents.",
+    "created_at": "2023-08-28T15:19:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 121,
+    "score": 0.40743874001274805,
+    "id": "72e24c91-7d82-41d0-941e-8262baf710ee",
+    "text": "Caroline attended an LGBTQ+ counseling workshop on June 30, 2023, where she learned about different therapeutic methods.",
+    "created_at": "2023-07-03T13:36:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 122,
+    "score": 0.40736146716179034,
+    "id": "5321434a-a990-4ef7-b25a-5b18487082da",
+    "text": "Caroline attended an LGBTQ support group on May 7, 2023, and found the experience to be powerful.",
+    "created_at": "2023-05-08T13:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 123,
+    "score": 0.40732504571801675,
+    "id": "e635b637-d264-4be5-95da-2741c88058c5",
+    "text": "Caroline attended an LGBTQ+ counseling workshop on June 23, 2023, which she found enlightening as it discussed different therapeutic methods.",
+    "created_at": "2023-06-27T10:37:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 124,
+    "score": 0.40663430322497585,
+    "id": "1bae8c6c-497d-482c-990b-d9107555f8c3",
+    "text": "Caroline attended an LGBTQ+ counseling workshop on June 23, 2023, which she found enlightening, discussing different therapeutic methods.",
+    "created_at": "2023-06-27T10:37:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 125,
+    "score": 0.40638090526078496,
+    "id": "b6f59960-84e1-4e45-9239-be006852e078",
+    "text": "Caroline loves creating art and finds painting to be a great way to express herself. She shared a recent self-portrait she made around August 16, 2023, featuring vibrant colors and a blue face.",
+    "created_at": "2023-08-23T15:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 126,
+    "score": 0.4059374257180167,
+    "id": "f30cf567-104a-445e-a547-2b2080b70021",
+    "text": "Caroline attended an LGBTQ+ counseling workshop on June 23, 2023, which she found enlightening as they discussed different therapeutic methods.",
+    "created_at": "2023-06-27T10:37:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 127,
+    "score": 0.4045165629114272,
+    "id": "7320398b-809c-40e9-8544-226a052da418",
+    "text": "Caroline felt powerful giving her talk at the school event around June 2, 2023, where she shared her journey and struggles since coming out, inspiring the audience to be better allies.",
+    "created_at": "2023-06-09T19:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 128,
+    "score": 0.4040708379171482,
+    "id": "384a7045-dd7d-488f-aa34-65cfdd65a3e2",
+    "text": "Caroline applied to adoption agencies around August 23, 2023, taking the first step towards becoming a mom and feeling ready to give love to a child.",
+    "created_at": "2023-08-23T15:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 129,
+    "score": 0.4039253063334535,
+    "id": "7e0cc5ea-d064-4d13-a145-80e07931073b",
+    "text": "Caroline attended a council meeting for adoption on July 7, 2023, which she found inspiring and emotional, reinforcing her determination to adopt.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 130,
+    "score": 0.4036756103334536,
+    "id": "0f8d0a3e-88da-4e53-be25-42820876407b",
+    "text": "Caroline passed the adoption agency interviews around October 20, 2023, and feels excited and thankful as this is a significant step towards her goal of having a family.",
+    "created_at": "2023-10-22T09:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 131,
+    "score": 0.40319171371801676,
+    "id": "70a3e363-17b4-4be1-9bbe-3978f2d34ec9",
+    "text": "Caroline attended an LGBTQ+ counseling workshop on June 30, 2023, which she found enlightening as they discussed different therapeutic methods.",
+    "created_at": "2023-07-03T13:36:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 132,
+    "score": 0.4031705259171482,
+    "id": "716459ab-6fbf-4dac-a1ab-2ceab5f53c68",
+    "text": "Caroline is still looking into counseling and mental health jobs as of July 12, 2023, motivated by the importance of providing people with someone to talk to.",
+    "created_at": "2023-07-12T16:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 133,
+    "score": 0.40316499922497584,
+    "id": "e4b8b041-d6c1-4301-a12e-3d1fd90e78e8",
+    "text": "Caroline joined a mentorship program for LGBTQ youth around July 15-16, 2023, and finds it rewarding to help the community.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 134,
+    "score": 0.40283147322424345,
+    "id": "d2015a94-cff5-47f3-a120-5411fa24c905",
+    "text": "Caroline mentors a transgender teen, focusing on building confidence and positive strategies, and they attended an LGBT pride event together in June 2023.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 135,
+    "score": 0.40229564979301624,
+    "id": "322e1007-0db1-468e-8b6f-2d632dc30787",
+    "text": "Caroline had a day out with friends last weekend where they went biking and saw some interesting sights, describing the experience as refreshing.",
+    "created_at": "2023-09-13T00:09:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 136,
+    "score": 0.4020802392249759,
+    "id": "7440efe7-4783-4b27-bf55-05f482710f34",
+    "text": "Caroline passed the adoption agency interviews on October 20, 2023, and is excited about moving towards her goal of having a family through adoption.",
+    "created_at": "2023-10-22T09:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 137,
+    "score": 0.4020802392249759,
+    "id": "1159119f-f633-41e3-9812-81ed64492e2e",
+    "text": "Caroline passed the adoption agency interviews on October 20, 2023, and is excited about moving towards her goal of having a family through adoption.",
+    "created_at": "2023-10-22T09:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 138,
+    "score": 0.4013160692242434,
+    "id": "c7832297-dccd-482b-84e6-07323ad63cb1",
+    "text": "Caroline applied to adoption agencies around August 23, 2023, taking the first step towards becoming a mom and feeling excited but nervous about the responsibility of parenting.",
+    "created_at": "2023-08-23T15:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 139,
+    "score": 0.39966374591714826,
+    "id": "6af6ae50-6655-4084-a971-33102c7aea43",
+    "text": "Caroline took the first step towards becoming a mom by applying to adoption agencies around August 23, 2023, feeling ready to give her love to a child.",
+    "created_at": "2023-08-23T15:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 140,
+    "score": 0.3982951343334536,
+    "id": "a25d6b69-86da-4104-beb8-3e37f6f6b9bc",
+    "text": "Caroline passed the adoption agency interviews on October 20, 2023, and feels excited and thankful about this significant step towards her goal of having a family.",
+    "created_at": "2023-10-22T09:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 141,
+    "score": 0.39786298122424346,
+    "id": "18671f1e-e516-4223-962f-af2ca08c3f6c",
+    "text": "Caroline took the first step towards becoming a mom by applying to adoption agencies around August 23, 2023, feeling excited but also nervous about the responsibility of parenting.",
+    "created_at": "2023-08-23T15:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 142,
+    "score": 0.3978105383334536,
+    "id": "8ee6373c-0dcf-4565-b16e-158ba631405d",
+    "text": "Caroline passed the adoption agency interviews on October 20, 2023, and feels excited and thankful as this is a significant step towards her goal of having a family.",
+    "created_at": "2023-10-22T09:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 143,
+    "score": 0.3967929911239939,
+    "id": "1cfbf5d2-1040-4008-825d-6a3e943364ba",
+    "text": "Caroline attended a transgender poetry reading on October 6, 2023, which was powerful and empowering, providing a safe space for self-expression.",
+    "created_at": "2023-10-13T10:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 144,
+    "score": 0.3960271111239939,
+    "id": "73939903-c140-44e9-890b-b48823eab4e8",
+    "text": "Caroline finds her mentoring program for LGBTQ youth super rewarding and is inspired by the resilience of the young individuals she meets, as discussed on July 17, 2023.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 145,
+    "score": 0.3959846783334536,
+    "id": "67b01309-198b-4e5a-a425-5d356e84b1d3",
+    "text": "Caroline attended an LGBTQ+ counseling workshop on June 23, 2023, where she learned about different therapeutic methods and how to effectively work with trans individuals.",
+    "created_at": "2023-06-27T10:37:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 146,
+    "score": 0.3958758828678922,
+    "id": "c7650119-4e23-4843-95d0-5d6843054ec1",
+    "text": "Caroline joined a new LGBTQ activist group around July 11, 2023, where she is meeting passionate people about rights and community support, and feels fulfilled by making a real difference.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 147,
+    "score": 0.39577106971801673,
+    "id": "bddc3044-1acf-453a-8da7-b3e8c93c8fe3",
+    "text": "Caroline joined a mentorship program for LGBTQ youth around July 2023, finding it rewarding to help the community.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 148,
+    "score": 0.3950498252620561,
+    "id": "5e75cb60-dc82-4eee-8462-4eb595848d30",
+    "text": "Caroline attended a transgender poetry reading on October 6, 2023, where transgender individuals shared their stories through poetry, creating a safe space for self-expression.",
+    "created_at": "2023-10-13T10:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 149,
+    "score": 0.39413968291142715,
+    "id": "1fb14df3-5be2-4dfd-a415-44bd7ff0412f",
+    "text": "Caroline joined a new LGBTQ activist group on July 18, 2023, where she is meeting many passionate individuals about rights and community support, finding it fulfilling and impactful.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 150,
+    "score": 0.39094024126205607,
+    "id": "c050b0ac-95a9-44c2-8c6c-fd457bc82d3e",
+    "text": "Caroline attended a transgender poetry reading on October 6, 2023, where transgender individuals shared their stories through poetry, creating a powerful and empowering atmosphere.",
+    "created_at": "2023-10-13T10:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 151,
+    "score": 0.39068454526078494,
+    "id": "7cc54c47-f45d-487c-b465-08556c1aa853",
+    "text": "Caroline attended a council meeting for adoption on July 14, 2023, which she found inspiring and emotional, as many people expressed their desire to create loving homes for children in need. This experience made her even more determined to adopt.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 152,
+    "score": 0.3905440052607849,
+    "id": "d59112b6-c3a3-4457-8608-d95da9a39c42",
+    "text": "Caroline attended a council meeting for adoption on July 7, 2023, which she found inspiring and emotional, as many people wanted to create loving homes for children in need, making her more determined to adopt.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 153,
+    "score": 0.3905440052607849,
+    "id": "8857d789-0876-445f-9335-8947a033d9ca",
+    "text": "Caroline attended a council meeting for adoption on July 7, 2023, which she found inspiring and emotional, as many people wanted to create loving homes for children in need, making her more determined to adopt.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 154,
+    "score": 0.39032187531023715,
+    "id": "bb42f041-ec51-4ed8-a0cc-bef7451bb9f8",
+    "text": "Caroline attended a transgender poetry reading on October 6, 2023, where transgender individuals shared their stories through poetry. She found it empowering and special as it provided a safe space for self-expression and celebration of identities.",
+    "created_at": "2023-10-13T10:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 155,
+    "score": 0.3895620508678922,
+    "id": "33450548-ad9a-4791-9a9f-d74e8cbe62ed",
+    "text": "Caroline attended a transgender poetry reading on October 6, 2023, where transgender individuals shared their stories through poetry, creating a powerful and empowering atmosphere for self-expression.",
+    "created_at": "2023-10-13T10:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 156,
+    "score": 0.3895620508678922,
+    "id": "f2e690f4-c069-410b-bc60-76ba10b2968a",
+    "text": "Caroline attended a transgender poetry reading on October 6, 2023, where transgender individuals shared their stories through poetry, creating a powerful and empowering atmosphere for self-expression.",
+    "created_at": "2023-10-13T10:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 157,
+    "score": 0.38909871491142717,
+    "id": "6e6621cf-6d6b-4df8-9eeb-13d2384bbdb0",
+    "text": "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' around July 11, 2023, where she is meeting passionate individuals dedicated to rights and community support.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 158,
+    "score": 0.38909106526078496,
+    "id": "0f5b6b2a-3e91-4094-b9c4-0243bf2e7b6d",
+    "text": "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' around July 11, 2023, where she is meeting passionate people and making a difference in rights and community support.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 159,
+    "score": 0.3890816452607849,
+    "id": "b2f8195a-da64-4765-a136-2b2d7a6a75b2",
+    "text": "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' around July 11, 2023, where she is meeting passionate people and making a difference in rights and community support.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 160,
+    "score": 0.3890816452607849,
+    "id": "ad1050b5-062e-4ed1-9fc6-664b6431fd77",
+    "text": "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' around July 11, 2023, where she is meeting passionate people and making a difference in rights and community support.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 161,
+    "score": 0.3889423579171482,
+    "id": "85a16bf6-34e0-4f9f-b4eb-7a5c4492495d",
+    "text": "Caroline joined a mentorship program for LGBTQ youth around July 2023, finding it rewarding to help the community and support young individuals.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 162,
+    "score": 0.38893429791714823,
+    "id": "7246d718-2fea-4d2e-a521-856a5b68e5c8",
+    "text": "Caroline joined a mentorship program for LGBTQ youth around July 2023, finding it rewarding to help the community and support young individuals.",
+    "created_at": "2023-07-17T14:31:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 163,
+    "score": 0.38582037861446455,
+    "id": "2a53dfab-3972-4caf-8dbd-154965b1f53d",
+    "text": "Caroline went hiking last week and had a negative encounter with some people, which bothered her, prompting her to apologize to them.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 164,
+    "score": 0.38013831391714825,
+    "id": "692e358b-83ee-4d55-abd9-650a7b9e8f10",
+    "text": "Caroline found the transgender stories shared at the LGBTQ support group on May 7, 2023 to be inspiring and felt happy and thankful for all the support.",
+    "created_at": "2023-05-08T13:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 165,
+    "score": 0.37726508661446456,
+    "id": "2920132a-962a-4ca8-af92-820311057992",
+    "text": "Caroline has been looking into counseling and mental health as a career to help people who have gone through similar experiences as her.",
+    "created_at": "2023-06-27T10:37:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 166,
+    "score": 0.37586213004945895,
+    "id": "7370fdb1-74ea-4936-8699-64ca829b22c6",
+    "text": "Caroline went hiking last week and encountered a difficult situation with some people, which bothered her, prompting her to apologize to them.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 167,
+    "score": 0.37586213004945895,
+    "id": "902c76e7-452c-4d8b-9fdf-aad065ff7c5a",
+    "text": "Caroline went hiking last week and encountered a difficult situation with some people, which bothered her, prompting her to apologize to them.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 168,
+    "score": 0.37015667461446455,
+    "id": "b8dd53f8-e7ff-428c-b5f8-b0adae799e01",
+    "text": "Caroline is looking into a career in counseling and mental health to help people who have gone through similar experiences as her.",
+    "created_at": "2023-06-27T10:37:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 169,
+    "score": 0.37015667461446455,
+    "id": "6b1c6ccc-bcce-46af-b651-8fe9a5b69e88",
+    "text": "Caroline is looking into a career in counseling and mental health to help people who have gone through similar experiences as her.",
+    "created_at": "2023-07-03T13:36:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 170,
+    "score": 0.36939583061446457,
+    "id": "91de5b69-809b-4120-aa01-73469c6ae095",
+    "text": "Caroline is considering a career in counseling and mental health to help people who have gone through similar experiences as her.",
+    "created_at": "2023-06-27T10:37:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 171,
+    "score": 0.3675131817930163,
+    "id": "ddc07a6f-96e0-4e5a-ae4c-f4fa95d34125",
+    "text": "Caroline wants to pursue a career in counseling and mental health to help others who have gone through similar experiences, motivated by her own journey and the support she received.",
+    "created_at": "2023-06-27T10:37:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 172,
+    "score": 0.3467961848313656,
+    "id": "d4584b49-3987-428a-83bb-bda1b94b410f",
+    "text": "Caroline feels super thankful for her friends' support during challenging times.",
+    "created_at": "2023-06-09T19:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 173,
+    "score": 0.3453579627104901,
+    "id": "7825e376-c999-471b-9661-5910be001388",
+    "text": "Caroline appreciates having supportive people around her during challenging times.",
+    "created_at": "2023-08-17T13:50:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 174,
+    "score": 0.344289944047416,
+    "id": "28762f62-816b-4a5a-b83b-cb8281a543f2",
+    "text": "Caroline's stained glass window features colors that represent time changing lives and is intended to inspire others on their journeys.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 175,
+    "score": 0.33862904553058226,
+    "id": "07240c3e-15a1-42b6-a214-377729a7a4bb",
+    "text": "Caroline is interested in pursuing a career in counseling and mental health to help others, motivated by her own struggles with mental health and the support she received during that time.",
+    "created_at": "2023-07-12T16:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 176,
+    "score": 0.3346426080624493,
+    "id": "93ec17ad-3ff6-4314-b2f8-c947417a4ae6",
+    "text": "Caroline loved her time volunteering at the youth center, feeling fulfilled by guiding and supporting young people facing challenges and sharing her own story with them.",
+    "created_at": "2023-08-28T15:19:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 177,
+    "score": 0.32147307753058224,
+    "id": "f6c136de-5aee-4ff6-8d9e-8dc4f30ce1ea",
+    "text": "Caroline received invaluable help from friends, family, and role models during her transition, which boosted her through tough times and helped her discover her true self.",
+    "created_at": "2023-10-22T09:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 178,
+    "score": 0.3209669015305822,
+    "id": "23f25e76-6342-4f10-a0a1-97e792252c82",
+    "text": "Caroline expressed that having supportive people to lean on helps during tougher times, showing her appreciation for the importance of support in challenging situations.",
+    "created_at": "2023-10-20T18:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 179,
+    "score": 0.3204886737859788,
+    "id": "bac5837e-b7cf-4f8e-937a-9bfc49e3a57d",
+    "text": "Caroline created a stained glass window for a local church that symbolizes time changing lives and reflects her journey as a transgender woman, emphasizing the importance of accepting growth and change.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 180,
+    "score": 0.32035908569241783,
+    "id": "0b5cafff-55a2-4042-9f2c-740420b7d7eb",
+    "text": "Caroline created a stained glass window for a local church that symbolizes how time changes our lives, reflecting her journey as a transgender woman and the importance of accepting growth and change.",
+    "created_at": "2023-08-25T13:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 181,
+    "score": 0.31946065600066764,
+    "id": "037b1ef9-258c-4dc0-92a4-3efb6d4f96ee",
+    "text": "Caroline believes that loved ones provide strength to tackle challenges, highlighting the importance of family and support during tough times.",
+    "created_at": "2023-10-20T18:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 182,
+    "score": 0.2953009529918015,
+    "id": "88b26969-f53b-4222-9d48-ce91d8413f2e",
+    "text": "Melanie values pottery as a significant part of her life that helps her express her emotions and brings her joy.",
+    "created_at": "2023-07-06T20:18:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 183,
+    "score": 0.23696493631582155,
+    "id": "57911f85-5c34-4587-8e1c-f131451cb412",
+    "text": "Melanie will start thinking about activities for their planned summer outing with Caroline.",
+    "created_at": "2023-08-17T13:50:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 184,
+    "score": 0.23010858857142855,
+    "id": "bdb4f40b-9a8a-4ea1-9f83-8364e1a4263a",
+    "text": "Caroline shared an image of a dog sitting in a boat on the water alongside her recommendation of 'Becoming Nicole'.",
+    "created_at": "2023-07-12T16:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 185,
+    "score": 0.2287050689437342,
+    "id": "939750f0-dddf-4198-a912-21cc2b88f259",
+    "text": "Melanie shared a photo of a sunset over a body of water, reflecting her appreciation for nature during camping trips.",
+    "created_at": "2023-10-20T18:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 186,
+    "score": 0.2265269249437342,
+    "id": "7bbee963-c096-4f93-8785-7ca0cb9e795f",
+    "text": "Melanie loves camping trips with her family as they help her reset and recharge, bringing peace and serenity.",
+    "created_at": "2023-10-20T18:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 187,
+    "score": 0.2253566917208622,
+    "id": "2b3001c9-0ad3-43b9-b638-240f52add889",
+    "text": "Melanie painted a lake sunrise in 2022, and it holds special significance for her.",
+    "created_at": "2023-05-08T13:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 188,
+    "score": 0.2221904740464853,
+    "id": "1db5f717-e61c-4e05-bb6e-9677f5de19b5",
+    "text": "Melanie's best camping memory is from last year when her family saw the Perseid meteor shower, which she found amazing and awe-inspiring as they made wishes while watching the sky light up.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 189,
+    "score": 0.2217786777176634,
+    "id": "b9c81391-d3cc-452f-bd04-9d724d14c021",
+    "text": "Melanie will always remember her camping trip in 2022 when they saw the Perseid meteor shower, describing it as amazing to lie under the sky and watch the streaks of light. The experience made them feel at one with the universe.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 190,
+    "score": 0.21976314470641403,
+    "id": "9deaa583-5249-40ab-8fdf-618cea30e02c",
+    "text": "Caroline inquired about other summer traditions that Melanie's family does together.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 191,
+    "score": 0.2178966609437342,
+    "id": "81dd3e36-46f2-40f0-ab31-ce0ce5d6da89",
+    "text": "Melanie enjoys camping trips with her family as they provide a chance to be present and bond over stories, campfires, and nature.",
+    "created_at": "2023-10-20T18:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 192,
+    "score": 0.21778204953269395,
+    "id": "090e36dd-53ed-4dec-999e-c060812b8e9b",
+    "text": "Caroline expressed excitement about making awesome memories with Melanie during their planned summer outing.",
+    "created_at": "2023-08-17T13:50:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 193,
+    "score": 0.21434221479287924,
+    "id": "404ea491-200a-4c67-9733-20360b30bfb8",
+    "text": "Melanie has been running longer since her last chat, finding it to be a great way to de-stress and improve her mental health.",
+    "created_at": "2023-07-12T16:33:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 194,
+    "score": 0.212945333532694,
+    "id": "9cea7861-2f4c-47e0-9825-21ec5561b1a1",
+    "text": "Caroline expressed that the Perseid meteor shower during Melanie's camping trip last year must have been breathtaking.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 195,
+    "score": 0.2125241654713282,
+    "id": "9f30b07f-7a52-494e-b007-e53a2129b080",
+    "text": "Caroline suggested planning a special outing for just her and Melanie this summer as a great chance to catch up and explore nature.",
+    "created_at": "2023-08-17T13:50:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 196,
+    "score": 0.2107712654713282,
+    "id": "542bac4b-f046-4f51-a32e-ac933f09e6cd",
+    "text": "Melanie's family camping trips are the highlight of their summer, where they roast marshmallows, tell stories around the campfire, and enjoy each other's company.",
+    "created_at": "2023-07-20T20:56:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 197,
+    "score": 0.20781362279287924,
+    "id": "6312feae-5907-4006-90c5-ceea3218a7fc",
+    "text": "Melanie loves camping trips with her family because they provide peace and serenity, allowing them to bond over stories, campfires, and nature.",
+    "created_at": "2023-10-20T18:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 198,
+    "score": 0.20762687079287928,
+    "id": "09c5b302-68ec-4d6f-be1b-611b1b9f5ae8",
+    "text": "Melanie finds peace in waking up to the sound of birds and the smell of fresh air during camping trips, which refreshes her soul.",
+    "created_at": "2023-10-20T18:55:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 199,
+    "score": 0.20743003670641405,
+    "id": "435f4e14-a481-4ac5-a24a-7f186c505512",
+    "text": "Caroline asked Melanie how she is doing in finding peace.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   },
+   {
+    "rank": 200,
+    "score": 0.2073662289437342,
+    "id": "74ae0f55-0ae1-4566-84d2-04d5a3e51f92",
+    "text": "Melanie and her family enjoy hiking in the mountains and exploring forests as a way to connect with nature and each other.",
+    "created_at": "2023-07-15T13:51:00+00:00",
+    "is_evidence": false
+   }
+  ]
+ },
+ "answer_and_judge": {
+  "by_cutoff": {
+   "top_200": {
+    "verdict": "WRONG",
+    "answer": "1",
+    "reason": "The gold answer is 2, but the generated answer says 1, so it contains no correct items.",
+    "answerer_tokens": 12134,
+    "judge_tokens": "not recorded",
+    "answer_ms": 22126.8,
+    "judge_ms": "not recorded"
+   },
+   "top_50": {
+    "verdict": "CORRECT",
+    "answer": "2",
+    "reason": "The generated answer exactly matches the gold answer (2).",
+    "answerer_tokens": 6287,
+    "judge_tokens": "not recorded",
+    "answer_ms": 20184.5,
+    "judge_ms": "not recorded"
+   },
+   "top_20": {
+    "verdict": "WRONG",
+    "answer": "Once.",
+    "reason": "The generated answer states she went once, which does not match the gold answer of 2 and provides no correct item.",
+    "answerer_tokens": 4597,
+    "judge_tokens": "not recorded",
+    "answer_ms": 14981.1,
+    "judge_ms": "not recorded"
+   },
+   "top_10": {
+    "verdict": "WRONG",
+    "answer": "1 time",
+    "reason": "The generated answer states 1 time, which does not match the gold answer of 2.",
+    "answerer_tokens": 3179,
+    "judge_tokens": "not recorded",
+    "answer_ms": 8780.9,
+    "judge_ms": "not recorded"
+   }
+  }
+ },
+ "snapshot_links": {
+  "memories_jsonl": "../../../runC_locomo/dump/memories.jsonl",
+  "entities_jsonl": "../../../runC_locomo/dump/entities.jsonl",
+  "history_jsonl": "../../../runC_locomo/dump/history.jsonl",
+  "messages_jsonl": "../../../runC_locomo/dump/messages.jsonl",
+  "memory_id_to_line": {
+   "baa66e7f-cbda-44d5-8448-fff2acb5005f": 360,
+   "8e17902f-5abb-441c-b7f2-565ba4414431": 350,
+   "2e6ddfbd-628d-4174-991f-7b586cce9c7f": 134,
+   "048cc029-614d-4cf4-a955-41c2144359e0": 328,
+   "106bcbed-ff45-4a29-b386-4b6be6afb6e2": 476,
+   "18178185-2069-4811-8dc7-c177b500a2ab": 483,
+   "295d9f2d-e5d0-424d-a7bf-56679d7f9d58": 492,
+   "30321cef-9bc5-4f52-a668-1f3a6e0b07b1": 497,
+   "312ca6bc-5124-4424-bec2-297cf2e4c789": 334,
+   "46066f69-72cd-48c2-a780-7fd2bb30392b": 336,
+   "5a86a4ef-3fe6-4b84-84e5-765b306856ae": 508,
+   "5bcc93a2-ce34-41ab-b143-b607ead8707e": 236,
+   "68702a3b-608d-4d80-9edb-a1f46b5c3137": 510,
+   "7de6dd8f-8b21-4777-b431-d9fd37c72484": 518,
+   "9b1998a4-166d-4d7c-98c3-322dee522b44": 351,
+   "b2637674-731e-4bdd-942d-849b16cae7c9": 530,
+   "bf69249c-97d6-4e0f-a06e-116e9302bb6b": 537,
+   "c0965173-9307-45a4-ab0e-d82eea8791b3": 538,
+   "c0f35abf-b6a1-4370-b7fc-15c25c6c3230": 362,
+   "c89abcd8-e92f-4312-a738-f93f37753770": 542,
+   "d37f20b4-7da5-4875-92c8-b39c55049c08": 547,
+   "e0143562-a676-4739-bbe2-45adba66a32f": 647
+  },
+  "note": "LoCoMo conv0 is stored under one shared user_id; dump/ is the single conversation-wide store. memory_id_to_line indexes dump/memories.jsonl."
+ }
+}

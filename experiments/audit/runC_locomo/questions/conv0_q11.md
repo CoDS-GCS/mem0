@@ -1,6 +1,6 @@
-add ✅ → date ✅ → maintenance n.a. → search ❌ (best evidence rank NR/200) → answer ❌ (evidence not in prompt) → judge ✅
+add ❌ → date ✅ → maintenance n.a. → search ❌ (best evidence rank NR/200) → answer ❌ (evidence not in prompt) → judge ✅
 
-# conv0_q11 — multi-hop — NOT_RETRIEVED
+# conv0_q11 — multi-hop — NEVER_STORED
 
 ## Question
 | field | value |
@@ -57,9 +57,10 @@ _Attribution from the recorded add() mapping; 'contains gold?' = exact gold stri
 - recorded token usage: prompt 8682 / completion 1113 / total 9795 · finish_reason: not recorded
 
 ## Label
-**NOT_RETRIEVED** · failed_operation **search** · `mem0/utils/scoring.py:score_and_rank (invoked by mem0/memory/main.py:_search_vector_store); mem0 ref code/session-date @46c6add`
+**NEVER_STORED** · failed_operation **add** · `mem0/memory/main.py:_add_to_vector_store (fact extraction via gpt-4o-mini); mem0 ref code/session-date @46c6add`
+_Secondary label:_ **NOT_RETRIEVED** · failed_operation **search** · `mem0/utils/scoring.py:score_and_rank (invoked by mem0/memory/main.py:_search_vector_store); mem0 ref code/session-date @46c6add`
 
-The evidence turn D4:3 did produce a 'Sweden' memory (a06ebadb) and a second necklace memory (1e759356) also names Sweden, but neither is in the recorded top-200, so the answerer prompt holds only the rank-1 'moved from her home country' memory and the answer stops at 'From her home country'. The hop from 'home country' to the un-retrieved 'Sweden' memory is a search miss, not an add or answer fault.
+D4:3 ('a gift from my grandma in my home country, Sweden') produced one memory, a06ebadb, which records 'grandma in Sweden' — the grandma's location — and drops the apposition that Sweden is Caroline's own home country. The D3:13 memory fd231397 (rank 1) says Caroline 'moved from her home country' but never names Sweden, so no single memory joins 'moved from home country' with 'home country = Sweden', and no memory states Caroline moved from Sweden. The primary loss is at extraction (NEVER_STORED / add). Secondarily, the two 'grandma in Sweden' memories (a06ebadb, 1e759356) are themselves absent from the recorded top-200, so a retrieval miss (NOT_RETRIEVED / search) also stands — recorded as secondary_label.
 
 ## Links
 - record: [./conv0_q11.json](./conv0_q11.json)

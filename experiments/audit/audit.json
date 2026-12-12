@@ -4,11 +4,13 @@
     {
       "run": "runC_locomo", "qid": "conv0_q11", "category": "multi-hop",
       "match_rule": {"type": "exact"},
-      "label": "NOT_RETRIEVED", "failed_operation": "search",
-      "failed_operation_filefunc": "mem0/utils/scoring.py:score_and_rank (invoked by mem0/memory/main.py:_search_vector_store); mem0 ref code/session-date @46c6add",
-      "pipeline": {"add": "ok", "date": "ok", "maintenance": "na", "search": "fail", "answer": "fail", "judge": "ok"},
-      "cause_oneline": "Both 'Sweden' memories are in the store but neither is in the top-200; the retrieved 'home country' memory never names the country.",
-      "cause": "The evidence turn D4:3 did produce a 'Sweden' memory (a06ebadb) and a second necklace memory (1e759356) also names Sweden, but neither is in the recorded top-200, so the answerer prompt holds only the rank-1 'moved from her home country' memory and the answer stops at 'From her home country'. The hop from 'home country' to the un-retrieved 'Sweden' memory is a search miss, not an add or answer fault.",
+      "label": "NEVER_STORED", "failed_operation": "add",
+      "secondary_label": "NOT_RETRIEVED", "secondary_failed_operation": "search",
+      "secondary_filefunc": "mem0/utils/scoring.py:score_and_rank (invoked by mem0/memory/main.py:_search_vector_store); mem0 ref code/session-date @46c6add",
+      "failed_operation_filefunc": "mem0/memory/main.py:_add_to_vector_store (fact extraction via gpt-4o-mini); mem0 ref code/session-date @46c6add",
+      "pipeline": {"add": "fail", "date": "ok", "maintenance": "na", "search": "fail", "answer": "fail", "judge": "ok"},
+      "cause_oneline": "Extraction dropped the apposition 'my home country, Sweden' from D4:3 to 'grandma in Sweden'; no memory states Caroline's home country is Sweden, so the home-country→Sweden hop was never stored.",
+      "cause": "D4:3 ('a gift from my grandma in my home country, Sweden') produced one memory, a06ebadb, which records 'grandma in Sweden' — the grandma's location — and drops the apposition that Sweden is Caroline's own home country. The D3:13 memory fd231397 (rank 1) says Caroline 'moved from her home country' but never names Sweden, so no single memory joins 'moved from home country' with 'home country = Sweden', and no memory states Caroline moved from Sweden. The primary loss is at extraction (NEVER_STORED / add). Secondarily, the two 'grandma in Sweden' memories (a06ebadb, 1e759356) are themselves absent from the recorded top-200, so a retrieval miss (NOT_RETRIEVED / search) also stands — recorded as secondary_label.",
       "trace_vs_dump": null
     },
     {

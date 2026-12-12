@@ -324,6 +324,9 @@ def build_one(fail, run_cfg):
                      "token_usage": token_usage, "finish_reason": finish_reason},
         "label": fail["label"], "failed_operation": fail["failed_operation"],
         "failed_operation_filefunc": fail["failed_operation_filefunc"],
+        "secondary_label": fail.get("secondary_label"),
+        "secondary_failed_operation": fail.get("secondary_failed_operation"),
+        "secondary_filefunc": fail.get("secondary_filefunc"),
         "pipeline": fail["pipeline"], "cause": fail["cause"], "trace_vs_dump": fail.get("trace_vs_dump"),
         "sources": {"results_file": run_cfg["results"], "results_evaluation_index": res_i,
                     "eval_trace_file": run_cfg.get("eval_trace"), "mem0_trace_file": run_cfg.get("mem0_trace"),
@@ -482,7 +485,11 @@ def render_md(obj, run_cfg):
                  f"total {tu.get('total_tokens')} · finish_reason: {obj['answerer'].get('finish_reason') if obj['answerer'].get('finish_reason') is not None else 'not recorded'}")
     L.append("")
     # Part 7
-    L += ["## Label", f"**{obj['label']}** · failed_operation **{obj['failed_operation']}** · `{obj['failed_operation_filefunc']}`", "", obj["cause"]]
+    L += ["## Label", f"**{obj['label']}** · failed_operation **{obj['failed_operation']}** · `{obj['failed_operation_filefunc']}`"]
+    if obj.get("secondary_label"):
+        sfx = f" · `{obj['secondary_filefunc']}`" if obj.get("secondary_filefunc") else ""
+        L.append(f"_Secondary label:_ **{obj['secondary_label']}** · failed_operation **{obj.get('secondary_failed_operation')}**{sfx}")
+    L += ["", obj["cause"]]
     if obj.get("trace_vs_dump"):
         L += ["", f"_Sources disagree:_ {obj['trace_vs_dump']}"]
     L.append("")

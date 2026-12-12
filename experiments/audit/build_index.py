@@ -88,6 +88,10 @@ def per_run_md(run, fails):
     L += ["", "| failed_operation | n |", "|---|---|"]
     for op, n in ops.most_common():
         L.append(f"| {op} | {n} |")
+    sec = [f for f in fails if f.get("secondary_label")]
+    if sec:
+        L += ["", "**Secondary labels** (primary counted above; listed, not double-counted): "
+              + "; ".join(f"{f['qid']} → {f['secondary_label']} ({f['secondary_failed_operation']})" for f in sec) + "."]
     L += ["", "## Index", "",
           "| qid | category | label | failed_operation | best evidence rank | answer mem retrieved/stored | cause |",
           "|---|---|---|---|---|---|---|"]
@@ -141,6 +145,10 @@ def top_md(by_run):
         row = [str(sum(1 for f in by_run[r] if f["failed_operation"] == op)) for r in runs]
         if any(x != "0" for x in row):
             L.append(f"| {op} | " + " | ".join(row) + " |")
+    sec_all = [f for r in runs for f in by_run[r] if f.get("secondary_label")]
+    if sec_all:
+        L += ["", "**Secondary labels** (primary counted above; listed, not double-counted): "
+              + "; ".join(f"{f['qid']} → {f['secondary_label']} ({f['secondary_failed_operation']})" for f in sec_all) + "."]
     L += ["", "## history events per run (ADD / UPDATE / DELETE)", "",
           "| run | ADD | UPDATE | DELETE |", "|---|---|---|---|"]
     for r in runs:

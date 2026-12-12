@@ -20,22 +20,22 @@ _Code capability:_ Mem0 **can** update and delete: `mem0/memory/main.py:_update_
 | label | n |
 |---|---|
 | ANSWERED_WRONG | 6 |
-| NEVER_STORED | 3 |
-| NOT_RETRIEVED | 1 |
+| NEVER_STORED | 4 |
 | JUDGED_WRONG | 1 |
 
 | failed_operation | n |
 |---|---|
 | answer | 6 |
-| add | 3 |
-| search | 1 |
+| add | 4 |
 | judge | 1 |
+
+**Secondary labels** (primary counted above; listed, not double-counted): conv0_q11 → NOT_RETRIEVED (search).
 
 ## Index
 
 | qid | category | label | failed_operation | best evidence rank | answer mem retrieved/stored | cause |
 |---|---|---|---|---|---|---|
-| [conv0_q11](questions/conv0_q11.md) | multi-hop | NOT_RETRIEVED | search | NR | 0/2 | Both 'Sweden' memories are in the store but neither is in the top-200; the retrieved 'home country' memory never names the country. |
+| [conv0_q11](questions/conv0_q11.md) | multi-hop | NEVER_STORED | add | NR | 0/2 | Extraction dropped the apposition 'my home country, Sweden' from D4:3 to 'grandma in Sweden'; no memory states Caroline's home country is Sweden, so the home-country→Sweden hop was never stored. |
 | [conv0_q26](questions/conv0_q26.md) | temporal | NEVER_STORED | add | NR | 0/0 | Extraction dropped 'this book I read last year' from D7:8; no memory holds the 2022 reading year. |
 | [conv0_q32](questions/conv0_q32.md) | multi-hop | ANSWERED_WRONG | answer | 2 | 66/84 | All 3 event memories are in the prompt, but the answerer returned empty (completion hit the 4096-token cap). |
 | [conv0_q37](questions/conv0_q37.md) | multi-hop | ANSWERED_WRONG | answer | 2 | 22/23 | Melanie's sunset painting is retrieved and in the prompt, but the answerer returned a different, later abstract blue painting. |

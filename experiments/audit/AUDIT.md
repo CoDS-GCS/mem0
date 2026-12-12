@@ -6,8 +6,7 @@ Per-question failure audit of Mem0's stores. **Scope: Run C (LoCoMo conv0, sessi
 
 | label | runC_locomo |
 |---|---|
-| NEVER_STORED | 3 |
-| NOT_RETRIEVED | 1 |
+| NEVER_STORED | 4 |
 | ANSWERED_WRONG | 6 |
 | JUDGED_WRONG | 1 |
 
@@ -15,10 +14,11 @@ Per-question failure audit of Mem0's stores. **Scope: Run C (LoCoMo conv0, sessi
 
 | failed_operation | runC_locomo |
 |---|---|
-| add | 3 |
-| search | 1 |
+| add | 4 |
 | answer | 6 |
 | judge | 1 |
+
+**Secondary labels** (primary counted above; listed, not double-counted): conv0_q11 → NOT_RETRIEVED (search).
 
 ## history events per run (ADD / UPDATE / DELETE)
 
@@ -30,8 +30,8 @@ Per-question failure audit of Mem0's stores. **Scope: Run C (LoCoMo conv0, sessi
 
 | failure source | count | qids |
 |---|---|---|
-| Mem0 — add (extraction) | 3 | conv0_q26, conv0_q133, conv0_q140 |
-| Mem0 — search (ranking) | 1 | conv0_q11 |
+| Mem0 — add (extraction) | 4 | conv0_q11, conv0_q26, conv0_q133, conv0_q140 |
+| Mem0 — search (ranking) | 0 | — |
 | Mem0 — maintenance | 0 | — |
 | harness input | 0 | — |
 | answer stage (model, prompt or context) | 6 | conv0_q32, conv0_q37, conv0_q40, conv0_q66, conv0_q85, conv0_q138 |
@@ -43,4 +43,3 @@ _Notes:_ **New labels** — NOT_IN_INPUT ('the fact was never sent to add()') wa
 ## Runs
 
 - **runC_locomo** — [runC_locomo/AUDIT.md](runC_locomo/AUDIT.md) · 11 failures · run: [../runs/2026-11-14_0302-locomo-conv0-session-date/README.md](../runs/2026-11-14_0302-locomo-conv0-session-date/README.md)
-- **lmeC_oss120b** — [lmeC_oss120b/AUDIT.md](lmeC_oss120b/AUDIT.md) · 10 distinct failing questions, audited per cutoff (k=10/20/50/200) · run: [../runs/lme_C_sessiondate_oss120b_60q/README.md](../runs/lme_C_sessiondate_oss120b_60q/README.md)
